@@ -9,7 +9,7 @@ const icons={
 const icon=k=>`<svg class="ico" aria-hidden="true" viewBox="0 0 24 24">${icons[k]}</svg>`;
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=s=>document.querySelector(s);
-const defaultFilters=()=>({cities:[],major:[],field:[],type:[],query:'',sort:'上海优先'});
+const defaultFilters=()=>({cities:[],major:[],employer:[],field:[],type:[],query:'',sort:'上海优先'});
 const stages=['已投递','面试中','已结束'];
 const storageKey='physics-intern-atlas.v1';
 const emptyState=()=>({filters:defaultFilters(),saved:[],stages:{}});
@@ -17,7 +17,7 @@ function read(){
   try {
     const raw=JSON.parse(localStorage.getItem(storageKey)||'{}')||{};
     const filters=defaultFilters();
-    for(const k of ['cities','major','field','type']) if(Array.isArray(raw.filters?.[k])) filters[k]=raw.filters[k].filter(x=>typeof x==='string');
+    for(const k of ['cities','major','employer','field','type']) if(Array.isArray(raw.filters?.[k])) filters[k]=raw.filters[k].filter(x=>typeof x==='string');
     if(typeof raw.filters?.query==='string')filters.query=raw.filters.query;
     if(['上海优先','公司名称','最新发布'].includes(raw.filters?.sort)) filters.sort=raw.filters.sort;
     const saved=Array.isArray(raw.saved)?raw.saved.filter(x=>typeof x==='string'):[];
@@ -52,8 +52,9 @@ function updateMetrics(){
   $('#metrics').innerHTML=ms.map(([n,label])=>`<div class="stat"><b>${n}</b><span>${label}</span></div>`).join('');
   $('#footnote').textContent=(lastRun?'上次后台更新 '+lastRun.replaceAll('-','.'):'首批核验 '+CHECKED_ON.replaceAll('-','.'))+' · 收藏和进度保存在本浏览器';
 }
-const filterDefs=[['major','专业适配'],['cities','工作城市'],['field','岗位方向'],['type','实习类型']];
+const filterDefs=[['major','专业适配'],['cities','工作城市'],['employer','企业类型'],['field','岗位方向'],['type','实习类型']];
 function values(j,k){
+  if(k==='employer')return getCompanyTypes(j).map(item=>COMPANY_TYPE_LABELS[item.type]);
   if(k!=='major')return Array.isArray(j[k])?j[k]:[j[k]];
   const fit=getFit(j);
   return Object.keys(majorLabels).filter(key=>fit[key]).map(key=>majorLabels[key]);
@@ -61,19 +62,27 @@ function values(j,k){
 function fitTags(j){
   return Object.entries(getFit(j)).map(([key,basis])=>`<span class="tag fit-tag" title="${esc(basisLabels[basis])}">${esc(majorLabels[key])}${basis==='skills'?' · 技能匹配':''}</span>`).join('');
 }
+function employerTags(j){
+  return values(j,'employer').map(label=>`<span class="tag employer-tag">${esc(label)}</span>`).join('');
+}
+function employerDetails(j){
+  const types=getCompanyTypes(j);
+  if(!types.length)return '';
+  return `<h3>企业类型与依据</h3><ul class="employer-evidence">${types.map(item=>`<li><strong>${esc(COMPANY_TYPE_LABELS[item.type])}</strong><p class="description">${esc(item.detail)}</p><div class="employer-links">${item.sources.map(source=>sourceLink(source.url,source.label,'source-policy')).join('')}</div></li>`).join('')}</ul>`;
+}
 function fitDetails(j){
   const fit=getFit(j);
   const types=Object.entries(fit).map(([key,basis])=>`${majorLabels[key]}（${basisLabels[basis]}）`).join('、');
   return types+(j.fitReason?'。'+j.fitReason:'。官网专业要求见原文。');
 }
-function orderedOptions(k){return [...new Set(jobs.filter(j=>j.status!=='closed').flatMap(j=>values(j,k)))].sort((a,b)=>Number(b==='上海')-Number(a==='上海')||a.localeCompare(b,'zh-CN'));}
+function orderedOptions(k){if(k==='employer')return Object.values(COMPANY_TYPE_LABELS);return [...new Set(jobs.filter(j=>j.status!=='closed').flatMap(j=>values(j,k)))].sort((a,b)=>Number(b==='上海')-Number(a==='上海')||a.localeCompare(b,'zh-CN'));}
 function filterPanel(){
   return `<aside class="filters" id="filters" aria-label="岗位筛选"><div class="filter-heading"><h2>${icon('sliders')}筛选条件</h2><button class="text-btn" data-action="reset">重置</button></div>${filterDefs.map(([key,label])=>`<section class="group" aria-label="${label}"><h3 class="group-title">${label}</h3>${orderedOptions(key).map(val=>`<label class="check-line"><input type="checkbox" data-filter="${key}" value="${esc(val)}"${state.filters[key].includes(val)?' checked':''}><span>${esc(val)}</span><small class="qty">${jobs.filter(j=>j.status!=='closed'&&values(j,key).includes(val)).length}</small></label>`).join('')}</section>`).join('')}<button class="text-btn mobile-close" data-action="filter-toggle">收起筛选</button></aside>`;
 }
 function filtered(){
   let out=jobs.filter(j=>j.status!=='closed'&&filterDefs.every(([k])=>!state.filters[k].length||state.filters[k].some(v=>values(j,k).includes(v))));
   const words=state.filters.query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-  if(words.length)out=out.filter(j=>{const s=[j.title,j.original,j.company,j.companyAlias,j.field,j.quote,j.summary,j.salary,j.fitReason,...values(j,'major'),...j.cities,...j.skills].join(' ').toLocaleLowerCase();return words.every(w=>s.includes(w));});
+  if(words.length)out=out.filter(j=>{const s=[j.title,j.original,j.company,j.companyAlias,j.field,j.quote,j.summary,j.salary,j.fitReason,...values(j,'major'),...values(j,'employer'),...j.cities,...j.skills].join(' ').toLocaleLowerCase();return words.every(w=>s.includes(w));});
   return [...out].sort((a,b)=>{
     if(state.filters.sort==='公司名称')return a.company.localeCompare(b.company,'zh-CN');
     if(state.filters.sort==='最新发布')return (b.published||'').localeCompare(a.published||'');
@@ -86,7 +95,7 @@ function card(j){
   const stage=state.stages[j.id];
   return `<article class="card"><div class="card-top">${logo(j.company)}<div class="card-id"><span class="company">${esc(j.company)}</span><h3><button class="title-btn" data-detail="${esc(j.id)}">${esc(j.title)}</button></h3></div>${bookmark(j)}</div>
 +<div class="info-line"><span>${icon('pin')}${esc(j.cities.join(' / '))}</span><span>${icon('degree')}${esc(j.degree)}</span><span>${icon('clock')}${esc(j.attendance==='官网未注明'?'出勤未注明':j.attendance)}</span></div>
-+${evidence(j)}<div class="card-bottom"><div class="tags"><span class="tag">${esc(j.field)}</span><span class="tag">${esc(j.type)}</span>${fitTags(j)}${j.salary?`<span class="tag salary-tag">${esc(j.salary)}</span>`:''}${j.status==='closed'?'<span class="tag">已结束招聘</span>':''}${unverified.has(j.id)?'<span class="tag">本次未核验</span>':''}${stage?`<span class="state-pill">· ${esc(stage)}</span>`:''}</div><button class="detail-button" data-detail="${esc(j.id)}">岗位详情</button></div></article>`.replace(/^\+/gm,'');
++${evidence(j)}<div class="card-bottom"><div class="tags"><span class="tag">${esc(j.field)}</span><span class="tag">${esc(j.type)}</span>${fitTags(j)}${employerTags(j)}${j.salary?`<span class="tag salary-tag">${esc(j.salary)}</span>`:''}${j.status==='closed'?'<span class="tag">已结束招聘</span>':''}${unverified.has(j.id)?'<span class="tag">本次未核验</span>':''}${stage?`<span class="state-pill">· ${esc(stage)}</span>`:''}</div><button class="detail-button" data-detail="${esc(j.id)}">岗位详情</button></div></article>`.replace(/^\+/gm,'');
 }
 function empty(k){
   const copy={discover:['没有符合条件的岗位','可以减少筛选条件，或换一个关键词。','重置筛选'],saved:['还没有收藏岗位','在岗位卡片上点击书签，可在这里集中比较。','去看岗位'],track:['暂无投递记录','在岗位详情底部选择投递进度，即可在这里追踪。','去看岗位'],stage:['这个阶段还没有岗位','可以切换到全部进度查看其他记录。','全部进度']}[k];
@@ -112,7 +121,7 @@ function renderDialog(j){
   $('#detail').innerHTML=`<div class="dialog-body"><div class="dialog-head">${logo(j.company)}<b>${esc(j.company)}</b><button class="close" aria-label="关闭详情" data-action="close">${icon('x')}</button></div>
 +<h2 id="detail-title">${esc(j.title)}</h2><p class="original">${esc(j.original)}</p>${evidence(j)}
 +<dl class="facts"><dt>工作地点</dt><dd>${esc(j.cities.join(' / '))}</dd><dt>学历要求</dt><dd>${esc(j.degree)}</dd><dt>毕业届别</dt><dd>${esc(j.cohort)} ${j.policyUrl?sourceLink(j.policyUrl,j.policyLabel||'项目说明','source-policy'):''}</dd><dt>出勤与时长</dt><dd>${esc(j.attendance)}</dd><dt>薪资</dt><dd>${j.salary?esc(j.salary)+' '+sourceLink(j.salaryUrl,'薪资来源','source-policy'):'未披露'}</dd>${j.published?`<dt>官网发布</dt><dd>${esc(j.published)}</dd>`:''}</dl>
-+<h3>专业适配</h3><p class="description">${esc(fitDetails(j))}</p><h3>岗位内容</h3><p class="description">${esc(j.summary)}</p><h3>相关技能</h3><div class="tags">${j.skills.map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div><p class="stamp">最近成功核验 ${esc(j.checkedOn||CHECKED_ON)} · ${esc(j.type)}${j.status==='closed'?' · 官网已结束招聘':''}${unverified.has(j.id)?' · 本次未取得官网证据':''}</p></div><div class="dialog-actions"><label class="stage-control">我的进度<span class="select-wrap"><select id="stage-select">${options(['未投递',...stages],stage)}</select></span></label>${sourceLink(j.url,j.status==='closed'?'查看原岗位页':'前往官方岗位页','main-btn')}</div>`.replace(/^\+/gm,'');
++${employerDetails(j)}<h3>专业适配</h3><p class="description">${esc(fitDetails(j))}</p><h3>岗位内容</h3><p class="description">${esc(j.summary)}</p><h3>相关技能</h3><div class="tags">${j.skills.map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div><p class="stamp">最近成功核验 ${esc(j.checkedOn||CHECKED_ON)} · ${esc(j.type)}${j.status==='closed'?' · 官网已结束招聘':''}${unverified.has(j.id)?' · 本次未取得官网证据':''}</p></div><div class="dialog-actions"><label class="stage-control">我的进度<span class="select-wrap"><select id="stage-select">${options(['未投递',...stages],stage)}</select></span></label>${sourceLink(j.url,j.status==='closed'?'查看原岗位页':'查看招聘原帖','main-btn')}</div>`.replace(/^\+/gm,'');
 }
 function openDetail(id){
   activeJob=jobs.find(j=>j.id===id);if(!activeJob)return;

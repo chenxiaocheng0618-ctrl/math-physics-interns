@@ -9,3 +9,8 @@ dialog{color:var(--ink);width:min(580px,calc(100vw - 24px));max-height:88dvh;bor
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
 .fit-tag{color:#286758;background:#edf5f1;border-color:#dbeae1}
 .salary-tag{color:#745724;background:#f8f2e6;border-color:#f0e5cf}
+.employer-tag{color:#365680;background:#eef2f8;border-color:#dfe7f2}
+.employer-evidence{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.employer-evidence li{border-left:2px solid #dbe5ef;background:#f6f8fb;border-radius:0 6px 6px 0;padding:8px 11px}
+.employer-evidence li strong{font-size:.87rem;color:#294e76}
+.employer-links{display:flex;flex-wrap:wrap;gap:2px 13px;font-size:.82rem}

@@ -19,6 +19,14 @@ function validFit(job) {
     return basis==='skills'||(basis==='official'&&(major==='math'?mathMajor:physicsMajor).test(job.quote));
   });
 }
+function validCompanyTypes(items) {
+  return Array.isArray(items) && items.length <= Object.keys(COMPANY_TYPE_LABELS).length &&
+    items.every(item=>item && Object.hasOwn(COMPANY_TYPE_LABELS,item.type) && str(item.detail,550) &&
+      Array.isArray(item.sources) && item.sources.length >= (item.type==='highGrowth'?2:1) &&
+      item.sources.length<=4 && item.sources.every(source=>source&&str(source.label,100)&&str(source.url,1400)&&link(source.url)) &&
+      new Set(item.sources.map(source=>source.url)).size===item.sources.length) &&
+    new Set(items.map(item=>item.type)).size===items.length;
+}
 function validJob(job, day) {
   return job && Object.entries(limits).every(([k,length])=>str(job[k],length)) &&
     /^[a-z0-9][a-z0-9-]+$/.test(job.id) && link(job.url) && validFit(job) &&
@@ -28,6 +36,7 @@ function validJob(job, day) {
     (!job.companyAlias || str(job.companyAlias,160)) &&
     (!job.policyUrl || (str(job.policyUrl,1400) && link(job.policyUrl))) &&
     (!job.policyLabel || str(job.policyLabel,100)) &&
+    (job.companyTypes===undefined || validCompanyTypes(job.companyTypes)) &&
     ((!job.salary&&!job.salaryUrl)||(
       str(job.salary,140)&&str(job.salaryUrl,1400)&&link(job.salaryUrl)
     ));
