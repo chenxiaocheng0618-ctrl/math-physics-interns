@@ -4,7 +4,8 @@ const COMPANY_TYPE_LABELS = {
   unicorn:'独角兽',
   highGrowth:'高成长',
   specialized:'省市级专精特新',
-  littleGiant:'国家级“小巨人”'
+  littleGiant:'国家级“小巨人”',
+  ventureBacked:'创投机构被投'
 };
 
 const KNOWN_COMPANY_TYPES = {
