@@ -10,15 +10,27 @@ const link = value => {
 };
 const str = (v, limit) => typeof v==='string' && !!v.trim() && v.length<=limit;
 const list = (v, max, length) => Array.isArray(v) && v.length>0 && v.length<=max && v.every(s=>str(s,length));
+function validFit(job) {
+  if (!job.fit) return physicsMajor.test(job.quote);
+  const entries = Object.entries(job.fit);
+  return entries.length > 0 && str(job.fitReason,420) && entries.every(([major,basis])=>{
+    if(major==='general')return basis==='open'&&openMajor.test(job.quote);
+    if(major!=='math'&&major!=='physics')return false;
+    return basis==='skills'||(basis==='official'&&(major==='math'?mathMajor:physicsMajor).test(job.quote));
+  });
+}
 function validJob(job, day) {
   return job && Object.entries(limits).every(([k,length])=>str(job[k],length)) &&
-    /^[a-z0-9][a-z0-9-]+$/.test(job.id) && link(job.url) && /物理|physics/i.test(job.quote) &&
+    /^[a-z0-9][a-z0-9-]+$/.test(job.id) && link(job.url) && validFit(job) &&
     list(job.cities,12,30) && list(job.skills,10,60) &&
     ['active','closed'].includes(job.status) && job.checkedOn===day &&
     (!job.published || date(job.published)) &&
     (!job.companyAlias || str(job.companyAlias,160)) &&
     (!job.policyUrl || (str(job.policyUrl,1400) && link(job.policyUrl))) &&
-    (!job.policyLabel || str(job.policyLabel,100));
+    (!job.policyLabel || str(job.policyLabel,100)) &&
+    ((!job.salary&&!job.salaryUrl)||(
+      str(job.salary,140)&&str(job.salaryUrl,1400)&&link(job.salaryUrl)
+    ));
 }
 const json = (data,status=200) => Response.json(data,{status,headers:{'Cache-Control':'no-store'}});
 function today() {return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
