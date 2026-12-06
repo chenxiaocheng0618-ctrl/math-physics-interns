@@ -12,15 +12,13 @@ on:
         default: false
         type: boolean
 
-permissions:
-  contents: write
-
-concurrency:
-  group: catalog-daily-update
-  cancel-in-progress: false
-
 jobs:
   update-catalog:
+    permissions:
+      contents: write
+    concurrency:
+      group: catalog-daily-update
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -67,3 +65,32 @@ jobs:
           git add public/data/catalog.json public/data/update-log.json
           git commit -m "chore(data): daily 09:00 catalog update (${TODAY})"
           git push
+
+  deploy-pages:
+    needs: update-catalog
+    if: needs.update-catalog.result == 'success'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: 'pages'
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './public'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
