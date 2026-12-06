@@ -3,52 +3,27 @@
   "entries": [
     {
       "date": "2026-12-06",
-      "runAt": "2026-12-06T14:00:00+08:00",
-      "trigger": "initial-sync",
-      "totalActive": 43,
-      "addedCount": 7,
+      "runAt": "2026-12-06T22:32:18+08:00",
+      "trigger": "manual",
+      "totalActive": 45,
+      "addedCount": 2,
       "closedCount": 0,
-      "verifiedCount": 3,
+      "verifiedCount": 39,
       "unverifiedCount": 4,
       "added": [
         {
-          "id": "apple-200693369",
-          "company": "Apple",
-          "title": "环境运营与供应链追溯实习生"
+          "id": "worldquant-4084570006",
+          "company": "WorldQuant",
+          "title": "Quantitative Research Intern"
         },
         {
-          "id": "apple-200691894",
-          "company": "Apple",
-          "title": "全球采购与供应链管理实习生"
-        },
-        {
-          "id": "apple-200688129",
-          "company": "Apple",
-          "title": "GNSS 卫星导航评估与实测实习生"
-        },
-        {
-          "id": "lumicross-ai-ops",
-          "company": "光启无界",
-          "title": "运营实习生（AI产品方向）"
-        },
-        {
-          "id": "meshy-00b6328d",
-          "company": "Meshy AI",
-          "title": "生成式 AI 研究实习生"
-        },
-        {
-          "id": "shimo-overseas-social-intern",
-          "company": "石墨文档",
-          "title": "海外社媒运营实习生（远程）"
-        },
-        {
-          "id": "picwiz-8vvqqbhievnw",
-          "company": "PicWiz AI",
-          "title": "产品运营实习生"
+          "id": "nvidia-jr2026972",
+          "company": "英伟达",
+          "title": "Software Engineering Intern - 2027"
         }
       ],
       "closed": [],
-      "notes": "完成 GitHub + EdgeOne 静态架构迁移；整合 12/4 远程与混合办公批次及 12/5-12/6 Apple 上海供应链/工程 3 个实岗，新增村田制作所与纳峰科技上游供应链监控入口。"
+      "notes": "自动巡检官方招聘接口：核验 39 岗，新增 2 岗，下线归档 0 岗。"
     }
   ]
 }
