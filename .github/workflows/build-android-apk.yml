@@ -1,0 +1,117 @@
+name: 构建并发布 Android APK
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - 'android/**'
+      - 'public/**'
+      - '.github/workflows/build-android-apk.yml'
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: '版本号 (如 1.0.0)'
+        required: false
+        default: '1.0.0'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-apk-release
+  cancel-in-progress: false
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Sync web assets into Android project
+        run: |
+          rm -rf android/app/src/main/assets/www
+          mkdir -p android/app/src/main/assets/www
+          cp -R public/. android/app/src/main/assets/www/
+          rm -f android/app/src/main/assets/www/_headers android/app/src/main/assets/www/.nojekyll
+          test -f android/app/src/main/assets/www/index.html
+          test -f android/app/src/main/assets/www/data/catalog.json
+
+      - name: Prepare Android SDK licenses & release keystore
+        env:
+          ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          ANDROID_KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
+        run: |
+          if [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          fi
+          KS_PATH="$RUNNER_TEMP/release.jks"
+          K_PASS="${ANDROID_KEYSTORE_PASS:-mathphysics2029release}"
+          K_ALIAS="${ANDROID_KEY_ALIAS:-mathphysics}"
+          K_KEYPASS="${ANDROID_KEY_PASS:-$K_PASS}"
+          if [ -n "$ANDROID_KEYSTORE_B64" ]; then
+            echo "$ANDROID_KEYSTORE_B64" | base64 -d > "$KS_PATH"
+          else
+            keytool -genkeypair -v \
+              -keystore "$KS_PATH" \
+              -alias "$K_ALIAS" \
+              -keyalg RSA -keysize 2048 -validity 9125 \
+              -storepass "$K_PASS" \
+              -keypass "$K_KEYPASS" \
+              -dname "CN=MathPhysicsInterns, OU=Mobile, O=MathPhysics, L=Shanghai, ST=Shanghai, C=CN"
+          fi
+          echo "KEYSTORE_FILE=$KS_PATH" >> "$GITHUB_ENV"
+          echo "KEYSTORE_PASSWORD=$K_PASS" >> "$GITHUB_ENV"
+          echo "KEY_ALIAS=$K_ALIAS" >> "$GITHUB_ENV"
+          echo "KEY_PASSWORD=$K_KEYPASS" >> "$GITHUB_ENV"
+
+      - name: Build release APK
+        env:
+          APP_VERSION_NAME: ${{ github.event.inputs.version_name || '1.0.0' }}
+        run: gradle -p android assembleRelease --no-daemon --stacktrace
+
+      - name: Verify APK signature
+        run: |
+          mkdir -p dist
+          cp android/app/build/outputs/apk/release/app-release.apk dist/math-physics-interns.apk
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
+          echo "Using apksigner: $APKSIGNER"
+          "$APKSIGNER" verify --verbose dist/math-physics-interns.apk
+          ls -lh dist/math-physics-interns.apk
+          sha256sum dist/math-physics-interns.apk
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: math-physics-interns-apk
+          path: dist/math-physics-interns.apk
+          if-no-files-found: error
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          APP_VERSION_NAME: ${{ github.event.inputs.version_name || '1.0.0' }}
+        run: |
+          TAG="v${APP_VERSION_NAME}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/math-physics-interns.apk --clobber
+          else
+            gh release create "$TAG" dist/math-physics-interns.apk \
+              --latest \
+              --title "数理实习观测站 Android App ${TAG}" \
+              --notes "数理实习观测站 Android 安装包（v${APP_VERSION_NAME}）。内置离线岗位快照并自动同步每日 09:00 云端更新，支持下拉刷新、返回键导航、保存分享海报到相册与一键转发微信。"
+          fi

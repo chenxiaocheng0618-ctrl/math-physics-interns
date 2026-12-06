@@ -298,6 +298,11 @@
 
   // ---- 2. Clipboard & Share Copy Builders ----
   async function copyText(text) {
+    if (window.AndroidBridge && typeof window.AndroidBridge.copyText === 'function') {
+      try {
+        if (window.AndroidBridge.copyText(String(text))) return true;
+      } catch {}
+    }
     if (navigator.clipboard?.writeText) {
       try {
         await navigator.clipboard.writeText(text);

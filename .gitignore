@@ -1,3 +1,10 @@
 dist/
 __pycache__/
 *.pyc
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
+*.keystore
+*.jks

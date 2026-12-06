@@ -3,6 +3,11 @@
 
   const DEFAULT_TITLE = '数理实习观测站 · 数学与物理名企实习汇总';
   const STORAGE_KEY = 'physics-intern-atlas.v1';
+  const PUBLIC_SITE_URL = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/';
+  const REMOTE_DATA_BASE = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/data/';
+  const APK_DOWNLOAD_URL = 'https://github.com/chenxiaocheng0618-ctrl/math-physics-interns/releases/latest/download/math-physics-interns.apk';
+  const REMOTE_CACHE_KEY = 'physics-intern-atlas.remote-cache.v1';
+  const IS_ANDROID_APP = Boolean(window.AndroidBridge) || location.hostname === 'appassets.androidplatform.net';
   const VIEWS = {
     discover: '岗位发现',
     saved: '我的收藏',
@@ -693,7 +698,11 @@
   }
 
   function shareUrlFor(job) {
-    const base = window.location.origin === 'null' ? window.location.href.split('#')[0] : window.location.origin + window.location.pathname;
+    const base = IS_ANDROID_APP
+      ? PUBLIC_SITE_URL
+      : window.location.origin === 'null'
+        ? window.location.href.split('#')[0]
+        : window.location.origin + window.location.pathname;
     return job ? `${base}#job/${encodeURIComponent(job.id)}` : base;
   }
 
@@ -702,11 +711,13 @@
     if (!modal) {
       root.innerHTML = '';
       document.body.classList.remove('modal-open');
+      window.AndroidBridge?.setSwipeRefreshEnabled?.(true);
       document.title = DEFAULT_TITLE;
       return;
     }
 
     document.body.classList.add('modal-open');
+    window.AndroidBridge?.setSwipeRefreshEnabled?.(false);
 
     if (modal.kind === 'job') {
       const j = jobs.find((item) => item.id === modal.jobId);
@@ -824,16 +835,26 @@
                 <div style="display:flex;gap:8px;flex-wrap:wrap">
                   <button type="button" class="main-btn" data-copy-share="text">一键复制微信分享文案</button>
                   <button type="button" class="secondary-btn" data-copy-share="url">仅复制链接</button>
+                  ${IS_ANDROID_APP ? '<button type="button" class="secondary-btn" data-action="native-share-text">系统转发给微信</button>' : ''}
                 </div>
+                ${
+                  !IS_ANDROID_APP && !window.OFFLINE_CATALOG
+                    ? `<div style="margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+                        <span style="font-size:12px;color:var(--muted)">安卓手机可安装独立 App（离线可用＋每日同步）</span>
+                        <a class="secondary-btn" href="${APK_DOWNLOAD_URL}" target="_blank" rel="noopener noreferrer">${icon('download')}下载安卓 App (.apk)</a>
+                      </div>`
+                    : ''
+                }
               </div>
               <div class="poster-wrap">
                 <img id="share-poster-img" class="poster-img" alt="微信分享海报预览">
-                <p class="poster-tip">微信内可直接长按上方海报图转发给好友或保存相册</p>
+                <p class="poster-tip">${IS_ANDROID_APP ? '可保存海报到相册或直接通过系统分享发到微信' : '微信内可直接长按上方海报图转发给好友或保存相册'}</p>
               </div>
             </div>
           </div>
           <div class="modal-foot">
-            <a id="poster-download" class="secondary-btn" download="数理实习观测站-分享海报.png" href="#">${icon('download')}下载海报图</a>
+            <a id="poster-download" class="secondary-btn" download="数理实习观测站-分享海报.png" href="#">${icon('download')}${IS_ANDROID_APP ? '存相册' : '下载海报图'}</a>
+            ${IS_ANDROID_APP ? '<button type="button" class="secondary-btn" data-action="native-share-poster">发微信海报</button>' : ''}
             <button type="button" class="main-btn" data-action="close-modal" style="margin-left:auto">完成</button>
           </div>
         </div>
@@ -1010,39 +1031,138 @@
     renderWorkspace();
   }
 
-  async function loadData() {
+  function readRemoteCache() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(REMOTE_CACHE_KEY) || 'null');
+      return parsed && parsed.catalog && Array.isArray(parsed.catalog.jobs) ? parsed : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function writeRemoteCache(catalog, logData) {
+    try {
+      localStorage.setItem(REMOTE_CACHE_KEY, JSON.stringify({ catalog, logData, fetchedAt: Date.now() }));
+    } catch {}
+  }
+
+  function applyCatalogAndRender(catalog, logData) {
+    const activeEl = document.activeElement;
+    const focusedId = activeEl?.id || '';
+    const selStart = typeof activeEl?.selectionStart === 'number' ? activeEl.selectionStart : null;
+    hydrateCatalog(catalog, logData);
+    for (const [key] of FILTER_DEFS) {
+      const opts = orderedOptions(key);
+      state.filters[key] = state.filters[key].filter((v) => opts.includes(v));
+    }
+    updateMetrics();
+    renderWorkspace();
+    if (focusedId === 'query' || focusedId === 'dir-query') {
+      const nextInput = $(`#${focusedId}`);
+      if (nextInput) {
+        nextInput.focus({ preventScroll: true });
+        if (selStart !== null && typeof nextInput.setSelectionRange === 'function') {
+          nextInput.setSelectionRange(selStart, selStart);
+        }
+      }
+    }
+    if (modal?.kind === 'job') {
+      renderModal();
+    } else if (!modal && location.hash.startsWith('#job/')) {
+      openJob(decodeURIComponent(location.hash.slice(5)));
+    }
+  }
+
+  async function fetchPairWithTimeout(base, bustCache, timeoutMs) {
+    const suffix = bustCache ? `?t=${Date.now()}` : '';
+    const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
+    try {
+      const opts = { cache: 'no-store', ...(ctrl ? { signal: ctrl.signal } : {}) };
+      const [catRes, logRes] = await Promise.all([
+        fetch(`${base}catalog.json${suffix}`, opts),
+        fetch(`${base}update-log.json${suffix}`, opts).catch(() => null),
+      ]);
+      if (!catRes.ok) throw new Error('HTTP ' + catRes.status);
+      const catalog = await catRes.json();
+      const logData = logRes && logRes.ok ? await logRes.json().catch(() => null) : null;
+      return { catalog, logData };
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+
+  async function loadData(forceRemote = false) {
     if (window.OFFLINE_CATALOG) {
       updateMetrics();
       applyHash();
       return;
     }
     try {
-      const [catRes, logRes] = await Promise.all([
-        fetch('./data/catalog.json', { cache: 'no-store' }),
-        fetch('./data/update-log.json', { cache: 'no-store' }).catch(() => null),
-      ]);
-      if (!catRes.ok) throw new Error('HTTP ' + catRes.status);
-      const catalog = await catRes.json();
-      const logData = logRes && logRes.ok ? await logRes.json().catch(() => null) : null;
-      hydrateCatalog(catalog, logData);
-      for (const [key] of FILTER_DEFS) {
-        const opts = orderedOptions(key);
-        state.filters[key] = state.filters[key].filter((v) => opts.includes(v));
+      if (!IS_ANDROID_APP) {
+        const { catalog, logData } = await fetchPairWithTimeout('./data/', false, 15000);
+        applyCatalogAndRender(catalog, logData);
+        return;
       }
-      updateMetrics();
-      renderWorkspace();
-      if (location.hash.startsWith('#job/')) {
-        openJob(decodeURIComponent(location.hash.slice(5)));
+
+      if (!forceRemote) {
+        const cached = readRemoteCache();
+        if (cached) {
+          applyCatalogAndRender(cached.catalog, cached.logData);
+        } else {
+          try {
+            const localPair = await fetchPairWithTimeout('./data/', false, 5000);
+            applyCatalogAndRender(localPair.catalog, localPair.logData);
+          } catch {}
+        }
+      }
+
+      try {
+        const remotePair = await fetchPairWithTimeout(REMOTE_DATA_BASE, true, 10000);
+        writeRemoteCache(remotePair.catalog, remotePair.logData);
+        applyCatalogAndRender(remotePair.catalog, remotePair.logData);
+        if (forceRemote) {
+          toast(`已同步云端最新岗位（${computeStats().active} 个在招）`);
+        }
+      } catch {
+        if (!loaded) {
+          loadError = true;
+          renderResults();
+        } else if (forceRemote) {
+          toast('当前网络不可用，已展示本地缓存数据');
+        }
       }
     } catch {
-      loadError = true;
-      renderResults();
+      if (!loaded) {
+        loadError = true;
+        renderResults();
+      }
+    } finally {
+      window.AndroidBridge?.onRefreshDone?.();
     }
+  }
+
+  function currentShareContext() {
+    const targetJob = modal?.jobId ? jobs.find((item) => item.id === modal.jobId) : null;
+    const shareJob = targetJob && modal.shareScope !== 'site' ? targetJob : null;
+    const url = shareUrlFor(shareJob);
+    return { shareJob, url, text: window.ShareCard.buildShareText(shareJob, computeStats(), url) };
   }
 
   document.addEventListener('click', async (e) => {
     if (e.target.dataset?.modalBackdrop) {
       closeModal();
+      return;
+    }
+    const posterDl = e.target.closest('#poster-download');
+    if (posterDl && IS_ANDROID_APP && window.AndroidBridge?.savePosterBase64) {
+      e.preventDefault();
+      const href = posterDl.getAttribute('href') || '';
+      const b64 = href.includes('base64,') ? href.split('base64,')[1] : '';
+      if (b64) {
+        const ok = window.AndroidBridge.savePosterBase64(b64, '数理实习观测站-分享海报.png');
+        toast(ok ? '海报已保存到相册（Pictures/数理实习观测站）' : '保存失败，请使用「发微信海报」直接转发');
+      }
       return;
     }
     const button = e.target.closest('button');
@@ -1084,13 +1204,21 @@
       return;
     }
     if (d.copyShare) {
-      const targetJob = modal?.jobId ? jobs.find((item) => item.id === modal.jobId) : null;
-      const shareJob = targetJob && modal.shareScope !== 'site' ? targetJob : null;
-      const url = shareUrlFor(shareJob);
-      const payload = d.copyShare === 'url' ? url : window.ShareCard.buildShareText(shareJob, computeStats(), url);
+      const { url, text } = currentShareContext();
+      const payload = d.copyShare === 'url' ? url : text;
       const ok = await window.ShareCard.copyText(payload);
       toast(ok ? (d.copyShare === 'url' ? '已复制直达链接' : '已复制微信分享文案与链接') : '复制失败，请长按文本手动复制');
       return;
+    }
+    if (d.action === 'native-share-text' && window.AndroidBridge?.shareText) {
+      const { text } = currentShareContext();
+      window.AndroidBridge.shareText(text);
+    }
+    if (d.action === 'native-share-poster' && window.AndroidBridge?.sharePosterBase64) {
+      const { text } = currentShareContext();
+      const src = $('#share-poster-img')?.getAttribute('src') || '';
+      const b64 = src.includes('base64,') ? src.split('base64,')[1] : '';
+      if (b64) window.AndroidBridge.sharePosterBase64(b64, text);
     }
     if (d.quick) {
       toggleQuick(d.quick);
@@ -1241,6 +1369,23 @@
       if (modal) renderModal();
     }
   });
+
+  window.__appHandleBack = function () {
+    if (modal) {
+      closeModal();
+      return true;
+    }
+    const isTabSubRoute = view !== 'discover' || (location.hash && location.hash !== '#discover' && !location.hash.startsWith('#job/'));
+    if (isTabSubRoute) {
+      history.replaceState(null, '', '#discover');
+      applyHash();
+      return true;
+    }
+    return false;
+  };
+  window.__appRefreshData = function () {
+    loadData(true);
+  };
 
   applyHash();
   loadData();
