@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0e2542"/>
+      <stop offset="55%" stop-color="#143961"/>
+      <stop offset="100%" stop-color="#174d6e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(910 315) rotate(90) scale(260)">
+      <stop offset="0%" stop-color="#2bb8a8" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#2bb8a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#heroBg)"/>
+  <circle cx="910" cy="315" r="260" fill="url(#glow)"/>
+  <g stroke="#7eb3d8" stroke-opacity=".14" stroke-width="1">
+    <path d="M520 0V630M600 0V630M680 0V630M760 0V630M840 0V630M920 0V630M1000 0V630M1080 0V630M1160 0V630"/>
+    <path d="M480 90H1200M480 170H1200M480 250H1200M480 330H1200M480 410H1200M480 490H1200M480 570H1200"/>
+  </g>
+  <g transform="translate(915 315)">
+    <ellipse rx="190" ry="78" transform="rotate(-24)" stroke="#8bd4e6" stroke-opacity=".42" stroke-width="2"/>
+    <ellipse rx="150" ry="60" transform="rotate(28)" stroke="#7fd9cb" stroke-opacity=".55" stroke-width="2.5"/>
+    <ellipse rx="112" ry="44" transform="rotate(-24)" stroke="#ccebf3" stroke-opacity=".65" stroke-width="1.8"/>
+    <circle r="14" fill="#82e1d0"/>
+    <circle cx="164" cy="-34" r="6" fill="#9de6da"/>
+    <circle cx="-132" cy="54" r="5" fill="#bfe2f4"/>
+  </g>
+  <g transform="translate(88 122)">
+    <circle cx="8" cy="12" r="6" fill="#7be0cf"/>
+    <text x="26" y="18" fill="#bce2ea" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" letter-spacing="2">上海优先 · 2029 届 · 每日 09:00 自动更新</text>
+    <text x="0" y="122" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="74" font-weight="700" letter-spacing="2">数理实习观测站</text>
+    <text x="0" y="184" fill="#c9deec" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28">数学、物理与不限专业名企实习精选</text>
+    <text x="0" y="228" fill="#94b9d1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23">附官方专业依据 · 薪资来源 · 完整中文要求 · 一键直达投递</text>
+    <g transform="translate(0 288)">
+      <rect width="176" height="58" rx="12" fill="#ffffff" fill-opacity=".11" stroke="#8fc4dc" stroke-opacity=".3"/>
+      <text x="22" y="37" fill="#eef7fb" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600">AI / 科学计算</text>
+      <rect x="194" width="176" height="58" rx="12" fill="#ffffff" fill-opacity=".11" stroke="#8fc4dc" stroke-opacity=".3"/>
+      <text x="216" y="37" fill="#eef7fb" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600">芯片 / 光学硬件</text>
+      <rect x="388" width="176" height="58" rx="12" fill="#ffffff" fill-opacity=".11" stroke="#8fc4dc" stroke-opacity=".3"/>
+      <text x="410" y="37" fill="#eef7fb" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600">量化 / 远程协作</text>
+    </g>
+  </g>
+</svg>

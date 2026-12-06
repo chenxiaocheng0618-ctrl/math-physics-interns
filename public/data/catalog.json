@@ -1,0 +1,1568 @@
+{
+  "schemaVersion": 2,
+  "lastRun": "2026-12-06",
+  "lastRunAt": "2026-12-06T14:00:00+08:00",
+  "schedule": "每日 09:00 (Asia/Shanghai)",
+  "unverified": [
+    "nvidia-jr2025022",
+    "kla-2641431",
+    "red-21649",
+    "baidu-j103756"
+  ],
+  "stats": {
+    "total": 43,
+    "active": 43,
+    "closed": 0,
+    "shanghai": 37,
+    "remoteOrHybrid": 6,
+    "companies": 26
+  },
+  "directories": [
+    {
+      "company": "字节跳动",
+      "label": "校园招聘 · 实习职位",
+      "url": "https://jobs.bytedance.com/campus/position"
+    },
+    {
+      "company": "腾讯",
+      "label": "校园招聘官网",
+      "url": "https://join.qq.com/"
+    },
+    {
+      "company": "美团",
+      "label": "校园招聘 · 实习项目",
+      "url": "https://zhaopin.meituan.com/web/campus"
+    },
+    {
+      "company": "阿里巴巴",
+      "label": "集团校园招聘",
+      "url": "https://campus-talent.alibaba.com/campus/index"
+    },
+    {
+      "company": "百度",
+      "label": "实习生招聘",
+      "url": "https://talent.baidu.com/jobs/list?recruitType=INTERN"
+    },
+    {
+      "company": "米哈游",
+      "label": "校园招聘 · 实习职位",
+      "url": "https://campus.mihoyo.com/"
+    },
+    {
+      "company": "Apple",
+      "label": "2026.10 至 2027.09 多团队实习人才库",
+      "url": "https://jobs.apple.com/en-us/details/200598147-3715/intern-opportunities-at-apple-general-october-2026-to-september-2027"
+    },
+    {
+      "company": "Apple",
+      "label": "上海学生实习岗位实时检索",
+      "url": "https://jobs.apple.com/en-us/search?location=shanghai-state157&team=internships-STDNT-INTRN"
+    },
+    {
+      "company": "特斯拉",
+      "label": "中国实习生官方通道（上海临港等）",
+      "url": "https://www.tesla.cn/careers/internships"
+    },
+    {
+      "company": "村田制作所",
+      "label": "中国招聘 · 供应链监控",
+      "url": "https://recruit.murata.com/zh-cn/careers/openpositionchina/"
+    },
+    {
+      "company": "纳峰科技",
+      "label": "上海招聘 · 供应链监控",
+      "url": "https://www.nti-nanofilm.cn/company/career/"
+    }
+  ],
+  "supplierWatch": [
+    {
+      "company": "村田制作所",
+      "upstreamOf": "Apple 供应链",
+      "location": "中国多地（成都 / 广东 / 江苏等）",
+      "focus": "MLCC 陶瓷电容、电子材料、射频与传感器器件",
+      "note": "Apple 官方 FY2023 供应链名录（第 14 页）披露的核心无源器件与电子陶瓷供应商，适合材料物理、固体物理与电子器件方向持续蹲守实习与校招。",
+      "career": "https://recruit.murata.com/zh-cn/careers/openpositionchina/",
+      "sources": [
+        {
+          "label": "Apple 官方供应链名录（P.14）",
+          "url": "https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "company": "纳峰科技",
+      "upstreamOf": "Apple 供应链",
+      "location": "上海青浦（研发与制造基地）",
+      "focus": "FCVA 真空纳米镀膜、先进材料、氢能与光学涂层",
+      "note": "Apple 官方 FY2023 供应链名录（第 14 页）披露的上游纳米涂层供应商，在上海青浦松辉路设有研发与制造中心，极度契合凝聚态、光学薄膜与材料物理背景。",
+      "career": "https://www.nti-nanofilm.cn/company/career/",
+      "sources": [
+        {
+          "label": "Apple 官方供应链名录（P.14）",
+          "url": "https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf#page=14"
+        },
+        {
+          "label": "纳峰科技全球与上海布局",
+          "url": "https://www.nti-nanofilm.cn/company/global-footprint/"
+        }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "nvidia-jr2025022",
+      "company": "英伟达",
+      "companyAlias": "NVIDIA",
+      "title": "芯片物理设计实习生",
+      "original": "Physical Design Intern, VLSI - 2027",
+      "cities": ["上海"],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "degree": "硕士及以上在读",
+      "cohort": "面向在读硕士及以上学生。标题标注 2027 年实习，岗位要求未限定毕业届别。",
+      "attendance": "官网未注明",
+      "quote": "Pursuing MS (or higher) in EE, CS and Mathematics/Physics",
+      "skills": ["集成电路设计流程", "时序分析", "Python / Tcl"],
+      "summary": "参与芯片布局布线、时序和功耗分析流程的改进，开发内部设计工具，并探索用机器学习提高设计效率。",
+      "published": "2026-12-01",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Physical-Design-Intern--VLSI---2027_JR2025022-1",
+      "requirements": [
+        "电子工程、计算机、数学或物理等方向的硕士及以上在读。",
+        "了解集成电路设计全流程，尤其是综合、时序、芯片平面规划、布线拥塞和设计规则检查。",
+        "具备算法与编程基础，能快速学习，并能用以往的实际项目证明调试能力。",
+        "加分项：做过集成电路或物理设计项目；有 Python、Tcl 等语言的实战经验，或做过深度学习、机器学习项目。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "kla-2641431",
+      "company": "科磊",
+      "companyAlias": "KLA",
+      "title": "半导体设备软件实习生",
+      "original": "Software Engineering Intern",
+      "cities": ["上海"],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "degree": "本科或研究生在读",
+      "cohort": "面向在读本科生和研究生，官网未限定毕业届别。",
+      "attendance": "每周至少 3 个完整工作日，实习总时长未注明",
+      "quote": "Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields.",
+      "skills": ["软件开发", "数据结构", "自动化测试"],
+      "summary": "为晶圆检测、量测和数据分析设备开发软件原型，参与现有代码优化和自动化测试。实习表现优秀者有机会通过校招留用。",
+      "published": "2026-10-08",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641431",
+      "requirements": [
+        "本科或研究生在读，专业可以是计算机、软件工程、电子、物理、自动化、数学或相关方向。",
+        "熟悉编程语言或框架，例如 C、C++、C#、Python、Java、JavaScript、Vue、AngularJS、PHP。",
+        "计算机和软件工程基础扎实，包括数据结构、算法、多线程、面向对象开发及设计模式。",
+        "具备分析、调试与解决问题的能力，英语流利，能主动推进任务并和团队有效沟通。",
+        "加分项：有人工智能、大语言模型或智能体项目经验。",
+        "按公司标准工作时间，每周至少实习 3 个完整工作日。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "asml-j00340492",
+      "company": "阿斯麦",
+      "companyAlias": "ASML",
+      "title": "芯片制造机器学习实习生",
+      "original": "Machine Learning Algo Intern (internship)",
+      "cities": ["深圳"],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "workMode": "onsite",
+      "degree": "本科及以上",
+      "cohort": "官网要求本科及以上学历，未限定毕业届别。",
+      "attendance": "全职现场实习，天数和时长未注明",
+      "quote": "计算机科学，数学，物理及相关专业本科及以上学历",
+      "skills": ["Python", "机器学习", "scikit-learn"],
+      "summary": "以芯片制造的效率和质量为目标开发机器学习算法，使用 Python 工具处理数据。具备深度学习经验者优先。",
+      "published": "2026-05-10",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://www.asml.com/en/careers/find-your-job/machine-learning-algo-intern-internship-j00340492",
+      "requirements": [
+        "计算机科学、数学、物理或相关专业，本科或更高学历。",
+        "熟悉 Python、NumPy、pandas、scikit-learn 等常见工具，了解经典机器学习算法。",
+        "具备一定的英语听、说、读、写能力，主动负责，能够与团队合作。",
+        "加分项：熟悉深度学习。",
+        "深圳现场，全职实习；官方未给出最低周数或月数。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "asml-j00342749",
+      "company": "阿斯麦",
+      "companyAlias": "ASML",
+      "title": "算法与性能分析实习生",
+      "original": "Algorithm intern (Internship)",
+      "cities": ["武汉"],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "workMode": "onsite",
+      "degree": "本科或硕士",
+      "cohort": "官网接受本科或硕士，未限定毕业届别。",
+      "attendance": "每周至少 4 天，至少 8 个月",
+      "quote": "计算机科学，电子工程，物理学，应用材料及相关专业本科或硕士",
+      "skills": ["C++11", "Linux", "单元测试"],
+      "summary": "参与软件开发和单元测试，编写性能分析脚本、改进团队的分析流程。适合有 C++ 和 Linux 开发基础的同学。",
+      "published": "2026-05-24",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://www.asml.com/en/careers/find-your-job/algorithm-intern-internship-j00342749",
+      "requirements": [
+        "计算机科学、电子工程、物理、应用材料或相关方向，本科或硕士。",
+        "具备数据结构、算法、操作系统和计算机网络基础。",
+        "熟练编写 C 或 C++，C++ 需达到 C++11 或更高版本；熟悉 Linux 和常用命令。",
+        "能独立分析和解决问题，愿意学习新技术和处理有挑战的任务。",
+        "至少实习 8 个月，每周至少到岗 4 天。",
+        "加分项：实践过现代 C++ 特性，或有 CMake、gtest/gmock、多线程代码开发及分析经验。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "red-21649",
+      "company": "小红书",
+      "title": "数据科学与用户增长分析",
+      "original": "数据科学与分析实习生（算法/用户增长）",
+      "cities": ["上海", "北京", "深圳"],
+      "field": "数据科学",
+      "type": "企业实习",
+      "degree": "本科及以上",
+      "cohort": "官网列为“其他项目”，未注明毕业届别。",
+      "attendance": "实习 6 个月及以上者优先，每周天数未注明。",
+      "quote": "统计学、数学、物理学、计算机、经济学、社会学等相关专业优先",
+      "skills": ["SQL", "Python", "A/B 实验", "因果推断"],
+      "summary": "参与用户增长或通用业务分析，协助算法和业务团队从数据中定位问题、设计验证方法。",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://job.xiaohongshu.com/campus/position/21649",
+      "requirements": [
+        "本科及以上学历，统计、数学、物理、计算机、经济、社会学等相关专业优先。",
+        "逻辑能力和数据敏感度强，能拆解复杂业务问题并从数据中找规律。",
+        "能使用 Claude Code 或 Codex 等 AI 工具。",
+        "关注社区内容、商业价值等多类业务，愿意探索不同方向。",
+        "掌握 SQL、Python，理解 A/B 实验；熟悉机器学习或因果推断可加分。",
+        "能实习至少 6 个月者优先。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "baidu-j103756",
+      "company": "百度",
+      "title": "科研智能体与科学仿真实习生",
+      "original": "R&D Pioneer 计划科研实习生（J103756）",
+      "cities": ["北京"],
+      "field": "AI 与科学计算",
+      "type": "日常实习",
+      "degree": "相关专业在读，博士生优先",
+      "cohort": "百度日常实习不限毕业时间，2029 届在校生符合项目届别要求。",
+      "attendance": "日常实习项目至少 3 个月，每周天数未注明。",
+      "quote": "物理、化学、材料、流体力学、航空航天、能源、EDA、量子计算、计算科学等相关专业在读，博士生优先",
+      "skills": ["科学仿真", "实验分析", "AI Agent", "文献阅读"],
+      "summary": "前沿科研课题方向使用智能体设计方案，开展实验、分析结果。需具备科学仿真、分子材料、量子计算等至少一个方向的研究基础。",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/58e9ba4a-bcd8-434b-9c8c-3c9768eb59ad",
+      "policyUrl": "https://talent.baidu.com/jobs/",
+      "policyLabel": "百度实习项目说明",
+      "published": "2026-08-13",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "通用要求：能自驱探索并独立攻克问题；具有基础的数据处理和实验分析能力，能读英文论文、整合信息并独立开展研究。",
+        "通用要求：对科研智能体辅助科学发现、仿真自动化或研发流程改造有较强兴趣。",
+        "产业研发方向要求计算机、人工智能、自动化、控制、电气等相关方向的硕士及以上学历。做过强化学习、运筹优化、控制、电力交易、搜索推荐广告或生物医学工程相关项目、论文或竞赛者优先。",
+        "前沿科研方向接受物理、化学、材料、流体力学、航空航天、能源、EDA、量子计算或计算科学等相关方向在读生，博士优先。",
+        "前沿科研方向需至少熟悉可控核聚变、量子计算、分子材料或科学仿真中的一个领域，并理解相关研究问题、流程和评价标准。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "worldquant-data-science-cn",
+      "company": "WorldQuant",
+      "companyAlias": "世坤",
+      "title": "数据科学实习生",
+      "original": "Data Science Intern",
+      "cities": ["上海", "北京"],
+      "field": "量化研究",
+      "type": "企业实习",
+      "degree": "硕士或博士在读",
+      "cohort": "要求相关专业硕博在读，未指定毕业年份。",
+      "attendance": "官网未注明",
+      "quote": "正在攻读相关领域的硕士或博士学位（例如电子工程，物理，计算机科学，数学，金融工程, 大数据等）",
+      "skills": ["Python / C++", "Linux / Unix", "机器学习"],
+      "summary": "用机器学习分析金融数据，检查非结构化数据质量并研究市场信号。英文岗位要求提及来自优秀大学，官网未列院校名单。",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069460006",
+      "requirements": [
+        "在知名高校攻读相关方向的硕士或博士，专业示例包括电子工程、物理、计算机、数学、金融工程和大数据。",
+        "能熟练使用至少一门编程语言，如 C++ 或 Python，熟悉 Linux 或 Unix。",
+        "英语读写能力良好，对金融及全球市场有较强学习意愿。岗位并未要求以往的金融工作经验。",
+        "加分项：有深度学习、自然语言处理或大语言模型研究经历。",
+        "工作地点为北京或上海的研究办公室；申请表询问是否需要雇主支持办理当地工作授权。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "man-quant-research-shanghai",
+      "company": "英仕曼集团",
+      "companyAlias": "Man Group",
+      "title": "量化研究分析实习生",
+      "original": "Quant Research Analyst Intern",
+      "cities": ["上海"],
+      "field": "量化研究",
+      "type": "企业实习",
+      "degree": "全日制本科或研究生在读",
+      "cohort": "申请表询问在读状态和毕业时间，未指定届别。",
+      "attendance": "官网未注明",
+      "quote": "full-time undergraduate or postgraduate degree in Computer Science, Mathematics, Statistics, Physics, or a related quantitative discipline",
+      "skills": ["Python", "财务报表分析", "量化建模"],
+      "summary": "协助投资组合经理验证交易信号、分析投资组合表现并开发评估工具。物理列在申请表的专业资格问题中，申请还需举例说明自己的 Python 项目。",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101",
+      "requirements": [
+        "修过会计、金融、统计、计算机、经济或数学等相关本科或研究生课程。申请表另询问是否正在全日制攻读计算机、数学、统计、物理或相关定量学位。",
+        "扎实掌握会计与财务报表分析，熟练使用 Excel。必须有编程经验，Python 或 SAS 优先。",
+        "对投资和金融市场有浓厚兴趣，工作投入且时间安排灵活，做事细致，能清晰沟通和协作，重视诚信。",
+        "优先考虑具备 1–3 年投资经验者，也考虑优秀本科生。",
+        "申请表要求填写毕业时间、工作签证需求，并回答是否曾在课程之外端到端开发和验证机器学习模型，以及是否实操过因子建模、信号研究、回测或组合构建。",
+        "申请还需提供简历、求职信，并举例说明一个自己完成的 Python 项目、用到的库和解决的问题。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "baidu-j80417",
+      "company": "百度",
+      "title": "用户行为算法实习生",
+      "original": "算法实习生（J80417）",
+      "cities": ["上海"],
+      "field": "数据科学",
+      "type": "日常实习",
+      "degree": "研究生在读",
+      "cohort": "百度日常实习不限毕业时间，2029 届在读研究生符合届别条件。",
+      "attendance": "至少 6 个月，每周天数未注明",
+      "quote": "研究生在读，计算机、数学、数据挖掘、统计学相关专业，可实习6个月以上",
+      "fit": {"math": "official"},
+      "fitReason": "官网明确接受数学。数理建模能用在用户行为预测与特征挖掘，还需要 Python、MySQL 和大数据处理基础。",
+      "skills": ["Python", "MySQL", "Spark / Hive", "深度学习"],
+      "summary": "参与用户行为数据挖掘和特征分析，维护和升级预测模型。",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/90fde911-090d-4469-90b1-205f9a6d372f",
+      "published": "2026-07-21",
+      "policyUrl": "https://talent.baidu.com/jobs/",
+      "policyLabel": "百度实习项目说明",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "相关专业研究生在读，计算机、数学、数据挖掘、统计等方向均可，能连续实习至少 6 个月。",
+        "能熟练使用 Python、Shell、MySQL，有 PyTorch、TensorFlow 或 PaddlePaddle 等深度学习框架的实践。",
+        "掌握至少一种大数据处理工具或框架，例如 Spark、Hive 或 MapReduce。",
+        "了解常见机器学习方法及其适用场景，对数据敏感，能据此发现和解决问题。",
+        "具备良好的逻辑与沟通协调能力。",
+        "优先：有半监督学习或多目标学习经验。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "baidu-j99790",
+      "company": "百度",
+      "title": "海外数据运营实习生",
+      "original": "数据运营实习生（B2B渠道方向）（J99790）",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "日常实习",
+      "degree": "本科及以上在读",
+      "cohort": "百度日常实习不限毕业时间，接受 2029 届在校生。",
+      "attendance": "官网写每周至少 3–4 天，日常实习项目至少 3 个月",
+      "quote": "本科及以上在读，专业不限，信息管理、数据科学、市场营销等专业优先",
+      "fit": {"general": "open"},
+      "fitReason": "面向各专业在读生。Excel 数据清洗和英语读写是重点，官网列出 CET-6 或同等水平要求。",
+      "skills": ["Excel / Google Sheets", "英语", "数据清洗", "Python / SQL 加分"],
+      "summary": "清洗和核验海外渠道线索、维护 CRM 数据，并定期汇总数据质量。",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/2165e874-8b08-47a5-a99e-fe37ed1e90eb",
+      "published": "2026-07-21",
+      "policyUrl": "https://talent.baidu.com/jobs/",
+      "policyLabel": "百度实习项目说明",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，专业不限。信息管理、数据科学、市场营销相关专业优先。每周实习至少 3–4 天。",
+        "英语读写达到六级、雅思 6.0、托福 80 或可比水平，能处理英文企业资料、职位名称及海外地址。",
+        "熟练使用 Excel 或 Google Sheets 的透视表、VLOOKUP 和常见函数，能处理万级数据。",
+        "能耐心核对字段格式、国家与时区等问题，并通过 LinkedIn、企业官网等公开资料核实企业信息。",
+        "能主动沟通，讲清数据问题和处理逻辑，管理时间并如期交付。",
+        "优先：具备 Python 或 SQL 基础，或接触过国际数据源、CRM 系统。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "agibot-7708767902773659945",
+      "company": "智元机器人",
+      "title": "全模态基础模型实习生",
+      "original": "全模态基础模型实习生",
+      "cities": ["上海", "北京"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "硕士或博士在读",
+      "cohort": "面向在读硕士或博士，未注明毕业届别。",
+      "attendance": "官网未注明",
+      "quote": "计算机、人工智能、电子信息、数学等相关专业在读硕士或博士生",
+      "fit": {"math": "official"},
+      "fitReason": "官网明确接受数学。适合有深度学习训练、PyTorch 或多模态模型实验经历的数学研究生。",
+      "skills": ["Python", "PyTorch", "多模态模型"],
+      "summary": "参与多模态基础模型研究、数据处理及模型实验。",
+      "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7708767902773659945/detail",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "计算机、AI、电子信息、数学等方向硕博在读，编程和算法基础扎实，熟练使用 Python、熟悉 Linux。",
+        "有机器学习和深度学习基础，熟悉 PyTorch 和大模型训练原理，能独立设计实验并解释结果。",
+        "至少在文本、视觉、语音、视频中的一个方向做过项目、研究或实习，了解跨模态表示、对齐或融合，能阅读和复现论文。",
+        "至少匹配一个方向。算法侧能修改模型结构、损失函数和训练流程。数据侧能做清洗、去重、质量判断和大规模离线处理。基础设施侧熟悉分布式训练及至少一种 Megatron、FSDP 或 DeepSpeed 框架，了解 CUDA、Triton 或 NCCL。",
+        "有责任感，能持续学习，并同算法、数据及工程同事协作。",
+        "加分：相关预训练、大型数据集建设、音视频对齐、多语或合成数据、多卡训练、性能优化、容错或集群调度经验。可展示论文、开源、数据集、训练结果或竞赛成绩也加分。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "agibot-7713786545006070026",
+      "company": "智元机器人",
+      "title": "空间智能算法实习生",
+      "original": "空间智能算法实习生",
+      "cities": ["上海"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "高校在读，硕博优先",
+      "cohort": "面向高校在读生，硕博优先，未注明毕业届别。",
+      "attendance": "官网未注明",
+      "quote": "计算机科学、人工智能、自动化、数学或相关专业在校生",
+      "fit": {"math": "official"},
+      "fitReason": "官网明确接受数学。几何建模和数值优化可用在三维重建，有深度学习或计算机视觉项目更贴合。",
+      "skills": ["三维重建", "空间几何", "PyTorch"],
+      "summary": "参与空间智能、三维重建和相关模型算法研发。",
+      "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7713786545006070026/detail",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "计算机、AI、自动化、数学或相关专业在读，优先考虑硕博。",
+        "数学与机器学习基础扎实，了解 CNN 和 Transformer 等架构，熟悉 PyTorch 或 TensorFlow。",
+        "熟练使用 Python、了解 Linux，能规范编程、分析实验。掌握 C++ 优先。",
+        "至少有一条方向的学习、研究或实践基础。三维视觉重建可涉及 MVS、NeRF、3DGS 或前馈模型。视觉语言与导航可涉及多模态模型训练、微调或导航。视觉定位可涉及相机几何、SLAM 或三维场景表达。",
+        "能读英文论文、复现方法和分析问题，并能沟通协作，在导师指导下推进研发。",
+        "加分：相关论文、竞赛、复现、开源或优质代码。用过 COLMAP、Open3D、PyTorch3D、Nerfstudio，或有推理加速、压缩量化、端侧部署、ROS 或实机调试经历。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "agibot-7649951888334588203",
+      "company": "智元机器人",
+      "title": "机器人数据工程实习生",
+      "original": "大数据工程开发实习生",
+      "cities": ["上海"],
+      "field": "数据科学",
+      "type": "企业实习",
+      "degree": "硕士及以上在读",
+      "cohort": "要求硕士及以上在读，未注明毕业届别。",
+      "attendance": "每周不少于 3 天，连续 3 个月及以上优先",
+      "quote": "具备 Python、SQL、数据分析、后端开发、机器学习、流程运营中的至少一项基础能力。",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "官网将统计等专业列为优先，工作包括多模态数据清洗和质检。有科研数据处理、Python、统计或数据分析经验的数理研究生可以考虑。",
+      "skills": ["Python / SQL", "数据分析", "数据质量"],
+      "summary": "支持点云、图像等多模态数据的清洗、样本筛选和质量评估，也可能参与数据平台工具开发。",
+      "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7649951888334588203/detail",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "硕士及以上在读。计算机、AI、数据科学、自动化、机器人、统计或信息管理相关背景优先。",
+        "对具身智能、多模态数据、AI 数据集或数据平台感兴趣，在 Python、SQL、分析、后端、机器学习或流程运营方面至少具备一项基础能力。",
+        "工作细致主动，能稳定推进事项并沟通和撰写文档，有学习意愿和动手能力。",
+        "每周至少 3 天，可连续实习 3 个月及以上者优先。",
+        "加分：做过后端、可视化或大数据平台等项目，或了解 Spark、Flink、Argo Workflows、ROS、rosbag、MCAP 等。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "agibot-7714158217568454950",
+      "company": "智元机器人",
+      "title": "机器人交互产品实习生",
+      "original": "机器人多模态交互产品实习生",
+      "cities": ["上海"],
+      "field": "产品",
+      "type": "企业实习",
+      "degree": "本科及以上在读",
+      "cohort": "面向在读生，未注明毕业届别。",
+      "attendance": "每周 5 天，至少 3 个月",
+      "quote": "本科及以上在读，专业不限，每周出勤 5 天，可实习 3 个月以上",
+      "fit": {"general": "open"},
+      "fitReason": "官网不限专业，重点考察需求拆解、结构化写作及对 AI 产品的实践兴趣。",
+      "skills": ["需求调研", "产品文档", "产品指标", "AI 应用"],
+      "summary": "跟踪机器人多模态交互的使用场景和用户反馈，撰写产品需求文档，并参与仿真和评测平台的功能设计。",
+      "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7714158217568454950/detail",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，专业不限。每周可出勤 5 天，至少实习 3 个月。",
+        "逻辑与写作能力强，能制作结构化文档，对 AI 产品感兴趣并做过自主尝试。",
+        "重点看主动推进模糊问题的能力，以及理解新问题、迁移经验和学习的速度。",
+        "加分：有 Agent、LLM、提示词或 RAG 的实践，了解语音、视觉、自然语言等多模态交互，或有机器人、智能座舱、互联网 Agent 实习经历。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "nio-a121120",
+      "company": "蔚来",
+      "title": "运营实习生",
+      "original": "运营实习生（A121120）",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "degree": "本科或研究生在读",
+      "cohort": "未注明毕业届别，官网优先本科三年级或研究生二年级。",
+      "attendance": "每个工作日到岗，至少 3 个月，6 个月最佳",
+      "quote": "本科或研究生在读，专业不限，本科大三或研究生二年级为佳",
+      "fit": {"general": "open"},
+      "fitReason": "官网接受各专业。适合具备 Excel 数据分析、执行和项目协调能力，且能工作日到岗的同学。",
+      "skills": ["Excel", "运营分析", "项目协调"],
+      "summary": "协助整理和分析运营数据，并跟踪项目执行及进度。",
+      "url": "https://nio.jobs.feishu.cn/intern/position/7713851044774168886/detail",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科生或研究生在读，专业不限。大三或研二优先。",
+        "工作日需出勤，连续实习至少 3 个月，6 个月最理想。特殊情况每月可请假 1–2 天。",
+        "逻辑分析、交流协调和团队合作能力良好，具备数字化工具应用基础。",
+        "文字表达和活动策划能力较好。",
+        "工作积极、细致负责，能主动学习并总结。",
+        "熟练操作 Excel、PowerPoint 和 Word。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "agibot-7700835792591898921",
+      "company": "智元机器人",
+      "title": "数据采集资源运营实习生",
+      "original": "数采资源开发实习生",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "degree": "本科及以上在读",
+      "cohort": "未注明毕业届别，官网优先考虑研一、研二学生。",
+      "attendance": "每周 4 天，至少 3 个月",
+      "quote": "专业不限",
+      "fit": {"general": "open"},
+      "fitReason": "官网接受各专业。主要能力是项目进度跟踪、跨团队协调和基础数据统计。",
+      "skills": ["基础数据统计", "项目协调", "供应商沟通"],
+      "summary": "协助具身数据采集资源的开发对接，整理供应商信息并跟进交付。",
+      "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7700835792591898921/detail",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，专业不限。大三、大四、研一、研二以及商科或计算机相关背景优先。",
+        "能连续实习至少 3 个月，每周到岗至少 4 天。",
+        "沟通顺畅，做事认真负责，熟悉 Office。",
+        "加分：关注 AI、数据采集或具身智能并具备基础认知。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "red-23140",
+      "company": "小红书",
+      "title": "HR 招聘实习生",
+      "original": "HR实习生（招聘）",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "degree": "本科及以上",
+      "cohort": "职位页未注明毕业届别。",
+      "attendance": "每周 5 天，至少 6 个月",
+      "quote": "专业不限",
+      "fit": {"general": "open"},
+      "fitReason": "可用 Excel 或其他工具整理招聘数据。岗位也需要良好的沟通和候选人跟进能力。",
+      "skills": ["数据统计", "候选人沟通", "招聘流程"],
+      "summary": "协助招聘流程、候选人沟通和招聘数据统计。",
+      "url": "https://job.xiaohongshu.com/campus/position/23140",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "专业不限，人力资源方向优先。",
+        "每周 5 天、至少 6 个月，职位原帖未注明毕业届别。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "optiver-sh-qr-summer-2028",
+      "company": "Optiver",
+      "title": "2028 暑期量化研究实习",
+      "original": "Expressions of Interest - Quantitative Research Internship, Bachelor or Master (Summer 2028 - Shanghai)",
+      "cities": ["上海"],
+      "field": "量化研究",
+      "type": "暑期实习 · 意向登记",
+      "degree": "本科或硕士在读",
+      "cohort": "官网明确面向 2029 年毕业的在读本科生或硕士生。目前开放意向登记。",
+      "attendance": "2028 年暑期，持续 8 周",
+      "quote": "Majoring in a quantitative field.",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "岗位要求定量专业及概率统计基础。数学建模、计算物理或带有数据分析的研究项目都能展示相关能力，还需有编程及英语沟通能力。",
+      "skills": ["概率统计", "Python / C++", "时间序列", "英语"],
+      "summary": "参加量化交易培训并参与统计模型、风险建模或定价研究。登记时按官网要求提交英文简历和成绩单。",
+      "url": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/",
+      "salary": "有薪酬和奖金，金额未披露",
+      "salaryUrl": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "定量类专业本科或硕士在读，预计于 2029 年毕业。",
+        "掌握概率和统计，有机器学习或时间序列经历尤佳。",
+        "有编程经验，C、C++、Python、Java 等均可，Python 优先，能处理大型数据集。",
+        "具备好奇心和批判性思维，喜欢定量问题和动态协作环境，能在短时间内独立、系统地完成项目。",
+        "英语口头和书面表达清晰，愿与行业同事协作和持续学习。",
+        "申请资料用英文提交，包括简历和适用阶段的学术成绩单。每个岗位每年限申一次。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "disney-cn-3485686",
+      "company": "上海迪士尼度假区",
+      "companyAlias": "Disney",
+      "title": "计划与分析实习生",
+      "original": "计划与分析实习生Intern-Planning & Analysis",
+      "cities": ["上海"],
+      "field": "数据科学",
+      "type": "企业实习",
+      "degree": "相关专业本科学历及以上优先",
+      "cohort": "官网未列毕业届别，具备本科学历的在读硕士可关注，专业属于优先项。",
+      "attendance": "每周至少 3 天，5 天优先，连续至少 6 个月",
+      "quote": "拥有商业管理、信息技术、统计学、计算机相关专业本科学历及以上优先",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "工作涉及工作量预测和数据校验。有统计分析、Excel、VBA 或其他数据处理脚本经验的数理生可以考虑，官网还要求中英文书面和口语能力。",
+      "skills": ["Excel", "VBA 或其他编程语言", "数据校验", "工作量预测"],
+      "summary": "分析客流运营所需的人力数据，汇总出勤数据、预测工作量和支持排班。",
+      "published": "2026-10-19",
+      "url": "https://chinajobs.disneycareers.cn/zh-hans/工作/上海/计划与分析实习生intern-planning-and-analysis/49384/102147425952",
+      "salary": "官网列为时薪，金额未披露",
+      "salaryUrl": "https://chinajobs.disneycareers.cn/zh-hans/工作/上海/计划与分析实习生intern-planning-and-analysis/49384/102147425952",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "商业管理、信息技术、统计、计算机相关专业本科及以上学历优先。",
+        "可连续实习至少 6 个月，每周至少 3 天，能每周 5 天优先。",
+        "熟练使用 Windows、Office 和常用办公软件，能读懂并使用至少一种编程语言，例如 VBA。",
+        "能审慎处理机密及敏感信息，独立应对多个紧急事项，在压力下准确按期交付。",
+        "沟通、影响和跨层级协作能力良好，善于分析并处理复杂或紧急问题。",
+        "中英文口语与写作水平熟练。"
+      ],
+      "requirementsComplete": true
+    },
+    {
+      "id": "qima-744000115604927",
+      "company": "启迈检测",
+      "companyAlias": "QIMA",
+      "title": "实验室质量助理实习生",
+      "original": "QA Intern",
+      "cities": ["上海"],
+      "field": "实验与质量",
+      "type": "企业实习",
+      "workMode": "onsite",
+      "degree": "大专及以上",
+      "cohort": "未注明毕业届别，招聘页要求大专及以上学历。",
+      "attendance": "上海现场，出勤与总时长未注明",
+      "quote": "大专及以上，专业不限 (化学相关背景优先考虑)",
+      "fit": {"general": "open"},
+      "fitReason": "岗位不限专业。有实验室记录、数据核对和基础英语读写经验的数理研究生可关注。",
+      "skills": ["实验室质量支持", "文件整理", "英语"],
+      "summary": "在检测实验室协助质量体系维护和日常文件管理。",
+      "url": "https://jobs.smartrecruiters.com/QIMA/744000115604927-qa-intern",
+      "published": "2026-03-19",
+      "salary": "3,500–4,000 元/月",
+      "salaryUrl": "https://jobs.smartrecruiters.com/QIMA/744000115604927-qa-intern",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "招聘主体为启迈检测（上海）有限公司。QIMA 投资方公开资料披露其服务超过 3 万家企业客户，业务覆盖检验、检测与认证。",
+          "sources": [
+            {"label": "QIMA 投资方企业介绍", "url": "https://www.ta.com/portfolio/investments/qima/"},
+            {"label": "QIMA 公司简介", "url": "https://www.qima.com/about"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "大专及以上，专业不限，化学相关背景优先。",
+        "具备基本英文读写能力。",
+        "沟通及表达良好，主动独立，能和团队合作。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "baidu-j105730",
+      "company": "百度",
+      "title": "Agent 产品实习生",
+      "original": "Agent产品实习生（J105730）",
+      "cities": ["上海"],
+      "field": "产品",
+      "type": "日常实习",
+      "degree": "本科及以上，理工科优先匹配",
+      "cohort": "百度日常实习项目面向在校生且不限毕业时间。",
+      "attendance": "日常实习项目至少 3 个月，详见岗位要求",
+      "quote": "计算机、AI、数学等理工科背景，具备编程和技术理解能力",
+      "fit": {"math": "official"},
+      "fitReason": "官网明确列出数学背景。适合既懂编程又能做需求拆解、组织产品迭代的数理学生。",
+      "skills": ["产品需求", "Agent", "编程", "项目推进"],
+      "summary": "参与 Agent 产品方案设计、行业调研和功能迭代。",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/8930fd37-ded0-439d-b859-446bbc09ddd8",
+      "policyUrl": "https://talent.baidu.com/jobs/",
+      "policyLabel": "百度实习项目说明",
+      "published": "2026-09-24",
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "计算机、AI、数学等理工科背景，具备编程和技术理解能力。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "seer-7685601074112268570",
+      "company": "仙工智能",
+      "title": "机械臂算法实习生",
+      "original": "机械臂算法实习生",
+      "cities": ["上海"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "相关领域硕士或博士在读",
+      "cohort": "官网面向相关领域在读硕士或博士，未注明毕业届别。",
+      "attendance": "每周至少 4 天，至少 3 个月",
+      "quote": "计算机科学、机器人、自动化、控制工程、机械工程或相关领域在读硕士或博士生",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "工作包含运动规划、轨迹优化和仿真验证。适合有数值优化、机器人运动学或动力学项目并能用 C++ 或 Python 实现算法的数理生。",
+      "skills": ["轨迹优化", "机器人仿真", "C++ / Python", "ROS / MuJoCo"],
+      "summary": "协助开发与测试机械臂运动规划模块，搭建仿真场景、分析轨迹和调试数据。",
+      "url": "https://seer-group.jobs.feishu.cn/campus/position/7685601074112268570/detail",
+      "companyTypes": [
+        {
+          "type": "littleGiant",
+          "detail": "招聘企业为上海仙工智能科技股份有限公司。港交所刊发的正式招股章程披露，公司于 2025 年获认定为国家级专精特新重点“小巨人”。",
+          "sources": [
+            {"label": "港交所披露的正式招股章程", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061500013.pdf#page=78"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "计算机、机器人、自动化、控制、机械工程或相关领域在读硕士或博士。",
+        "具备自主学习能力，对机器人领域有兴趣，能理解基础算法。",
+        "具备 C++ 或 Python 编程基础，有机器人仿真或 ROS 相关经验更贴合。",
+        "每周至少 4 天，连续至少 3 个月。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "seer-7686450415478524214",
+      "company": "仙工智能",
+      "title": "产品经理实习生",
+      "original": "产品经理（实习）",
+      "cities": ["上海"],
+      "field": "产品",
+      "type": "企业实习",
+      "degree": "本科及以上在读",
+      "cohort": "官网要求在读，未注明毕业届别。",
+      "attendance": "每周至少 4 天，至少 3 个月",
+      "quote": "本科及以上在读学生，理工科、市场营销、新媒体、设计等相关专业优先",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "官网将理工科列为优先。对产品功能测试、用户问题梳理或数据复盘感兴趣的数理生可关注。",
+      "skills": ["需求整理", "产品测试", "数据复盘", "产品文档"],
+      "summary": "参与需求梳理、功能测试、用户反馈跟进和数据复盘。",
+      "url": "https://seer-group.jobs.feishu.cn/campus/position/7686450415478524214/detail",
+      "companyTypes": [
+        {
+          "type": "littleGiant",
+          "detail": "招聘企业为上海仙工智能科技股份有限公司。港交所刊发的正式招股章程披露，公司于 2025 年获认定为国家级专精特新重点“小巨人”。",
+          "sources": [
+            {"label": "港交所披露的正式招股章程", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061500013.pdf#page=78"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，理工科、市场营销、新媒体、设计等专业优先。",
+        "具备调研、文档和原型相关的产品基础，有编程或 AI 工具经验优先。",
+        "每周至少 4 天，连续至少 3 个月。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "apple-200691503",
+      "company": "Apple",
+      "title": "差旅运营实习生",
+      "original": "Apple Travel China Intern - Shanghai",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "workMode": "onsite",
+      "degree": "本科或硕士在读",
+      "cohort": "官网要求在读本硕，未注明毕业届别。",
+      "attendance": "全职，每周 5 天，持续 6 个月",
+      "quote": "Strong proficiency in spreadsheet and presentation tools",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "岗位看重表格处理、数据汇总和中英文沟通。有科研数据整理、核对与项目协调经验的数理研究生可以关注。",
+      "skills": ["Excel / Numbers", "数据汇总", "中英文沟通", "跨团队协调"],
+      "summary": "在中国区差旅团队协助管理差旅项目、数据核对、内部沟通和运营支持。",
+      "url": "https://jobs.apple.com/en-us/details/200691503/apple-travel-china-intern-shanghai",
+      "published": "2026-11-10",
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "Apple 位列 2026 年《财富》世界 500 强第 6 位。",
+          "sources": [
+            {"label": "2026 年《财富》世界 500 强", "url": "https://www.fortune.com/ranking/global500/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科或硕士在读。",
+        "熟悉电子表格和演示工具，具备数据整理、核对和沟通能力。",
+        "每周 5 天，连续 6 个月。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "shlaser-n2ur6rs4rxfv",
+      "company": "上海市激光技术研究所",
+      "title": "激光设备光学工程实习",
+      "original": "激光设备光学工程师",
+      "cities": ["上海"],
+      "field": "光学与硬件",
+      "type": "企业实习",
+      "degree": "原帖标硕士及以上，在读资格待确认",
+      "cohort": "原帖未限定毕业届别，也未说明在读硕士是否满足学历要求。建议投递前向招聘方确认。",
+      "attendance": "每周 5 天，6 个月，原帖截止 2027-07-16",
+      "quote": "熟悉光学原理，具有扎实的几何光学、物理光学基础，熟练运用Zemax等其他光学设计软件",
+      "fit": {"physics": "skills"},
+      "fitReason": "物理光学、激光实验和光路搭建经验与岗位直接相关。岗位还看重超短脉冲激光微加工经验，并需确认在读资格。",
+      "skills": ["光学设计", "Zemax", "激光微加工"],
+      "summary": "参与超短脉冲激光设备光学模块设计、光路搭建和精密加工工艺开发。",
+      "url": "https://www.shixiseng.com/intern/inn_n2ur6rs4rxfv",
+      "salary": "100–120 元/天",
+      "salaryUrl": "https://www.shixiseng.com/intern/inn_n2ur6rs4rxfv",
+      "companyTypes": [
+        {
+          "type": "specialized",
+          "detail": "上海市激光技术研究所有限公司列入上海市经信委正式公布的 2023 年第四批名单，徐汇区序号 170。该批认定于 2024 年 2 月发布，有效期三年。",
+          "sources": [
+            {"label": "上海市政府公布的正式名单", "url": "https://www.shanghai.gov.cn/qtsj/20250610/eceb343e67e44d2483802454ee318297.html"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "光学工程相关方向，原帖列硕士及以上，需确认硕士在读是否符合。",
+        "具备激光微加工装置开发及超短脉冲加工研究经验。",
+        "掌握几何光学和物理光学，熟练用 Zemax 或相关光学设计软件。",
+        "有工业激光、应用设计和光机整体设计经验者优先。",
+        "具备动手、沟通与协作能力。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "espressif-sh-pm-intern-20261023",
+      "company": "乐鑫科技",
+      "title": "项目管理实习生",
+      "original": "项目管理实习生",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "日常实习",
+      "degree": "本科及以上在读",
+      "cohort": "官网日常实习面向在读学生，岗位未注明毕业届别。",
+      "attendance": "每周至少 4 天，至少 3 个月",
+      "quote": "本科及以上学历在读，专业不限，管理类、理工科相关专业优先",
+      "fit": {"general": "open"},
+      "fitReason": "官网不限专业且优先考虑理工科。适合希望把科研项目协调、进度跟踪、数据整理经验用到企业项目上的同学。",
+      "skills": ["项目进度跟踪", "跨团队协调", "流程优化"],
+      "summary": "协助跟进项目进度和关键节点，并用 AI 和自动化工具优化日常流程。",
+      "url": "https://www.espressif.com/zh-hans/join-us/job-search?field_job_classification_tid%5B13%5D=2571&field_job_classification_tid%5B8%5D=2573",
+      "published": "2026-10-23",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "乐鑫信息科技（上海）股份有限公司 2025 年年度报告披露，Wi‑Fi MCU 物联网通信芯片及模组获工信部制造业单项冠军认定。",
+          "sources": [
+            {"label": "乐鑫科技 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225022455.PDF#page=35"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，不限专业，管理或理工相关专业优先。",
+        "具备逻辑思维与组织协调能力，能合理安排任务优先级。",
+        "沟通清晰，能推进工作落实，注重细节、执行力和交付。",
+        "每周至少 4 天，持续至少 3 个月，长期实习优先。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "shanshu-469381",
+      "company": "杉数科技",
+      "title": "运筹优化算法实习生",
+      "original": "算法实习生-运筹优化方向",
+      "cities": ["上海", "北京", "广州"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "本科及以上",
+      "cohort": "原帖未注明毕业届别，专业方向中优先考虑运筹学等背景。",
+      "attendance": "每周至少 3 天，至少 3 个月，原帖截止 2027-02-28",
+      "quote": "运筹学/工业工程/系统工程/管理科学等专业优先",
+      "fit": {"math": "skills"},
+      "fitReason": "工作涉及数学规划、离散优化与求解器。适合有运筹优化建模和算法实践的数学研究生。",
+      "skills": ["运筹优化", "数学规划", "求解器", "编程"],
+      "summary": "辅助构建并求解实际业务中的优化问题，参与建模、算法测试与项目验证。",
+      "url": "https://career.cuhk.edu.cn/job/view/id/469381",
+      "published": "2026-09-08",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "招聘主体为杉数科技（上海）有限公司。上海市普陀区政府介绍其自主研发国产数学规划求解器，相关技术已用于 20 多个细分行业。",
+          "sources": [
+            {"label": "上海市普陀区政府企业报道", "url": "https://www.shpt.gov.cn/tupianxinwen/20260729/971780.html"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上，运筹学、工业工程、系统工程、管理科学相关专业优先。",
+        "有典型优化模型和求解器相关经验。",
+        "每周至少 3 天，连续至少 3 个月。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "dewu-7713880939785226538",
+      "company": "得物",
+      "title": "算法实习生",
+      "original": "算法实习生",
+      "cities": ["上海"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "本科及以上在读",
+      "cohort": "本科及以上在读，未限定毕业届别。",
+      "attendance": "每周至少 4 天，实习 4–6 个月",
+      "quote": "计算机、自动化、数学、统计等相关专业，本科及以上在读",
+      "skills": ["Python", "Linux", "A/B 实验"],
+      "summary": "数学专业列于招聘要求。参与交易体验分析、推荐策略和实验评估。",
+      "url": "https://poizon.jobs.feishu.cn/578078/position/7713880939785226538/detail",
+      "fit": {"math": "official"},
+      "fitReason": "数学专业列于招聘要求。参与交易体验分析、推荐策略和实验评估。",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "得物列于红杉中国官网公开被投企业名单，页面未披露投资轮次。",
+          "sources": [
+            {"label": "红杉中国被投企业名单", "url": "https://www.hongshan.com/companies/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "计算机、自动化、数学、统计等相关专业，本科及以上在读。",
+        "具备扎实的算法和工程编程基础，熟悉 Python 及 Linux 开发。",
+        "能跟踪文献与技术进展，独立调研并推进实验。",
+        "具备数据分析、逻辑梳理、问题抽象及跨团队沟通能力。",
+        "上海实习，每周至少 4 天，连续 4–6 个月。有大模型、Agent 或搜索推荐项目经历优先。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "dewu-7680848259640936745",
+      "company": "得物",
+      "title": "商业智能数据分析实习生",
+      "original": "商业智能数据分析实习生",
+      "cities": ["上海"],
+      "field": "数据科学",
+      "type": "企业实习",
+      "degree": "本科及以上在读",
+      "cohort": "本科及以上在读，未限定毕业届别。",
+      "attendance": "官网未注明",
+      "quote": "本科及以上学历在读，统计学、数学、计算机、经济学等相关专业优先",
+      "skills": ["SQL", "Python", "统计检验"],
+      "summary": "数学专业优先。需要能独立完成复杂 SQL 查询并理解实验、漏斗与留存分析。",
+      "url": "https://poizon.jobs.feishu.cn/index/position/7680848259640936745/detail",
+      "fit": {"math": "official"},
+      "fitReason": "数学专业优先。需要能独立完成复杂 SQL 查询并理解实验、漏斗与留存分析。",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "得物列于红杉中国官网公开被投企业名单，页面未披露投资轮次。",
+          "sources": [
+            {"label": "红杉中国被投企业名单", "url": "https://www.hongshan.com/companies/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，统计、数学、计算机、经济等专业优先。",
+        "能独立用 SQL 完成多表关联、窗口函数等查询，熟悉 pandas 或 NumPy 优先。",
+        "掌握 A/B 实验、漏斗及留存分析，理解统计显著性优先。",
+        "具备业务理解、数据敏感度及结构化写作能力，可以独立输出分析报告。",
+        "熟悉社区内容产品优先，对 AI 辅助数据分析感兴趣。具备主动性、责任心和跨团队协作能力。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "sereact-66e3b240",
+      "company": "Sereact",
+      "title": "人形机器人与具身智能研发实习",
+      "original": "R&D Intern – Humanoid Robotics & Physical AI",
+      "cities": ["斯图加特（德国）"],
+      "field": "AI 与科学计算",
+      "type": "海外实习",
+      "workMode": "hybrid",
+      "degree": "面向相关方向在读硕博",
+      "cohort": "面向相关方向在读硕博，未限定毕业届别。官网未说明签证支持或工作授权条件。",
+      "attendance": "全职，混合办公，时长未披露",
+      "quote": "Enrolled in a Master’s or PhD program in Robotics, Computer Science, Machine Learning, Control Engineering, or a related field",
+      "skills": ["机器学习", "机器人控制", "仿真与实机验证"],
+      "summary": "有控制、仿真或机器人学习项目的数理研究生可关注。要求德国评分 1.7 或更好，相关专业及成绩换算由招聘方确认。",
+      "url": "https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "有控制、仿真或机器人学习项目的数理研究生可关注。要求德国评分 1.7 或更好，相关专业及成绩换算由招聘方确认。",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "欧洲创投机构 Creandum 在 2025 年投资 Sereact。",
+          "sources": [
+            {"label": "Creandum 投资案例", "url": "https://creandum.com/commitments/sereact/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "在读机器人、计算机、机器学习、控制工程或相关方向硕士或博士，德国评分须达到 1.7 或更好。",
+        "该岗位位于德国斯图加特，采用混合办公。招聘原帖未披露工作授权或签证支持。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "tars-7711959236084156681",
+      "company": "它石智航",
+      "title": "具身智能模型算法实习生",
+      "original": "具身智能模型算法实习生",
+      "cities": ["上海"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "硕士及以上在读",
+      "cohort": "官网明确不限届别。",
+      "attendance": "连续至少 4 个月，每周天数未注明",
+      "quote": "硕士及以上在读，届别不限，可连续实习四个月及以上",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "适合有 PyTorch 模型训练、论文复现或机器人数据项目经历的数理研究生。",
+      "skills": ["PyTorch", "机器人学习", "模型训练"],
+      "summary": "参与具身智能模型训练与实验验证。",
+      "url": "https://tarsrobot.jobs.feishu.cn/021343/position/7711959236084156681/detail",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "2026 年 Pre-A 轮由红杉中国、高瓴创投与美团战投联合领投，启明创投复投。",
+          "sources": [
+            {"label": "恒旭资本融资公告", "url": "https://eng.hengxucapital.com/index.php?c=show&id=539"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "相关方向硕士及以上在读，毕业届别不限，至少连续实习 4 个月。",
+        "岗位面向人工智能、计算机、机器人、自动化、计算机视觉等方向。具身智能相关训练和研究经历与岗位匹配。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "tars-7681529159218219300",
+      "company": "它石智航",
+      "title": "机器人电子硬件实习生",
+      "original": "机器人电子硬件实习生",
+      "cities": ["上海"],
+      "field": "光学与硬件",
+      "type": "企业实习",
+      "degree": "本科或研究生在读",
+      "cohort": "官网面向 2027 届及以后在读生，覆盖 2029 届。",
+      "attendance": "每周至少 4 天，连续至少 4 个月",
+      "quote": "本科或研究生2027届及以后在读",
+      "fit": {"physics": "skills"},
+      "fitReason": "需要模拟或数字电路、EDA 和硬件实测项目经历。适合有电子实验基础的物理研究生。",
+      "skills": ["模拟与数字电路", "EDA", "硬件调试"],
+      "summary": "协助机器人电子硬件开发、测试和调试。",
+      "url": "https://tarsrobot.jobs.feishu.cn/021343/position/7681529159218219300/detail",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "2026 年 Pre-A 轮由红杉中国、高瓴创投与美团战投联合领投，启明创投复投。",
+          "sources": [
+            {"label": "恒旭资本融资公告", "url": "https://eng.hengxucapital.com/index.php?c=show&id=539"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "2027 届及以后毕业的在读本科生或研究生，每周至少 4 天、连续至少 4 个月。",
+        "具备电子硬件相关工程基础，岗位涉及模拟和数字电路、EDA 设计及硬件调试。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "horizon-6ab49f1e15a82a89c3060e27",
+      "company": "地平线",
+      "title": "感知算法实习生",
+      "original": "感知算法实习生",
+      "cities": ["上海", "北京", "成都"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别。",
+      "attendance": "每周至少 4 天，连续 6 个月及以上优先",
+      "quote": "硕士以上在读",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "需要视觉感知、雷达点云或 BEV 和 PyTorch 项目基础。数理训练可用在信号处理、几何建模与评测。",
+      "skills": ["视觉感知", "点云处理", "PyTorch"],
+      "summary": "参与智能驾驶感知算法开发和验证。",
+      "published": "2026-09-23",
+      "url": "https://wecruit.hotjob.cn/SU6409ef49bef57c635fd390a6/pb/posDetail.html?postId=6ab49f1e15a82a89c3060e27&postType=intern",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "红杉中国公开披露早期投资地平线，并多轮继续支持。",
+          "sources": [
+            {"label": "红杉中国地平线投资回顾", "url": "https://www.hongshan.com/article/%E7%A5%9D%E8%B4%BA%E5%9C%B0%E5%B9%B3%E7%BA%BF%EF%BC%81a-journey-beyond-the-horizon/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "相关方向硕士及以上在读。",
+        "涉及视觉感知、雷达点云或 BEV，申请时应对照官网的算法和项目要求。",
+        "现场每周至少 4 天，连续实习至少 6 个月者优先。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "minimax-7710128331056007478",
+      "company": "MiniMax",
+      "title": "数仓实习生",
+      "original": "数仓实习生",
+      "cities": ["上海", "北京"],
+      "field": "数据科学",
+      "type": "企业实习",
+      "degree": "本科及以上",
+      "cohort": "面向本科及以上在读，未注明毕业届别。",
+      "attendance": "官网未注明",
+      "quote": "统计学、数学",
+      "skills": ["SQL", "数据仓库", "ETL"],
+      "summary": "数学专业列于要求。适合有 SQL、数据建模或 Python 数据处理项目经历的同学。",
+      "fitReason": "数学专业列于要求。适合有 SQL、数据建模或 Python 数据处理项目经历的同学。",
+      "fit": {"math": "official"},
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7710128331056007478/detail",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "云启资本公开招聘入口将 MiniMax 列为被投企业。",
+          "sources": [
+            {"label": "云启资本被投企业招聘入口", "url": "https://s3tlxskbq3.jobs.feishu.cn/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，岗位专业要求涉及数学与统计学。",
+        "岗位要求涉及 SQL、数仓分层和 ETL，Python 数据处理经验与岗位相关。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "minimax-7711270034727913791",
+      "company": "MiniMax",
+      "title": "大模型算法工程师-后训练-日常实习",
+      "original": "大模型算法工程师-后训练-日常实习",
+      "cities": ["上海", "北京"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "本科及以上",
+      "cohort": "官网明确接受在校实习生，未注明毕业届别。",
+      "attendance": "官网未注明",
+      "quote": "计算机、人工智能、数学等相关专业本科及以上学历，面向应届毕业生及在校实习生",
+      "skills": ["机器学习", "Python", "PyTorch"],
+      "summary": "数学专业列于要求，需有机器学习基础及大模型或强化学习研究经历。",
+      "fitReason": "数学专业列于要求，需有机器学习基础及大模型或强化学习研究经历。",
+      "fit": {"math": "official"},
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7711270034727913791/detail",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "云启资本公开招聘入口将 MiniMax 列为被投企业。",
+          "sources": [
+            {"label": "云启资本被投企业招聘入口", "url": "https://s3tlxskbq3.jobs.feishu.cn/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "计算机、人工智能、数学等方向本科及以上学历，面向应届毕业生和在读实习生。",
+        "具备机器学习基础和 Python/PyTorch 实践，大模型或强化学习研究背景与岗位匹配。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "minimax-7623764909504006436",
+      "company": "MiniMax",
+      "title": "多模态-市场部实习生",
+      "original": "多模态-市场部实习生",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "degree": "本科及以上",
+      "cohort": "面向 2028 年及以后毕业的在读生，覆盖 2029 届。",
+      "attendance": "每周至少 4 天，连续至少 6 个月",
+      "quote": "28年及之后毕业",
+      "skills": ["数据复盘", "Excel", "英语"],
+      "summary": "营销或传播背景优先。有科技产品理解、资料归纳和数据分析经验的数理生可关注。",
+      "fitReason": "营销或传播背景优先。有科技产品理解、资料归纳和数据分析经验的数理生可关注。",
+      "fit": {"math": "skills", "physics": "skills"},
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/7623764909504006436/detail",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "云启资本公开招聘入口将 MiniMax 列为被投企业。",
+          "sources": [
+            {"label": "云启资本被投企业招聘入口", "url": "https://s3tlxskbq3.jobs.feishu.cn/"}
+          ]
+        }
+      ],
+      "addedOn": "2026-12-03",
+      "checkedOn": "2026-12-03",
+      "status": "active",
+      "requirements": [
+        "本科及以上在读，2028 年及以后毕业，市场营销或传播背景优先。",
+        "每周至少 4 天，连续实习至少 6 个月。",
+        "具备英文沟通、表格处理和活动复盘能力，对科技产品有兴趣。"
+      ],
+      "requirementsComplete": false
+    },
+    {
+      "id": "lumicross-ai-ops",
+      "company": "光启无界",
+      "companyAlias": "Lumicross",
+      "cities": ["上海"],
+      "type": "企业实习",
+      "degree": "本科或硕士在读",
+      "cohort": "官网未限定毕业届别",
+      "attendance": "至少 3 个月，每周至少 3 天",
+      "url": "https://lumicross.ai/zh/careers",
+      "salary": "面议",
+      "salaryUrl": "https://lumicross.ai/zh/careers",
+      "title": "运营实习生（AI产品方向）",
+      "field": "运营与项目",
+      "quote": "不限专业，市场营销/心理学/计算机专业优先",
+      "fit": {"general": "open"},
+      "fitReason": "专业不限。科研中形成的用户调研、数据整理和结构化汇报能力可以迁移。",
+      "skills": ["Excel", "PowerPoint", "用户调研", "运营数据分析"],
+      "summary": "参与用户调研、社群与内容运营、增长策略和产品数据分析。",
+      "original": "运营实习生（AI产品方向）",
+      "requirements": [
+        "本科或硕士在读，专业不限。",
+        "对 AI 产品有热情，擅长沟通和文案写作。",
+        "对数据敏感，能独立执行工作，熟练使用 Excel 和 PPT。",
+        "优先：市场营销、心理学或计算机背景优先。",
+        "优先：有新媒体运营或用户研究经验优先。"
+      ],
+      "workMode": "remote",
+      "workLocationTerms": "招聘页列上海或远程两种选择。未公布远程办公的地域、时区限制或协作时间，也未写需定期到岗。",
+      "requirementsComplete": true,
+      "addedOn": "2026-12-04",
+      "checkedOn": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "id": "meshy-00b6328d",
+      "company": "Meshy AI",
+      "title": "生成式 AI 研究实习生",
+      "original": "Generative AI Researcher Intern",
+      "cities": ["上海", "北京", "深圳"],
+      "field": "AI 与科学计算",
+      "type": "企业实习",
+      "degree": "本科、硕士或博士在读",
+      "cohort": "优先 2026 年 9 月至 2027 年 9 月毕业，也接受之后毕业的申请者。希望实习生毕业后有意加入。",
+      "attendance": "全职至少 12 周",
+      "quote": "Open to undergraduate, master's, or PhD students",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "有几何表示、三维生成、张量编程和深度学习经验的数理研究生可关注。",
+      "skills": ["Python", "Transformer", "张量编程", "三维生成"],
+      "summary": "训练和微调三维生成模型，研究网格表示或材质生成。",
+      "url": "https://jobs.ashbyhq.com/meshy/00b6328d-8c32-4b91-aafa-51434e965f37/",
+      "requirements": [
+        "可参加至少 12 周的全职实习。本科、硕士或博士在读皆可。",
+        "有毕业后加入公司的意向。优先 2026 年 9 月至 2027 年 9 月毕业者，也考虑更晚毕业的同学。",
+        "技术基础扎实，愿意探索创新方向并承担有挑战的任务。",
+        "能动手开展研究，在节奏快的团队里自主管理工作、高效协作。",
+        "深入理解 Transformer 架构，擅长 Python 和张量编程，愿意探索超越线性序列的 AI 表示，理解规模扩展的重要性。",
+        "能把研究目标拆解为可执行的研究和工程步骤，推进落地，并清楚表达复杂技术问题。",
+        "乐于检验新想法并分享，关注研究结果对使用者与工程团队的实际影响。"
+      ],
+      "workMode": "hybrid",
+      "workLocationTerms": "招聘方在 ATS 标示 Hybrid，可选上海、北京、深圳。每周必须到岗天数未披露。",
+      "requirementsComplete": true,
+      "addedOn": "2026-12-04",
+      "checkedOn": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "id": "shimo-overseas-social-intern",
+      "company": "石墨文档",
+      "title": "海外社媒运营实习生（远程）",
+      "original": "海外社媒运营实习生（远程）",
+      "cities": ["武汉"],
+      "type": "企业实习",
+      "degree": "学历、专业和年级不限",
+      "cohort": "原帖不限学历、专业或年级，2029 届可投；截止 2026-12-18。",
+      "attendance": "尽快开始；建议连续至少 3 个月，每周稳定投入 5 天。",
+      "url": "https://www.shixiseng.com/intern/inn_h0rfbtjh72aq",
+      "salary": "面议，另有内容与用户增长激励",
+      "salaryUrl": "https://www.shixiseng.com/intern/inn_h0rfbtjh72aq",
+      "field": "运营与项目",
+      "quote": "学历、专业、年级不限",
+      "fit": {"general": "open"},
+      "fitReason": "原帖不限专业。有内容创作、社群运营、外语或增长数据复盘能力的数理研究生可投。",
+      "skills": ["海外社媒", "内容策划", "增长运营", "基础视频剪辑"],
+      "summary": "参与海外社区运营、内容创作、反馈整理、增长活动及合作渠道拓展。",
+      "workMode": "remote",
+      "workLocationTerms": "武汉为招聘平台登记城市，公告写明可远程协作，未列到岗要求或地点、时区限制。",
+      "requirementsComplete": true,
+      "requirements": [
+        "必备：关注海外互联网热点、文化和社区话题，能把它们转化为内容选题。",
+        "优先：有海外生活经历、在海外大学就读，或英语、法语、日语、韩语、西班牙语口语能力突出。",
+        "必备：能写文案、选题或制作基础短视频。会用剪映、CapCut 或 Premiere 者优先。",
+        "学历、专业和年级不限。",
+        "必备：沟通、学习和执行能力良好，愿意分享和接受反馈，可稳定远程协作。",
+        "加分：内容创作、社媒或社群运营、活动策划、校园组织经历，或熟悉并愿尝试 AI 工具。"
+      ],
+      "addedOn": "2026-12-04",
+      "checkedOn": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "id": "picwiz-8vvqqbhievnw",
+      "company": "PicWiz AI",
+      "title": "产品运营实习生",
+      "original": "产品运营实习生（远程实习）",
+      "cities": ["远程"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "degree": "本科及以上在读",
+      "cohort": "企业原帖不限年级和专业。",
+      "attendance": "平台列每周 5 天、3 个月，截止 2027-01-18",
+      "workMode": "remote",
+      "workLocationTerms": "企业原帖明确远程。平台登记地点为北京，原帖未披露远程地域或时区限制。",
+      "quote": "本科及以上在校生，不限年级、不限专业，可远程实习",
+      "fit": {"general": "open"},
+      "fitReason": "不限专业，适合有内容创作、用户研究、数据复盘或科技产品兴趣的同学。",
+      "summary": "参与 AI 产品内容运营、用户增长和需求调研。",
+      "skills": ["文案", "社媒运营", "用户调研"],
+      "salary": "面议",
+      "salaryUrl": "https://www.shixiseng.com/intern/inn_8vvqqbhievnw",
+      "url": "https://www.shixiseng.com/intern/inn_8vvqqbhievnw",
+      "requirementsComplete": true,
+      "requirements": [
+        "本科及以上在读，毕业届别和专业不限，可远程。",
+        "经常使用小红书、抖音、TikTok 等平台，能判断热点和内容传播机会。",
+        "对互联网、AI 产品、内容运营或增长感兴趣。",
+        "具备文案写作、学习和执行能力，能在创业团队主动推进任务。",
+        "优先考虑做过账号或社群运营、校园推广、用户调研、用过 AI 工具或有互联网实习经验的同学。"
+      ],
+      "addedOn": "2026-12-04",
+      "checkedOn": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "id": "apple-200693369",
+      "company": "Apple",
+      "title": "环境运营与供应链追溯实习生",
+      "original": "Environment Operations Intern",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "workMode": "onsite",
+      "workLocationTerms": "上海现场办公，全职每周 40 小时，连续 3 个月。",
+      "degree": "硕士在读",
+      "cohort": "面向相关定量学科硕士在读生，官网未限定毕业届别。",
+      "attendance": "全职，每周 40 小时，持续 3 个月",
+      "quote": "Master’s degree student in Operations Research, Data Science, Industrial Engineering, Supply Chain Management, Information Systems, or related quantitative disciplines.",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "岗位明确面向定量学科硕士并看重数据分析、定量建模与系统逻辑（Python、SQL、Power BI 或高级 Excel 建模加分），数理研究生科研数据处理背景高度契合。",
+      "skills": ["Python / SQL", "数据分析", "定量建模", "Power BI / Excel", "供应链追溯"],
+      "summary": "在 Apple 环境与供应链创新（ESCI）再生材料声明团队，协助梳理供应链追溯流程、整理系统需求、参与内部工程平台新功能测试与试点落地。",
+      "requirements": [
+        "运筹学、数据科学、工业工程、供应链管理、信息系统或相关定量学科在读硕士研究生。",
+        "具备扎实的数据分析、定量建模或系统逻辑基础（有 Python、SQL、Power BI 或高级 Excel 建模经验者加分）。",
+        "可参加连续 3 个月的全职实习（每周 40 小时）。",
+        "具备优秀的中英文口头与书面沟通能力。",
+        "优先：具备多任务并行处理与项目管理经验。",
+        "优先：对再生材料、供应链可追溯性或环境数据有热情。",
+        "优先：分析能力强，善于从复杂的数据和流程中提炼核心结论。",
+        "优先：能将繁琐细致的业务流程转化为清晰易懂的跨团队沟通信息。"
+      ],
+      "requirementsComplete": true,
+      "published": "2026-11-12",
+      "addedOn": "2026-12-06",
+      "checkedOn": "2026-12-06",
+      "status": "active",
+      "url": "https://jobs.apple.com/en-us/details/200693369/environment-operations-intern",
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "Apple 位列 2026 年《财富》世界 500 强第 6 位。",
+          "sources": [
+            {"label": "2026 年《财富》世界 500 强", "url": "https://www.fortune.com/ranking/global500/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apple-200691894",
+      "company": "Apple",
+      "title": "全球采购与供应链管理实习生",
+      "original": "Global Sourcing and Supply Manager, Intern",
+      "cities": ["上海"],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "workMode": "hybrid",
+      "workLocationTerms": "Apple 招聘页标注上海，且注明 Home Office: Yes（支持弹性/居家办公，具体到岗频次以团队安排为准）。",
+      "degree": "本科及以上",
+      "cohort": "面向本硕在读学生，官网未限定毕业届别。",
+      "attendance": "全职，每周 40 小时，实习总时长未注明",
+      "quote": "Bachelor’s degree or above; Practical experience with Artificial Intelligence and Machine Learning (AI/ML) and how they are shaping the future of supply chain; Good analytical and problem solving skills",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "官网未限定细分专业，强调分析与问题解决能力、中英文流利及 AI/ML 赋能供应链的实践视角，适合具备定量分析与跨团队协作潜力的数理研究生。",
+      "skills": ["供应链管理", "数据分析", "中英文流利", "AI/ML 应用"],
+      "summary": "与供应商、代工厂及 Apple 全球产品设计、质量、材料团队协同，参与关键物料的供需预测、产能规划、成本与采购策略管理，并接触 AI/ML 在供应链中的落地应用。",
+      "requirements": [
+        "本科及以上学历在读。",
+        "中英文流利，能与全球跨职能团队、供应商及代工厂顺畅沟通。",
+        "具备出色的分析与解决问题的能力，对 AI/ML 如何重塑供应链有实践认知者尤佳。",
+        "具备良好的沟通表达能力，学习速度快，能适应快节奏工作环境。",
+        "能够将商业洞察与定量思维应用于日常运营决策。",
+        "可配合团队与业务需要接受出差安排。",
+        "Apple 招聘页同时标注上海办公且 Home Office: Yes（具备弹性办公条件）。"
+      ],
+      "requirementsComplete": true,
+      "published": "2026-11-10",
+      "addedOn": "2026-12-06",
+      "checkedOn": "2026-12-06",
+      "status": "active",
+      "url": "https://jobs.apple.com/en-us/details/200691894-3715/global-sourcing-and-supply-manager-intern",
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "Apple 位列 2026 年《财富》世界 500 强第 6 位。",
+          "sources": [
+            {"label": "2026 年《财富》世界 500 强", "url": "https://www.fortune.com/ranking/global500/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apple-200688129",
+      "company": "Apple",
+      "title": "GNSS 卫星导航评估与实测实习生",
+      "original": "Global Navigation Satellite System Evaluation & Field Test Intern - Shanghai",
+      "cities": ["上海"],
+      "field": "光学与硬件",
+      "type": "企业实习",
+      "workMode": "onsite",
+      "workLocationTerms": "上海现场及外场实测（需操作参考定位系统与 RTK 基站采集实测数据）。",
+      "degree": "硕士或博士在读",
+      "cohort": "面向在读硕士或博士，官网未限定毕业届别；实习表现优异者有机会考虑留用。",
+      "attendance": "全职约 6 个月，每周 40 小时",
+      "quote": "Currently enrolled in an M.S. or Ph.D. program in Communication Engineering, Electrical Engineering, Telecommunications or a related field, with knowledge of Geomatics / Geodesy, Navigation, GNSS.",
+      "fit": {"math": "skills", "physics": "skills"},
+      "fitReason": "岗位深度涉及伪距/载波相位/多普勒观测量、大气延迟、卡尔曼滤波（EKF）及 Python 科学计算（NumPy/Pandas），与电磁/信号物理、数值滤波及科研数据分析背景高度贴合。",
+      "skills": ["Python / NumPy", "卡尔曼滤波", "GNSS / 传感器融合", "信号分析", "C++ 加分"],
+      "summary": "加入 Apple 现场设计工程（FDE）团队，使用战术级参考定位系统与 RTK 基站开展 GNSS 与传感器融合外场实测、竞品基准测试，并开发 Python 自动化遥测数据分析工具。",
+      "requirements": [
+        "通信工程、电子工程、电信或相关领域在读硕士或博士，具备测绘/大地测量、导航或 GNSS 相关知识。",
+        "可全职实习约 6 个月（每周 40 小时），表现优异者有机会在毕业后转为全职。",
+        "具备扎实的 GNSS 理论基础（伪距、载波相位、多普勒观测量、大气延迟及多星座系统）。",
+        "深入理解高精度定位（RTK、DGNSS、PPP）及 GNSS/INS 组合导航原理（卡尔曼滤波/EKF 与 IMU 误差模型）。",
+        "熟练使用 Python（如 Pandas、NumPy）进行自动化数据解析、遥测分析与科学计算。",
+        "具备 RINEX、NMEA-0183、Android GnssMeasurement 或二进制 GNSS/INS 日志等原始定位数据实战经验。",
+        "加分：有在 Android 设备采集、配置或分析原始 GNSS/传感器日志经验（GnssLogger、ADB 等）。",
+        "加分：有使用 NovAtel SPAN、Oxford OXTS、U-blox 或 RTK 基站进行外场真值采集的经验。",
+        "加分：熟悉 C++ 用于高性能算法验证或测试自动化工具开发。",
+        "具备扎实的问题排查能力，热衷于在消费级移动设备上定位边缘失效场景的根本原因。"
+      ],
+      "requirementsComplete": true,
+      "published": "2026-11-09",
+      "addedOn": "2026-12-06",
+      "checkedOn": "2026-12-06",
+      "status": "active",
+      "url": "https://jobs.apple.com/en-us/details/200688129-3715/global-navigation-satellite-system-evaluation-field-test-intern-shanghai",
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "Apple 位列 2026 年《财富》世界 500 强第 6 位。",
+          "sources": [
+            {"label": "2026 年《财富》世界 500 强", "url": "https://www.fortune.com/ranking/global500/"}
+          ]
+        }
+      ]
+    }
+  ]
+}

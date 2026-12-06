@@ -1,0 +1,152 @@
+{
+  "workday": [
+    {
+      "idPrefix": "nvidia",
+      "company": "英伟达",
+      "companyAlias": "NVIDIA",
+      "host": "https://nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite",
+      "queries": ["Shanghai Intern", "China Intern"],
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "kla",
+      "company": "科磊",
+      "companyAlias": "KLA",
+      "host": "https://kla.wd1.myworkdayjobs.com",
+      "tenant": "kla",
+      "site": "Search",
+      "queries": ["Shanghai Intern"],
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "半导体过程控制和良率管理供应商，产品覆盖晶圆和掩模的缺陷检测与量测。依据为 KLA 2026 财年年报。",
+          "sources": [
+            {
+              "label": "KLA 2026 财年年报",
+              "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "covestro",
+      "company": "科思创",
+      "companyAlias": "Covestro",
+      "host": "https://covestro.wd3.myworkdayjobs.com",
+      "tenant": "covestro",
+      "site": "cov_external",
+      "queries": ["Shanghai Intern"]
+    }
+  ],
+  "greenhouse": [
+    {
+      "idPrefix": "worldquant",
+      "company": "WorldQuant",
+      "companyAlias": "世坤",
+      "api": "https://boards-api.greenhouse.io/v1/boards/worldquant/jobs?content=true",
+      "defaultField": "量化研究"
+    },
+    {
+      "idPrefix": "man",
+      "company": "英仕曼集团",
+      "companyAlias": "Man Group",
+      "api": "https://boards-api.eu.greenhouse.io/v1/boards/mangroup/jobs?content=true",
+      "defaultField": "量化研究",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球独立主动投资管理机构。集团披露截至 2026 年 9 月底管理资产为 2709 亿美元。",
+          "sources": [
+            {
+              "label": "英仕曼投资者关系",
+              "url": "https://www.man.com/shareholder-relations"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ashby": [
+    {
+      "idPrefix": "meshy",
+      "company": "Meshy AI",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/meshy",
+      "defaultField": "AI 与科学计算"
+    },
+    {
+      "idPrefix": "sereact",
+      "company": "Sereact",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/sereact",
+      "defaultField": "AI 与科学计算",
+      "companyTypes": [
+        {
+          "type": "ventureBacked",
+          "detail": "欧洲创投机构 Creandum 在 2025 年投资 Sereact。",
+          "sources": [
+            {
+              "label": "Creandum 投资案例",
+              "url": "https://creandum.com/commitments/sereact/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "smartrecruiters": [
+    {
+      "idPrefix": "qima",
+      "company": "启迈检测",
+      "companyAlias": "QIMA",
+      "api": "https://api.smartrecruiters.com/v1/companies/QIMA/postings?q=intern&limit=50",
+      "defaultField": "实验与质量",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "招聘主体为启迈检测（上海）有限公司。QIMA 投资方公开资料披露其服务超过 3 万家企业客户，业务覆盖检验、检测与认证。",
+          "sources": [
+            {
+              "label": "QIMA 投资方企业介绍",
+              "url": "https://www.ta.com/portfolio/investments/qima/"
+            },
+            {
+              "label": "QIMA 公司简介",
+              "url": "https://www.qima.com/about"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "apple": {
+    "enabled": true,
+    "company": "Apple",
+    "searchApi": "https://jobs.apple.com/api/role/search",
+    "detailApi": "https://jobs.apple.com/api/role/detail",
+    "companyTypes": [
+      {
+        "type": "fortune500",
+        "detail": "Apple 位列 2026 年《财富》世界 500 强第 6 位。",
+        "sources": [
+          {
+            "label": "2026 年《财富》世界 500 强",
+            "url": "https://www.fortune.com/ranking/global500/"
+          }
+        ]
+      }
+    ]
+  }
+}

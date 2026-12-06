@@ -1,0 +1,14 @@
+/
+  Cache-Control: no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
+/data/*
+  Cache-Control: no-cache, must-revalidate
+
+/icon.svg
+  Cache-Control: public, max-age=86400
+
+/og-cover.svg
+  Cache-Control: public, max-age=86400
