@@ -411,146 +411,161 @@
     const ctx = canvas.getContext('2d');
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    // Background
-    ctx.fillStyle = '#f1f5f9';
+    // Canvas Background (Clarity 3.0 cool neutral)
+    ctx.fillStyle = '#f2f2f7';
     ctx.fillRect(0, 0, W, H);
 
-    // Top Hero Header
+    // Top Aurora Hero Header matching .today card
     const grad = ctx.createLinearGradient(0, 0, W, 310);
-    grad.addColorStop(0, '#0f2744');
-    grad.addColorStop(0.6, '#153b63');
-    grad.addColorStop(1, '#184e6f');
+    grad.addColorStop(0, '#0a1430');
+    grad.addColorStop(0.6, '#0e2250');
+    grad.addColorStop(1, '#0c2a5e');
     ctx.fillStyle = grad;
-    ctx.fillRect(0, 0, W, 300);
+    ctx.fillRect(0, 0, W, 306);
 
-    // Subtle grid on header
-    ctx.strokeStyle = 'rgba(138, 196, 224, 0.12)';
-    ctx.lineWidth = 1;
-    for (let x = 440; x < W; x += 34) {
+    const glowBlue = ctx.createRadialGradient(W * 0.92, 20, 10, W * 0.92, 20, 340);
+    glowBlue.addColorStop(0, 'rgba(41, 121, 255, 0.72)');
+    glowBlue.addColorStop(1, 'rgba(41, 121, 255, 0)');
+    ctx.fillStyle = glowBlue;
+    ctx.fillRect(0, 0, W, 306);
+
+    const glowTeal = ctx.createRadialGradient(40, 290, 10, 40, 290, 310);
+    glowTeal.addColorStop(0, 'rgba(20, 184, 166, 0.62)');
+    glowTeal.addColorStop(1, 'rgba(20, 184, 166, 0)');
+    ctx.fillStyle = glowTeal;
+    ctx.fillRect(0, 0, W, 306);
+
+    // Subtle orbital ellipses in header top-right
+    ctx.save();
+    ctx.translate(W - 95, 118);
+    for (const [deg, col] of [[-30, 'rgba(214,236,245,0.28)'], [30, 'rgba(127,227,211,0.34)']]) {
+      ctx.save();
+      ctx.rotate((deg * Math.PI) / 180);
       ctx.beginPath();
-      ctx.moveTo(x, 0);
-      ctx.lineTo(x, 300);
+      ctx.ellipse(0, 0, 126, 46, 0, 0, Math.PI * 2);
+      ctx.strokeStyle = col;
+      ctx.lineWidth = 2;
       ctx.stroke();
+      ctx.restore();
     }
-    for (let y = 34; y < 300; y += 34) {
-      ctx.beginPath();
-      ctx.moveTo(420, y);
-      ctx.lineTo(W, y);
-      ctx.stroke();
-    }
+    ctx.beginPath();
+    ctx.arc(0, 0, 10, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(123, 224, 207, 0.72)';
+    ctx.fill();
+    ctx.restore();
 
     // Header badge
-    ctx.fillStyle = '#7be0cf';
+    ctx.fillStyle = '#5cf2d6';
     ctx.beginPath();
     ctx.arc(54, 58, 5, 0, Math.PI * 2);
     ctx.fill();
 
-    ctx.fillStyle = '#c2e4ee';
+    ctx.fillStyle = 'rgba(255,255,255,0.82)';
     ctx.font = '600 20px "PingFang SC", "Microsoft YaHei", sans-serif';
     ctx.fillText('上海优先 · 2029 届 · 每日 09:00 自动更新', 70, 65);
 
     ctx.fillStyle = '#ffffff';
-    ctx.font = '700 44px "PingFang SC", "Microsoft YaHei", sans-serif';
+    ctx.font = '700 46px "PingFang SC", "Microsoft YaHei", sans-serif';
     ctx.fillText('数理实习观测站', 48, 134);
 
-    ctx.fillStyle = '#c9ddec';
+    ctx.fillStyle = 'rgba(255,255,255,0.78)';
     ctx.font = '400 22px "PingFang SC", "Microsoft YaHei", sans-serif';
     ctx.fillText('数学、物理与不限专业名企实习数据库', 48, 178);
 
     // Sync pill
-    roundRect(ctx, 48, 208, 282, 42, 21);
-    ctx.fillStyle = 'rgba(255,255,255,0.13)';
+    roundRect(ctx, 48, 208, 282, 40, 20);
+    ctx.fillStyle = 'rgba(255,255,255,0.15)';
     ctx.fill();
-    ctx.fillStyle = '#dff3f7';
+    ctx.fillStyle = '#ffffff';
     ctx.font = '600 18px "PingFang SC", "Microsoft YaHei", sans-serif';
-    ctx.fillText(`最新巡检：${(lastRun || '2026-12-06').replaceAll('-', '.')}`, 68, 236);
+    ctx.fillText(`最新巡检：${(lastRun || '2026-12-06').replaceAll('-', '.')}`, 68, 235);
 
     // Main White Card
-    roundRect(ctx, 36, 268, W - 72, 540, 22);
+    roundRect(ctx, 32, 268, W - 64, 540, 24);
     ctx.fillStyle = '#ffffff';
     ctx.fill();
-    ctx.strokeStyle = '#dbe4ee';
+    ctx.strokeStyle = 'rgba(60, 60, 67, 0.12)';
     ctx.lineWidth = 1.5;
     ctx.stroke();
 
     if (job) {
       // Single-Job Poster
-      ctx.fillStyle = '#1b5e58';
+      ctx.fillStyle = '#0a66ff';
       ctx.font = '600 21px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText(`${job.company} · ${job.field} · ${job.type}`, 70, 322);
+      ctx.fillText(`${job.company} · ${job.field} · ${job.type}`, 68, 322);
 
-      ctx.fillStyle = '#0f233a';
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '700 32px "PingFang SC", "Microsoft YaHei", sans-serif';
-      const titleLines = wrapLines(ctx, job.title, W - 144, 2);
-      titleLines.forEach((line, i) => ctx.fillText(line, 70, 370 + i * 44));
+      const titleLines = wrapLines(ctx, job.title, W - 140, 2);
+      titleLines.forEach((line, i) => ctx.fillText(line, 68, 370 + i * 44));
 
       const yAfterTitle = 370 + titleLines.length * 44;
       const modeText = job.workMode === 'remote' ? '全远程' : job.workMode === 'hybrid' ? '混合办公' : '现场办公';
       const metaText = `${job.cities.join(' / ')}  ·  ${modeText}  ·  ${job.degree}`;
-      ctx.fillStyle = '#475c70';
+      ctx.fillStyle = 'rgba(60, 60, 67, 0.74)';
       ctx.font = '500 20px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText(metaText, 70, yAfterTitle + 12);
+      ctx.fillText(metaText, 68, yAfterTitle + 12);
 
       if (job.salary) {
-        roundRect(ctx, 70, yAfterTitle + 32, 320, 36, 8);
-        ctx.fillStyle = '#fdf4e3';
+        roundRect(ctx, 68, yAfterTitle + 32, 324, 36, 10);
+        ctx.fillStyle = 'rgba(255, 149, 0, 0.13)';
         ctx.fill();
-        ctx.fillStyle = '#8b5a14';
+        ctx.fillStyle = '#c56a00';
         ctx.font = '600 18px "PingFang SC", "Microsoft YaHei", sans-serif';
-        ctx.fillText(`薪资参考：${job.salary}`, 84, yAfterTitle + 57);
+        ctx.fillText(`薪资参考：${job.salary}`, 82, yAfterTitle + 57);
       }
 
       const quoteY = yAfterTitle + (job.salary ? 88 : 44);
-      roundRect(ctx, 70, quoteY, W - 140, 114, 12);
-      ctx.fillStyle = '#ecf7f4';
+      roundRect(ctx, 68, quoteY, W - 136, 114, 14);
+      ctx.fillStyle = 'rgba(17, 168, 150, 0.11)';
       ctx.fill();
 
-      ctx.fillStyle = '#156256';
+      ctx.fillStyle = '#0b8f7f';
       ctx.font = '700 18px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('官网要求原文', 90, quoteY + 32);
+      ctx.fillText('官网要求原文', 88, quoteY + 32);
 
-      ctx.fillStyle = '#204d46';
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '500 19px "PingFang SC", "Microsoft YaHei", sans-serif';
-      const qLines = wrapLines(ctx, `“${job.quote}”`, W - 180, 2);
-      qLines.forEach((l, i) => ctx.fillText(l, 90, quoteY + 64 + i * 28));
+      const qLines = wrapLines(ctx, `“${job.quote}”`, W - 176, 2);
+      qLines.forEach((l, i) => ctx.fillText(l, 88, quoteY + 64 + i * 28));
 
       const reqY = quoteY + 144;
-      ctx.fillStyle = '#0f233a';
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '700 20px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('核心岗位摘要', 70, reqY);
+      ctx.fillText('核心岗位摘要', 68, reqY);
 
-      ctx.fillStyle = '#3f5368';
+      ctx.fillStyle = 'rgba(60, 60, 67, 0.78)';
       ctx.font = '400 19px "PingFang SC", "Microsoft YaHei", sans-serif';
-      const sLines = wrapLines(ctx, job.summary, W - 140, 3);
-      sLines.forEach((l, i) => ctx.fillText(l, 70, reqY + 36 + i * 30));
+      const sLines = wrapLines(ctx, job.summary, W - 136, 3);
+      sLines.forEach((l, i) => ctx.fillText(l, 68, reqY + 36 + i * 30));
     } else {
       // Whole-Site Poster
-      ctx.fillStyle = '#0f233a';
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '700 28px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('今日岗位观测概览', 70, 326);
+      ctx.fillText('今日岗位观测概览', 68, 326);
 
       const cards = [
-        [String(stats.active), '当前在招岗位', '#12365d'],
-        [String(stats.shanghai), '上海可选岗位', '#0f766e'],
-        [String(stats.remoteOrHybrid), '全远程 / 混合办公', '#1d5d8c'],
-        [String(stats.companies), '覆盖名企与机构', '#7c5115'],
+        [String(stats.active), '当前在招岗位', '#0a66ff'],
+        [String(stats.shanghai), '上海可选岗位', '#0b8f7f'],
+        [String(stats.remoteOrHybrid), '全远程 / 混合办公', '#6e4ff0'],
+        [String(stats.companies), '覆盖名企与机构', '#c56a00'],
       ];
       cards.forEach(([num, label, color], idx) => {
         const col = idx % 2;
         const row = Math.floor(idx / 2);
-        const bx = 70 + col * 314;
+        const bx = 68 + col * 316;
         const by = 356 + row * 124;
-        roundRect(ctx, bx, by, 294, 106, 14);
-        ctx.fillStyle = '#f6f9fc';
+        roundRect(ctx, bx, by, 296, 106, 16);
+        ctx.fillStyle = '#f7f8fc';
         ctx.fill();
-        ctx.strokeStyle = '#e1e9f2';
+        ctx.strokeStyle = 'rgba(60, 60, 67, 0.1)';
         ctx.lineWidth = 1;
         ctx.stroke();
 
         ctx.fillStyle = color;
-        ctx.font = '700 38px Consolas, "PingFang SC", sans-serif';
+        ctx.font = '700 40px "SF Pro Display", Consolas, "PingFang SC", sans-serif';
         ctx.fillText(num, bx + 22, by + 54);
-        ctx.fillStyle = '#4e6276';
+        ctx.fillStyle = 'rgba(60, 60, 67, 0.74)';
         ctx.font = '500 19px "PingFang SC", "Microsoft YaHei", sans-serif';
         ctx.fillText(label, bx + 22, by + 86);
       });
@@ -558,51 +573,51 @@
       const highlights = [
         '• 覆盖芯片半导体、AI 科学计算、量化研究、硬件供应链等方向',
         '• 每条岗位均附官网要求原文、专业适配依据及官方直投入口',
-        '• GitHub Actions 每天 09:00 自动巡检与补充新岗，无需翻墙微信即开',
+        '• 每天 09:00 云端自动巡检与补充新岗，支持微信与安卓 App 同步',
       ];
-      ctx.fillStyle = '#0f233a';
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '700 21px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('观测站亮点', 70, 646);
-      ctx.fillStyle = '#43586c';
+      ctx.fillText('观测站亮点', 68, 646);
+      ctx.fillStyle = 'rgba(60, 60, 67, 0.76)';
       ctx.font = '400 19px "PingFang SC", "Microsoft YaHei", sans-serif';
       highlights.forEach((line, i) => {
-        const wrapped = wrapLines(ctx, line, W - 140, 2);
-        wrapped.forEach((wl, j) => ctx.fillText(wl, 70, 684 + i * 44 + j * 24));
+        const wrapped = wrapLines(ctx, line, W - 136, 2);
+        wrapped.forEach((wl, j) => ctx.fillText(wl, 68, 684 + i * 44 + j * 24));
       });
     }
 
     // Bottom QR Footer
-    roundRect(ctx, 36, 828, W - 72, 176, 22);
+    roundRect(ctx, 32, 828, W - 64, 176, 24);
     ctx.fillStyle = '#ffffff';
     ctx.fill();
-    ctx.strokeStyle = '#dbe4ee';
+    ctx.strokeStyle = 'rgba(60, 60, 67, 0.12)';
     ctx.lineWidth = 1.5;
     ctx.stroke();
 
     const qrMatrix = /^https?:\/\//i.test(url) ? encodeQR(url) : null;
     if (qrMatrix) {
-      drawQR(ctx, qrMatrix, 60, 846, 140);
-      ctx.fillStyle = '#0f233a';
+      drawQR(ctx, qrMatrix, 56, 846, 140);
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '700 24px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('微信扫码 · 直达最新岗位', 222, 892);
-      ctx.fillStyle = '#4c6175';
+      ctx.fillText('微信扫码 · 直达最新岗位', 218, 892);
+      ctx.fillStyle = 'rgba(60, 60, 67, 0.72)';
       ctx.font = '400 19px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('长按图片即可保存或转发给同门同学', 222, 928);
-      ctx.fillStyle = '#1b6c61';
+      ctx.fillText('长按图片即可保存或转发给同门同学', 218, 928);
+      ctx.fillStyle = '#0a66ff';
       ctx.font = '500 17px Consolas, "PingFang SC", sans-serif';
-      const urlLines = wrapLines(ctx, url, 450, 2);
-      urlLines.forEach((l, i) => ctx.fillText(l, 222, 962 + i * 22));
+      const urlLines = wrapLines(ctx, url, 456, 2);
+      urlLines.forEach((l, i) => ctx.fillText(l, 218, 962 + i * 22));
     } else {
-      ctx.fillStyle = '#0f233a';
+      ctx.fillStyle = '#0b0b0f';
       ctx.font = '700 24px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('数理实习观测站 · 分享卡片', 70, 886);
-      ctx.fillStyle = '#4c6175';
+      ctx.fillText('数理实习观测站 · 分享卡片', 68, 886);
+      ctx.fillStyle = 'rgba(60, 60, 67, 0.72)';
       ctx.font = '400 19px "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText('长按保存海报，部署上线后将自动嵌入微信直达二维码', 70, 926);
-      ctx.fillStyle = '#1b6c61';
+      ctx.fillText('长按保存海报，部署上线后将自动嵌入微信直达二维码', 68, 926);
+      ctx.fillStyle = '#0a66ff';
       ctx.font = '500 17px Consolas, "PingFang SC", sans-serif';
-      const urlLines = wrapLines(ctx, url, W - 140, 2);
-      urlLines.forEach((l, i) => ctx.fillText(l, 70, 964 + i * 22));
+      const urlLines = wrapLines(ctx, url, W - 136, 2);
+      urlLines.forEach((l, i) => ctx.fillText(l, 68, 964 + i * 22));
     }
 
     return canvas.toDataURL('image/png');

@@ -13,6 +13,7 @@ import android.os.Bundle
 import android.os.Environment
 import android.provider.MediaStore
 import android.util.Base64
+import android.view.HapticFeedbackConstants
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -51,8 +52,8 @@ class MainActivity : AppCompatActivity() {
             .build()
 
         swipeRefresh.setColorSchemeColors(
-            Color.parseColor("#102A49"),
-            Color.parseColor("#0F766E")
+            Color.parseColor("#0A66FF"),
+            Color.parseColor("#0B8F7F")
         )
         swipeRefresh.setOnChildScrollUpCallback { _, _ ->
             !swipeAllowed || webView.scrollY > 0
@@ -61,6 +62,7 @@ class MainActivity : AppCompatActivity() {
             webView.evaluateJavascript("window.__appRefreshData && window.__appRefreshData();", null)
         }
 
+        webView.setBackgroundColor(Color.TRANSPARENT)
         webView.settings.apply {
             javaScriptEnabled = true
             domStorageEnabled = true
@@ -172,6 +174,20 @@ class MainActivity : AppCompatActivity() {
                 true
             } catch (_: Exception) {
                 false
+            }
+        }
+
+        @JavascriptInterface
+        fun haptic(kind: String) {
+            runOnUiThread {
+                val code = if (kind == "confirm" && Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                    HapticFeedbackConstants.CONFIRM
+                } else if (kind == "confirm") {
+                    HapticFeedbackConstants.VIRTUAL_KEY
+                } else {
+                    HapticFeedbackConstants.CLOCK_TICK
+                }
+                webView.performHapticFeedback(code)
             }
         }
 

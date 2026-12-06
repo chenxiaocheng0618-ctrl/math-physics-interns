@@ -3,77 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#102a49">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
   <meta name="format-detection" content="telephone=no">
-  <title>数理实习观测站 · 数学与物理名企实习汇总</title>
-  <meta name="description" content="为 2029 届数理研究生精选的名企实习数据库，上海优先，含全远程与混合办公、官方要求中文拆解与企业背书，每日 09:00 自动更新。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="实习观测站">
+  <title>数理实习观测站</title>
+  <meta name="description" content="为 2029 届数理研究生精选的名企实习数据库：上海优先，含远程与混合办公，附官网专业要求原文与中文拆解，每日 09:00 自动更新。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="数理实习观测站 · 数学与物理名企实习汇总">
-  <meta property="og:description" content="上海优先 · 覆盖芯片半导体、AI 科学计算、量化研究与大厂供应链，附官方专业依据与一键投递入口，每日 09:00 自动更新。">
+  <meta property="og:title" content="数理实习观测站 · 数学与物理名企实习">
+  <meta property="og:description" content="上海优先 · 芯片半导体、AI 科学计算、量化研究与供应链名企实习，附官方专业依据与直投入口，每日 09:00 自动更新。">
   <meta property="og:image" content="./og-cover.svg">
-  <meta itemprop="name" content="数理实习观测站 · 数学与物理名企实习汇总">
-  <meta itemprop="description" content="上海优先 · 每日 09:00 自动更新的数理名企实习数据库">
-  <meta itemprop="image" content="./og-cover.svg">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="fit.js" defer></script>
   <script src="company-types.js" defer></script>
-  <script src="orbit.js" defer></script>
   <script src="share-card.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#workspace">跳到岗位列表</a>
-  <header class="top">
-    <div class="top-inner">
-      <a class="brand" href="#discover" aria-label="数理实习观测站首页">
-        <span class="brand-icon" aria-hidden="true"><i></i><b></b></span>
-        <span>实习观测站</span>
-      </a>
-      <nav aria-label="主导航" id="nav"></nav>
-      <div class="header-actions">
-        <button type="button" class="status-pill" data-action="open-log" id="sync-status" title="查看每日 09:00 自动更新记录">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span id="sync-label">每日 09:00 更新</span>
-        </button>
-        <button type="button" class="share-pill" data-action="open-share" aria-label="分享网站到微信">
-          <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></svg>
-          <span>分享</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main class="page">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <canvas id="orbit" aria-hidden="true"></canvas>
-      <div class="hero-content">
-        <div class="hero-context">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span>上海优先</span>
-          <span class="fine-line" aria-hidden="true"></span>
-          <span>2029 届</span>
-          <span class="fine-line" aria-hidden="true"></span>
-          <span>每日 09:00 自动更新</span>
-        </div>
-        <h1 id="hero-title">数理实习观测站</h1>
-        <p class="profile">数学、物理与不限专业名企实习精选<span>·</span>附官方原文、薪资来源与中文拆解</p>
-        <div class="metrics" id="metrics"></div>
-      </div>
-    </section>
-
-    <div id="workspace" tabindex="-1"></div>
-  </main>
-
-  <footer>
-    <span class="footer-brand">数理实习观测站</span>
-    <span id="footnote">正在加载最新岗位数据库...</span>
-  </footer>
-
-  <nav class="mobile-tabbar" id="mobile-nav" aria-label="移动端底部导航"></nav>
-  <div id="modal-root" aria-live="polite"></div>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="主导航"></aside>
+    <main class="main" id="main">
+      <header class="navbar" id="navbar">
+        <span class="nav-brand" aria-hidden="true"></span>
+        <span class="nav-title" id="nav-title"></span>
+        <div class="nav-actions" id="nav-actions"></div>
+      </header>
+      <div class="view" id="view" tabindex="-1"></div>
+    </main>
+  </div>
+  <nav class="tabbar" id="tabbar" aria-label="底部导航"></nav>
+  <div id="sheet-root"></div>
   <div id="toast" role="status" aria-live="polite"></div>
-  <noscript>请启用 JavaScript 以查看岗位和筛选条件。</noscript>
+  <noscript>请启用 JavaScript 以浏览岗位。</noscript>
 </body>
 </html>

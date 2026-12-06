@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="navy_primary">#102A49</color>
-    <color name="teal_accent">#0F766E</color>
-    <color name="surface_bg">#F4F7FB</color>
+    <color name="navy_primary">#0D1F45</color>
+    <color name="accent_blue">#0A66FF</color>
+    <color name="accent_teal">#0B8F7F</color>
+    <color name="bg_light">#F2F2F7</color>
+    <color name="bg_dark">#000000</color>
 </resources>
