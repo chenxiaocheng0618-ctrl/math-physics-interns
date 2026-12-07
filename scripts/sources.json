@@ -28,7 +28,9 @@
       "host": "https://kla.wd1.myworkdayjobs.com",
       "tenant": "kla",
       "site": "Search",
-      "queries": ["Shanghai Intern"],
+      "queries": ["Shanghai Intern", "Shanghai Application", "Shanghai Optical", "Shanghai Algorithm"],
+      "enableCrackable": true,
+      "defaultField": "芯片与半导体",
       "companyTypes": [
         {
           "type": "industryLeader",
@@ -49,7 +51,101 @@
       "host": "https://covestro.wd3.myworkdayjobs.com",
       "tenant": "covestro",
       "site": "cov_external",
-      "queries": ["Shanghai Intern"]
+      "queries": ["Shanghai Intern", "Shanghai R&D", "Shanghai Engineer"],
+      "enableCrackable": true,
+      "defaultField": "光学与硬件"
+    },
+    {
+      "idPrefix": "thermofisher",
+      "company": "赛默飞世尔",
+      "companyAlias": "Thermo Fisher Scientific",
+      "host": "https://thermofisher.wd5.myworkdayjobs.com",
+      "tenant": "thermofisher",
+      "site": "ThermoFisherCareers",
+      "queries": ["Shanghai Intern", "Shanghai Application", "Shanghai Optical", "Shanghai R&D"],
+      "enableCrackable": true,
+      "defaultField": "光学与硬件",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "科学分析仪器与电子显微镜全球龙头，在上海设有中国总部与张江电镜中心。",
+          "sources": [
+            {
+              "label": "Thermo Fisher 官网",
+              "url": "https://www.thermofisher.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "danaher",
+      "company": "丹纳赫",
+      "companyAlias": "Danaher / Leica Microsystems",
+      "host": "https://danaher.wd1.myworkdayjobs.com",
+      "tenant": "danaher",
+      "site": "DanaherJobs",
+      "queries": ["Shanghai Intern", "Shanghai Application", "Shanghai Optics", "Shanghai Engineer"],
+      "enableCrackable": true,
+      "defaultField": "光学与硬件",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "旗下拥有徕卡显微系统等科学仪器平台，并在上海设有研发制造卓越中心。",
+          "sources": [
+            {
+              "label": "丹纳赫中国官网",
+              "url": "https://www.danaher.com.cn/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "amat",
+      "company": "应用材料",
+      "companyAlias": "Applied Materials",
+      "host": "https://amat.wd1.myworkdayjobs.com",
+      "tenant": "amat",
+      "site": "External",
+      "queries": ["Shanghai Intern", "Shanghai Process", "Shanghai Simulation", "Shanghai Engineer"],
+      "enableCrackable": true,
+      "defaultField": "芯片与半导体",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "cadence",
+      "company": "楷登电子",
+      "companyAlias": "Cadence",
+      "host": "https://cadence.wd1.myworkdayjobs.com",
+      "tenant": "cadence",
+      "site": "External_Careers",
+      "queries": ["Shanghai Intern", "Shanghai Simulation", "Shanghai CAE", "Shanghai Algorithm"],
+      "enableCrackable": true,
+      "defaultField": "芯片与半导体",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "EDA 与多物理场仿真软件核心供应商，在前滩设有上海研发中心。",
+          "sources": [
+            {
+              "label": "Cadence 官网",
+              "url": "https://www.cadence.com/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "greenhouse": [
@@ -74,6 +170,46 @@
             {
               "label": "英仕曼投资者关系",
               "url": "https://www.man.com/shareholder-relations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "jump",
+      "company": "Jump Trading",
+      "companyAlias": "Jump",
+      "api": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs?content=true",
+      "enableCrackable": true,
+      "defaultField": "量化研究",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球自营定量研究与低延迟计算交易机构，设有上海/中国 AI 与量化科研团队。",
+          "sources": [
+            {
+              "label": "Jump Trading Greenhouse",
+              "url": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idPrefix": "tower",
+      "company": "Tower Research Capital",
+      "companyAlias": "Tower Research",
+      "api": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs?content=true",
+      "enableCrackable": true,
+      "defaultField": "量化研究",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "统计建模与高频算法研究机构，招募数理及计算机科研人才。",
+          "sources": [
+            {
+              "label": "Tower Research Greenhouse",
+              "url": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs"
             }
           ]
         }
@@ -129,8 +265,29 @@
           ]
         }
       ]
+    },
+    {
+      "idPrefix": "bosch",
+      "company": "博世中国",
+      "companyAlias": "Bosch",
+      "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=Shanghai&limit=50",
+      "enableCrackable": true,
+      "defaultField": "光学与硬件",
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ]
     }
   ],
+  "lever": [],
   "apple": {
     "enabled": true,
     "company": "Apple",

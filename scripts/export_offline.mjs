@@ -10,7 +10,7 @@ const outputFile = path.join(outputDir, '数理实习观测站-新版预览.html
 
 const readPub = (rel) => readFile(path.join(publicDir, rel), 'utf8');
 
-const [html, css, fitJs, typesJs, orbitJs, shareJs, appJs, catalogJson, logJson] = await Promise.all([
+const [html, css, fitJs, typesJs, orbitJs, shareJs, appJs, catalogJson, logJson, companiesJson] = await Promise.all([
   readPub('index.html'),
   readPub('styles.css'),
   readPub('fit.js'),
@@ -20,11 +20,13 @@ const [html, css, fitJs, typesJs, orbitJs, shareJs, appJs, catalogJson, logJson]
   readPub('app.js'),
   readPub(path.join('data', 'catalog.json')),
   readPub(path.join('data', 'update-log.json')),
+  readPub(path.join('data', 'companies.json')),
 ]);
 
 const inlineScript = [
   'window.OFFLINE_CATALOG = ' + catalogJson.trim() + ';',
   'window.OFFLINE_UPDATE_LOG = ' + logJson.trim() + ';',
+  'window.OFFLINE_COMPANIES = ' + companiesJson.trim() + ';',
   fitJs,
   typesJs,
   orbitJs,

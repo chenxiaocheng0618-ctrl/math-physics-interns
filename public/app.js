@@ -5,7 +5,7 @@
      数理实习观测站 · App 3.0
      ====================================================================== */
 
-  const APP_VERSION = '2.2.0';
+  const APP_VERSION = '2.3.0';
   const DEFAULT_TITLE = '数理实习观测站';
   const STORAGE_KEY = 'physics-intern-atlas.v1';
   const PUBLIC_SITE_URL = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/';
@@ -27,7 +27,9 @@
     ['最新发布', '最新'],
     ['公司名称', '公司'],
   ];
+  const USST_TRACKS = ['光学/光电子', '物理仿真', '应用数学'];
   const FILTER_DEFS = [
+    ['tracks', '上理工方向'],
     ['major', '专业适配'],
     ['cities', '工作城市'],
     ['mode', '办公方式'],
@@ -106,6 +108,17 @@
     [/特斯拉|Tesla/i, 'T', '#fdeced', '#c8202b'],
     [/村田/i, '村田', '#eaf1f8', '#2c5f8c'],
     [/纳峰/i, '纳峰', '#eaf4f0', '#17725f'],
+    [/赛默飞|Thermo/i, 'TMO', '#fdeced', '#b8252d'],
+    [/丹纳赫|Danaher|Leica/i, 'DHR', '#eaf2fb', '#195aa3'],
+    [/应用材料|Applied/i, 'AMAT', '#e8f4fa', '#126e9e'],
+    [/楷登|Cadence/i, 'CDNS', '#fdeff1', '#b4293d'],
+    [/博世|Bosch/i, 'Bosch', '#fdeeed', '#c52b27'],
+    [/科思创|Covestro/i, 'COV', '#f1f0fc', '#5244b8'],
+    [/Jump/i, 'JUMP', '#e8f3ef', '#14775c'],
+    [/Tower/i, 'TRC', '#eef1f8', '#334d8a'],
+    [/蔡司|ZEISS/i, 'ZEISS', '#eaf1fa', '#164d91'],
+    [/牛津|Oxford/i, 'OXI', '#eaf4f6', '#156d7e'],
+    [/COMSOL/i, 'COM', '#edf1fb', '#2a52a8'],
   ];
 
   /* ---------------- helpers ---------------- */
@@ -137,11 +150,15 @@
   function defaultFilters() {
     return {
       cities: [],
+      tracks: [],
       major: [],
       employer: [],
       mode: [],
       field: [],
       type: [],
+      hiddenOnly: false,
+      todayOnly: false,
+      crackableOnly: false,
       remoteOnly: false,
       salaryOnly: false,
       recentOnly: false,
@@ -154,10 +171,10 @@
     try {
       const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
       const filters = defaultFilters();
-      for (const k of ['cities', 'major', 'employer', 'mode', 'field', 'type']) {
+      for (const k of ['cities', 'tracks', 'major', 'employer', 'mode', 'field', 'type']) {
         if (Array.isArray(raw.filters?.[k])) filters[k] = raw.filters[k].filter((x) => typeof x === 'string');
       }
-      for (const f of ['remoteOnly', 'salaryOnly', 'recentOnly']) {
+      for (const f of ['hiddenOnly', 'todayOnly', 'crackableOnly', 'remoteOnly', 'salaryOnly', 'recentOnly']) {
         if (typeof raw.filters?.[f] === 'boolean') filters[f] = raw.filters[f];
       }
       if (SORTS.some(([v]) => v === raw.filters?.sort)) filters.sort = raw.filters.sort;
@@ -184,6 +201,8 @@
   let jobs = [];
   let directories = [];
   let supplierWatch = [];
+  let companiesMap = {};
+  let blacklist = [];
   let unverified = new Set();
   let lastRun = null;
   let lastRunAt = null;
@@ -199,7 +218,7 @@
   let titleObserver = null;
   const scrollMemo = {};
 
-  function hydrateCatalog(catalog, logData) {
+  function hydrateCatalog(catalog, logData, compData) {
     if (catalog && Array.isArray(catalog.jobs)) {
       jobs = catalog.jobs;
       directories = Array.isArray(catalog.directories) ? catalog.directories : [];
@@ -211,9 +230,13 @@
       loadError = false;
     }
     if (logData && Array.isArray(logData.entries)) updateLog = logData.entries;
+    if (compData && compData.companies && typeof compData.companies === 'object') {
+      companiesMap = compData.companies;
+      blacklist = Array.isArray(compData.blacklist) ? compData.blacklist : [];
+    }
   }
 
-  if (window.OFFLINE_CATALOG) hydrateCatalog(window.OFFLINE_CATALOG, window.OFFLINE_UPDATE_LOG);
+  if (window.OFFLINE_CATALOG) hydrateCatalog(window.OFFLINE_CATALOG, window.OFFLINE_UPDATE_LOG, window.OFFLINE_COMPANIES);
 
   /* ---------------- domain logic ---------------- */
   function logoSpec(name) {
@@ -250,7 +273,71 @@
     return baseMs - addedMs <= 4 * 86400000;
   }
 
+  function companyProfile(j) {
+    if (!j?.company) return null;
+    if (Object.hasOwn(companiesMap, j.company)) return companiesMap[j.company];
+    const target = `${j.company} ${j.companyAlias || ''}`.toLocaleLowerCase();
+    return Object.values(companiesMap).find(
+      (c) => target.includes(c.name.toLocaleLowerCase()) || (c.alias && target.includes(c.alias.toLocaleLowerCase()))
+    ) || null;
+  }
+
+  function isBlacklistedJob(j) {
+    const p = companyProfile(j);
+    if (p?.isBlacklisted) return true;
+    const hay = `${j.company || ''} ${j.companyAlias || ''}`.toLocaleLowerCase();
+    return blacklist.some((kw) => hay.includes(kw.toLocaleLowerCase()));
+  }
+
+  function isHiddenChampionJob(j) {
+    const p = companyProfile(j);
+    return Boolean(p?.isHiddenChampion && !isBlacklistedJob(j));
+  }
+
+  function isAddedToday(j) {
+    return Boolean(lastRun && j.addedOn === lastRun);
+  }
+
+  function isCrackableJob(j) {
+    return j.opportunityType === 'crackable';
+  }
+
+  function jobTracks(j) {
+    if (Array.isArray(j.tracks) && j.tracks.length) return j.tracks;
+    const p = companyProfile(j);
+    if (p?.tracks?.length) return p.tracks;
+    if (j.field === '光学与硬件') return ['光学/光电子'];
+    if (j.field === '量化研究' || j.field === '数据科学' || j.field === 'AI 与科学计算') return ['应用数学'];
+    return ['物理仿真'];
+  }
+
+  function starsText(n) {
+    if (n === null || n === undefined) return '待核实';
+    const k = Math.max(1, Math.min(5, Number(n) || 1));
+    return '★'.repeat(k) + '☆'.repeat(5 - k);
+  }
+
+  function clientOutreachFallback(j) {
+    if (j.outreach && j.outreach.zh && j.outreach.en && j.outreach.linkedinQuery) return j.outreach;
+    const co = j.company || '';
+    const enCo = j.companyAlias || co;
+    const shortTitle = String(j.title || '').slice(0, 18);
+    const tracks = jobTracks(j);
+    const pitchZh = tracks.includes('光学/光电子')
+      ? 'Zemax光路建模与Python成像处理'
+      : tracks.includes('应用数学')
+        ? '数值优化、统计建模与Python/C++'
+        : '多物理场有限元仿真(COMSOL)与C++/Python';
+    const zh = isCrackableJob(j)
+      ? `您好！我是上理工物理与数学研一学生，看到${co}在招「${shortTitle}」。我掌握${pitchZh}，想咨询团队能否接纳3-6个月科研实习生协助建模或实验，可随时到岗。`
+      : `您好！我是上理工物理与数学研一学生，应聘${co}「${shortTitle}」实习。研究涉及${pitchZh}，已有可复现科研代码，可长期线下到岗，特自荐附简历沟通。`;
+    const en = `Hi, I'm a Physics & Math Master's student at USST (Shanghai) reaching out regarding ${j.original || j.title} at ${enCo}. With research experience in scientific modeling and Python/C++, I'd welcome a 3-6 month onsite internship or brief chat with the team lead.`;
+    const linkedinQuery = `"${enCo}" ("Engineering" OR "Research" OR "Application") ("Manager" OR "Director" OR "Lead") Shanghai`;
+    return { zh: zh.slice(0, 150), en, linkedinQuery };
+  }
+
   function values(j, k) {
+    if (k === 'tracks') return jobTracks(j);
     if (k === 'mode') return j.workMode ? [workModeLabels[j.workMode]] : [];
     if (k === 'employer') return getCompanyTypes(j).map((item) => COMPANY_TYPE_LABELS[item.type]);
     if (k !== 'major') return Array.isArray(j[k]) ? j[k] : j[k] ? [j[k]] : [];
@@ -261,6 +348,7 @@
   }
 
   function orderedOptions(k) {
+    if (k === 'tracks') return USST_TRACKS;
     if (k === 'mode') return Object.values(workModeLabels);
     if (k === 'employer') return Object.values(COMPANY_TYPE_LABELS);
     return [...new Set(jobs.filter((j) => j.status !== 'closed').flatMap((j) => values(j, k)))].sort(
@@ -276,11 +364,17 @@
       remoteOrHybrid: active.filter((j) => j.workMode === 'remote' || j.workMode === 'hybrid').length,
       companies: new Set(active.map((j) => j.company)).size,
       recent: active.filter(isRecentJob).length,
+      hidden: active.filter(isHiddenChampionJob).length,
+      crackable: active.filter(isCrackableJob).length,
+      today: active.filter(isAddedToday).length,
     };
   }
 
   function activeFilterCount() {
     let n = FILTER_DEFS.reduce((sum, [k]) => sum + state.filters[k].length, 0);
+    if (state.filters.hiddenOnly) n++;
+    if (state.filters.todayOnly) n++;
+    if (state.filters.crackableOnly) n++;
     if (state.filters.remoteOnly) n++;
     if (state.filters.salaryOnly) n++;
     if (state.filters.recentOnly) n++;
@@ -289,6 +383,9 @@
 
   function matchesFilters(j, f = state.filters) {
     if (j.status === 'closed') return false;
+    if (f.hiddenOnly && !isHiddenChampionJob(j)) return false;
+    if (f.todayOnly && !isAddedToday(j)) return false;
+    if (f.crackableOnly && !isCrackableJob(j)) return false;
     if (!FILTER_DEFS.every(([k]) => !f[k].length || f[k].some((v) => values(j, k).includes(v)))) return false;
     if (f.remoteOnly && j.workMode !== 'remote' && j.workMode !== 'hybrid') return false;
     if (f.salaryOnly && !j.salary) return false;
@@ -301,6 +398,7 @@
     const words = state.filters.query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     if (words.length) {
       out = out.filter((j) => {
+        const p = companyProfile(j);
         const hay = [
           j.title,
           j.original,
@@ -311,6 +409,9 @@
           j.summary,
           j.salary,
           j.fitReason,
+          p?.miningSource,
+          p?.shanghaiPark,
+          ...jobTracks(j),
           ...values(j, 'major'),
           ...values(j, 'employer'),
           ...values(j, 'mode'),
@@ -359,6 +460,7 @@
   function jobTags(j, { withField = true } = {}) {
     const fit = getFit(j);
     const tags = [];
+    if (isCrackableJob(j)) tags.push('<span class="tag t-crack">可撕口子</span>');
     if (fit.math) tags.push('<span class="tag t-fit">数学</span>');
     if (fit.physics) tags.push('<span class="tag t-fit">物理</span>');
     if (fit.general) tags.push('<span class="tag t-fit">不限专业</span>');
@@ -369,21 +471,46 @@
     return tags.join('');
   }
 
+  function jobIntelStrip(j) {
+    const p = companyProfile(j);
+    const tracks = jobTracks(j).slice(0, 2);
+    if (p && !isBlacklistedJob(j)) {
+      const wlbText = p.scores?.wlb ? `WLB ★${p.scores.wlb}` : 'WLB 待核实';
+      const obsText = `冷门 ★${p.scores?.obscurity || 4}`;
+      return `<div class="job-intel">
+        <span class="intel-pill">${esc(wlbText)}</span>
+        <span class="intel-pill">${esc(obsText)}</span>
+        <span class="intel-pill src">${esc(p.miningSource)}</span>
+        ${tracks.map((t) => `<span class="intel-pill trk">${esc(t)}</span>`).join('')}
+      </div>`;
+    }
+    if (isBlacklistedJob(j)) {
+      return `<div class="job-intel"><span class="intel-pill muted">大众大厂 · 点“冷门神仙厂”可屏蔽</span></div>`;
+    }
+    return '';
+  }
+
   function jobCard(j, idx = 0) {
     const saved = state.saved.includes(j.id);
     const stage = state.stages[j.id];
     const note = state.notes[j.id];
     const meta = [j.cities.join(' / '), j.degree].filter(Boolean).join(' · ');
-    return `<article class="job${j.status === 'closed' ? ' is-closed' : ''}" data-open="${esc(j.id)}" style="--i:${Math.min(idx, 12)}" tabindex="0" role="button" aria-label="${esc(j.company)} ${esc(j.title)}">
+    const badge = isAddedToday(j)
+      ? '<span class="pill-new">今日新增</span>'
+      : isRecentJob(j)
+        ? '<span class="pill-new">新</span>'
+        : '';
+    return `<article class="job${j.status === 'closed' ? ' is-closed' : ''}${isCrackableJob(j) ? ' is-crack' : ''}" data-open="${esc(j.id)}" style="--i:${Math.min(idx, 12)}" tabindex="0" role="button" aria-label="${esc(j.company)} ${esc(j.title)}">
       <div class="job-head">
         ${mono(j.company)}
         <div class="job-co"><span class="co-name">${esc(j.company)}</span>${j.companyAlias ? `<span class="co-alias">${esc(j.companyAlias)}</span>` : ''}</div>
-        ${isRecentJob(j) ? '<span class="pill-new">新</span>' : ''}
+        ${badge}
         <button type="button" class="bm${saved ? ' on' : ''}" data-save="${esc(j.id)}" aria-pressed="${saved}" aria-label="${saved ? '取消收藏' : '收藏'}">${icon('bookmark')}</button>
       </div>
       <h3 class="job-title">${esc(j.title)}</h3>
       <p class="job-meta">${icon('pin')}<span>${esc(meta)}</span></p>
       <div class="job-tags">${jobTags(j)}</div>
+      ${jobIntelStrip(j)}
       ${
         stage || note
           ? `<div class="job-foot">${stage ? `<span class="stage-pill s-${STAGES.indexOf(stage)}">${esc(stage)}</span>` : ''}${note ? `<span class="note-snip">${esc(note)}</span>` : ''}</div>`
@@ -446,6 +573,12 @@
     const f = state.filters;
     const cnt = activeFilterCount();
     const quick = [
+      ['hidden', '仅看冷门神仙厂', f.hiddenOnly, true],
+      ['today', '今日新增', f.todayOnly, true],
+      ['crackable', '可撕口子', f.crackableOnly, true],
+      ['track-optics', '光学/光电子', f.tracks.includes('光学/光电子')],
+      ['track-sim', '物理仿真', f.tracks.includes('物理仿真')],
+      ['track-math', '应用数学', f.tracks.includes('应用数学')],
       ['shanghai', '上海', f.cities.includes('上海')],
       ['remote', '远程 / 混合', f.remoteOnly],
       ['math', '数学适配', f.major.includes('数学适配')],
@@ -910,6 +1043,46 @@
           : ''
       }
 
+      ${(() => {
+        const p = companyProfile(j);
+        if (!p) return '';
+        return `<section class="card-sec intel-card">
+          <div class="sec-head"><h4>${icon('shield')}企业验资体检卡</h4><span class="tag t-source">${esc(p.miningSource)}</span></div>
+          <div class="intel-grid">
+            <div class="intel-cell"><span>上海园区</span><b>${esc(p.shanghaiPark)}</b></div>
+            <div class="intel-cell"><span>团队性质</span><b>${esc(p.rdNature)}</b></div>
+          </div>
+          <div class="intel-stars">
+            <span>硬核实力 <b>${starsText(p.scores?.strength)}</b></span>
+            <span>WLB <b>${p.scores?.wlb ? starsText(p.scores.wlb) : '待面试核实'}</b></span>
+            <span>冷门度 <b>${starsText(p.scores?.obscurity)}</b></span>
+          </div>
+          ${!p.scores?.wlb && p.wlbNote ? `<p class="hint" style="margin-top:6px">WLB 说明：${esc(p.wlbNote)}</p>` : ''}
+          <p class="sec-text muted" style="margin-top:8px">${esc(p.summary)}</p>
+          ${p.sources?.length ? `<div class="link-row" style="margin-top:8px">${p.sources.map((src) => extLink(src.url, src.label)).join('')}</div>` : ''}
+        </section>`;
+      })()}
+
+      ${(() => {
+        const out = clientOutreachFallback(j);
+        return `<section class="card-sec outreach-card">
+          <div class="sec-head"><h4>${icon('message')}直连主管 · 破冰私信草稿</h4>${isCrackableJob(j) ? '<span class="tag t-crack">可撕口子团队</span>' : ''}</div>
+          ${isCrackableJob(j) ? '<p class="hint" style="margin:0 0 10px">该团队官网未单挂实习岗，但正在招同方向初级全职，可用下方短私信直连上海部门负责人试探 3-6 个月实习坑位。</p>' : ''}
+          <div class="outreach-box">
+            <div class="outreach-head"><span>中文短私信（${out.zh.length} 字）</span><button type="button" class="outreach-copy" data-copy-outreach="zh">${icon('copy')}复制</button></div>
+            <p class="outreach-txt">${esc(out.zh)}</p>
+          </div>
+          <div class="outreach-box">
+            <div class="outreach-head"><span>English Note（${out.en.trim().split(/\s+/).length} words）</span><button type="button" class="outreach-copy" data-copy-outreach="en">${icon('copy')}复制</button></div>
+            <p class="outreach-txt">${esc(out.en)}</p>
+          </div>
+          <div class="outreach-box">
+            <div class="outreach-head"><span>LinkedIn 找部门主管搜索词</span><button type="button" class="outreach-copy" data-copy-outreach="linkedin">${icon('copy')}复制</button></div>
+            <p class="outreach-txt mono-ln">${esc(out.linkedinQuery)}</p>
+          </div>
+        </section>`;
+      })()}
+
       ${
         types.length
           ? `<section class="card-sec">
@@ -950,6 +1123,9 @@
   function filterBodyHtml() {
     const active = jobs.filter((j) => j.status !== 'closed');
     const toggles = [
+      ['hidden', '仅看冷门神仙厂（屏蔽大众大厂）', state.filters.hiddenOnly],
+      ['today', '仅看今日新增', state.filters.todayOnly],
+      ['crackable', '仅看可撕口子团队（未挂实习但招初级全职）', state.filters.crackableOnly],
       ['remote', '仅看远程 / 混合办公', state.filters.remoteOnly],
       ['salary', '仅看已披露薪资', state.filters.salaryOnly],
       ['recent', '仅看近期新增', state.filters.recentOnly],
@@ -1229,7 +1405,13 @@
       if (i >= 0) f[arr].splice(i, 1);
       else f[arr].push(v);
     };
-    if (key === 'shanghai') toggleArr('cities', '上海');
+    if (key === 'hidden') f.hiddenOnly = !f.hiddenOnly;
+    else if (key === 'today') f.todayOnly = !f.todayOnly;
+    else if (key === 'crackable') f.crackableOnly = !f.crackableOnly;
+    else if (key === 'track-optics') toggleArr('tracks', '光学/光电子');
+    else if (key === 'track-sim') toggleArr('tracks', '物理仿真');
+    else if (key === 'track-math') toggleArr('tracks', '应用数学');
+    else if (key === 'shanghai') toggleArr('cities', '上海');
     else if (key === 'remote') f.remoteOnly = !f.remoteOnly;
     else if (key === 'math') toggleArr('major', '数学适配');
     else if (key === 'physics') toggleArr('major', '物理适配');
@@ -1297,14 +1479,14 @@
     }
   }
 
-  function writeRemoteCache(catalog, logData) {
+  function writeRemoteCache(catalog, logData, compData) {
     try {
-      localStorage.setItem(REMOTE_CACHE_KEY, JSON.stringify({ catalog, logData, fetchedAt: Date.now() }));
+      localStorage.setItem(REMOTE_CACHE_KEY, JSON.stringify({ catalog, logData, compData, fetchedAt: Date.now() }));
     } catch {}
   }
 
-  function applyCatalog(catalog, logData) {
-    hydrateCatalog(catalog, logData);
+  function applyCatalog(catalog, logData, compData) {
+    hydrateCatalog(catalog, logData, compData);
     for (const [key] of FILTER_DEFS) {
       const opts = orderedOptions(key);
       state.filters[key] = state.filters[key].filter((v) => opts.includes(v));
@@ -1323,14 +1505,16 @@
     const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
     try {
       const opts = { cache: 'no-store', ...(ctrl ? { signal: ctrl.signal } : {}) };
-      const [catRes, logRes] = await Promise.all([
+      const [catRes, logRes, compRes] = await Promise.all([
         fetch(`${base}catalog.json${suffix}`, opts),
         fetch(`${base}update-log.json${suffix}`, opts).catch(() => null),
+        fetch(`${base}companies.json${suffix}`, opts).catch(() => null),
       ]);
       if (!catRes.ok) throw new Error('HTTP ' + catRes.status);
       const catalog = await catRes.json();
       const logData = logRes && logRes.ok ? await logRes.json().catch(() => null) : null;
-      return { catalog, logData };
+      const compData = compRes && compRes.ok ? await compRes.json().catch(() => null) : null;
+      return { catalog, logData, compData };
     } finally {
       if (timer) clearTimeout(timer);
     }
@@ -1343,24 +1527,24 @@
     }
     try {
       if (!IS_ANDROID_APP) {
-        const { catalog, logData } = await fetchPair('./data/', false, 15000);
-        applyCatalog(catalog, logData);
+        const { catalog, logData, compData } = await fetchPair('./data/', false, 15000);
+        applyCatalog(catalog, logData, compData);
         return;
       }
       if (!forceRemote) {
         const cached = readRemoteCache();
-        if (cached) applyCatalog(cached.catalog, cached.logData);
+        if (cached) applyCatalog(cached.catalog, cached.logData, cached.compData);
         else {
           try {
             const local = await fetchPair('./data/', false, 5000);
-            applyCatalog(local.catalog, local.logData);
+            applyCatalog(local.catalog, local.logData, local.compData);
           } catch {}
         }
       }
       try {
         const remote = await fetchPair(REMOTE_DATA_BASE, true, 10000);
-        writeRemoteCache(remote.catalog, remote.logData);
-        applyCatalog(remote.catalog, remote.logData);
+        writeRemoteCache(remote.catalog, remote.logData, remote.compData);
+        applyCatalog(remote.catalog, remote.logData, remote.compData);
         if (forceRemote) {
           haptic('confirm');
           toast(`已同步最新数据 · ${computeStats().active} 个在招`);
@@ -1442,6 +1626,17 @@
       const ok = await window.ShareCard.copyText(shareUrlFor(job));
       haptic('confirm');
       toast(ok ? '岗位链接已复制' : '复制失败，请手动复制');
+      return;
+    }
+    if (d.copyOutreach && sheet?.kind === 'job') {
+      const job = jobs.find((x) => x.id === sheet.jobId);
+      if (job) {
+        const out = clientOutreachFallback(job);
+        const text = d.copyOutreach === 'zh' ? out.zh : d.copyOutreach === 'en' ? out.en : out.linkedinQuery;
+        const ok = await window.ShareCard.copyText(text);
+        haptic('confirm');
+        toast(ok ? (d.copyOutreach === 'linkedin' ? 'LinkedIn 搜索词已复制' : '破冰私信草稿已复制') : '复制失败，请手动选中复制');
+      }
       return;
     }
     if (d.copyShare) {

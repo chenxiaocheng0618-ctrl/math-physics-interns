@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-07",
+  "missingPlaceholder": "公开信息缺失，待面试核实",
+  "blacklist": [
+    "字节跳动",
+    "ByteDance",
+    "腾讯",
+    "Tencent",
+    "阿里巴巴",
+    "Alibaba",
+    "淘天",
+    "阿里云",
+    "美团",
+    "拼多多",
+    "京东",
+    "快手",
+    "百度",
+    "小红书",
+    "网易",
+    "滴滴",
+    "华为",
+    "小米",
+    "OPPO",
+    "vivo",
+    "荣耀",
+    "中软国际",
+    "软通动力",
+    "德科",
+    "外企德科",
+    "FESCO",
+    "科锐国际",
+    "万宝盛华",
+    "任仕达"
+  ],
+  "companies": {
+    "科磊": {
+      "name": "科磊",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "光博会/SEMICON展商",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "浦东新区张江高科技园区祖冲之路 887 弄（中国研发与算法团队核心办公区）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "全球半导体晶圆与掩模光学检测、量测龙头，上海张江团队承接光学检测算法、电镜图像处理与精密物理仿真研发。",
+      "sources": [
+        {
+          "label": "KLA 2026 财年年报",
+          "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+        },
+        {
+          "label": "KLA 官方招聘站",
+          "url": "https://kla.wd1.myworkdayjobs.com/Search"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "KLA"
+    },
+    "阿斯麦": {
+      "name": "阿斯麦",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 3
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "光刻与计算光刻系统绝对龙头，大量招收计算物理、计算数学、光学成像与控制算法人才。",
+      "sources": [
+        {
+          "label": "ASML 官方招聘主页",
+          "url": "https://www.asml.com/en/careers"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "ASML"
+    },
+    "赛默飞世尔": {
+      "name": "赛默飞世尔",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "shanghaiPark": "浦东新区新金桥路 27 号（金桥中国总部）及张江盛夏路 399 号（电子显微镜/体验中心）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "科学仪器、电子显微镜与光谱质谱全球龙头，在上海设有中国总部、大型电镜中心及仪器应用研发团队。",
+      "sources": [
+        {
+          "label": "Thermo Fisher 官网",
+          "url": "https://www.thermofisher.com/"
+        },
+        {
+          "label": "Thermo Fisher Workday",
+          "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Thermo Fisher Scientific"
+    },
+    "丹纳赫": {
+      "name": "丹纳赫",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "shanghaiPark": "长宁区福泉北路 518 号 IBP 国际商务花园 2 座及浦东金桥研发制造基地",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "旗下拥有徕卡显微系统（Leica Microsystems）、Sciex 质谱等硬核光学与科学仪器平台，上海浦东设有研发制造卓越中心。",
+      "sources": [
+        {
+          "label": "丹纳赫中国官网",
+          "url": "https://www.danaher.com.cn/"
+        },
+        {
+          "label": "Danaher Workday",
+          "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Danaher / Leica Microsystems"
+    },
+    "应用材料": {
+      "name": "应用材料",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "光博会/SEMICON展商",
+      "tracks": [
+        "物理仿真",
+        "光学/光电子"
+      ],
+      "shanghaiPark": "浦东新区张江科学城银冬路 20 弄 7 号楼（集鼎天地中国总部）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "全球半导体与显示薄膜沉积、刻蚀及过程检测装备龙头，张江新建独栋中国总部集中配置工艺与设备仿真工程团队。",
+      "sources": [
+        {
+          "label": "Applied Materials 官网",
+          "url": "https://www.appliedmaterials.com/"
+        },
+        {
+          "label": "Applied Materials Workday",
+          "url": "https://amat.wd1.myworkdayjobs.com/External"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Applied Materials"
+    },
+    "楷登电子": {
+      "name": "楷登电子",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "浦东新区东育路 221 弄 1 号前滩世贸中心三期 A 栋（上海研发中心）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "EDA 与计算流体/多物理场系统仿真软件巨头，上海研发中心专注求解器、数值仿真与芯片物理设计研发。",
+      "sources": [
+        {
+          "label": "Cadence 官网",
+          "url": "https://www.cadence.com/"
+        },
+        {
+          "label": "Cadence Workday",
+          "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Cadence"
+    },
+    "博世中国": {
+      "name": "博世中国",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "物理仿真",
+        "应用数学",
+        "光学/光电子"
+      ],
+      "shanghaiPark": "长宁区福泉北路 333 号临空经济园区（博世中国研发总部）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 3
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "传感 MEMS、车载光学雷达与工业 AI 研发主力外资研发中心，上海临空园区常年开放感知算法与 CAE 仿真团队需求。",
+      "sources": [
+        {
+          "label": "博世 SmartRecruiters 官网",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Bosch"
+    },
+    "科思创": {
+      "name": "科思创",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "物理仿真",
+        "光学/光电子"
+      ],
+      "shanghaiPark": "浦东新区金桥片区 / 亚太创新中心（具体楼栋以岗位通知为准）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "德国高分子材料与光学薄膜隐形冠军，上海亚太创新中心覆盖光学树脂、声光电材料物性建模与研发实验室。",
+      "sources": [
+        {
+          "label": "Covestro Workday",
+          "url": "https://covestro.wd3.myworkdayjobs.com/cov_external"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Covestro"
+    },
+    "上海市激光技术研究所": {
+      "name": "上海市激光技术研究所",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "单一来源采购",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "shanghaiPark": "徐汇区宜山路 770 号（科研与检测主体）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "上海本地核心激光与光电子应用研究机构，承担激光全息、光电检测与精密光学系统研发，与上理工光学工程方向极高匹配。",
+      "sources": [
+        {
+          "label": "上海市激光技术研究所官网",
+          "url": "https://www.shlaser.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "SILT"
+    },
+    "纳峰科技": {
+      "name": "纳峰科技",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "shanghaiPark": "青浦区松辉路研发与先进制造基地",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "Apple 官方供应链名录披露的 FCVA 真空纳米镀膜与精密光学涂层供应商，上海青浦研发基地深度对接光学薄膜与凝聚态物理人才。",
+      "sources": [
+        {
+          "label": "纳峰科技全球与上海布局",
+          "url": "https://www.nti-nanofilm.cn/company/global-footprint/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Nanofilm Technologies"
+    },
+    "启迈检测": {
+      "name": "启迈检测",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学",
+        "光学/光电子"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "研发与业务并重",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "供应链质量检测与物理化学实验室检测跨国机构（服务逾 3 万家企业客户），上海团队招收实验质量及统计分析背景实习生。",
+      "sources": [
+        {
+          "label": "QIMA 公司简介",
+          "url": "https://www.qima.com/about"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "QIMA"
+    },
+    "Jump Trading": {
+      "name": "Jump Trading",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学",
+        "物理仿真"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "全球顶级自营定量交易机构，长期通过 Greenhouse 公开招收中国/上海方向的统计建模、AI/ML 科研与 C++ 底层研发实习。",
+      "sources": [
+        {
+          "label": "Jump Trading Greenhouse",
+          "url": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Jump"
+    },
+    "Tower Research Capital": {
+      "name": "Tower Research Capital",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "高频量化与随机建模领先机构，APAC/上海团队偏好计算数学、概率论与物理博士/硕士直接联系。",
+      "sources": [
+        {
+          "label": "Tower Research Greenhouse",
+          "url": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Tower Research"
+    },
+    "WorldQuant": {
+      "name": "WorldQuant",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "全球量化投资研究机构，公开校园招聘明确把数学与物理学列为核心对口学科。",
+      "sources": [
+        {
+          "label": "WorldQuant Greenhouse",
+          "url": "https://job-boards.greenhouse.io/worldquant"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "世坤"
+    },
+    "英仕曼集团": {
+      "name": "英仕曼集团",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "老牌主动与系统化量化资管机构（AHL），开放数理背景 Quant Research 实习岗位。",
+      "sources": [
+        {
+          "label": "英仕曼投资者关系",
+          "url": "https://www.man.com/shareholder-relations"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Man Group"
+    },
+    "Optiver": {
+      "name": "Optiver",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "全球顶级做市商，设有上海独立量化与机器学习研究团队，直招数学与物理研究生。",
+      "sources": [
+        {
+          "label": "Optiver 上海招聘官网",
+          "url": "https://www.optiver.com/join-us/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "澳帝桦"
+    },
+    "杉数科技": {
+      "name": "杉数科技",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "国产自主数学规划求解器（COPT）研发团队，直接契合应用数学、最优化理论与数值线性代数方向。",
+      "sources": [
+        {
+          "label": "杉数科技官方",
+          "url": "https://www.shanshu.ai/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Cardinal Operations"
+    },
+    "乐鑫科技": {
+      "name": "乐鑫科技",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "科创板上市无线通信与边缘 AI 芯片设计原厂（总部在上海），射频、物理层信号处理与软件算法岗长期对理工科开放。",
+      "sources": [
+        {
+          "label": "乐鑫科技招聘页面",
+          "url": "https://www.espressif.com/zh-hans/join-us/job-search"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Espressif"
+    },
+    "Meshy AI": {
+      "name": "Meshy AI",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学",
+        "物理仿真"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "三维几何生成与物理材质仿真研究团队，在上海设有高密度 3D/AIGC 研发岗位且支持混合办公。",
+      "sources": [
+        {
+          "label": "Meshy Ashby 招聘板",
+          "url": "https://jobs.ashbyhq.com/meshy"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Meshy"
+    },
+    "Sereact": {
+      "name": "Sereact",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学",
+        "光学/光电子"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "Creandum 投资的具身视觉与机器人控制研发公司，偏重三维感知与数学建模。",
+      "sources": [
+        {
+          "label": "Creandum 投资档案",
+          "url": "https://creandum.com/commitments/sereact/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Sereact"
+    },
+    "它石智航": {
+      "name": "它石智航",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "具身智能与光学触觉传感器研发公司，在上海招募光学感知与仿真算法实习生。",
+      "sources": [
+        {
+          "label": "它石智航飞书招聘",
+          "url": "https://tarsrobot.jobs.feishu.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "TARS"
+    },
+    "仙工智能": {
+      "name": "仙工智能",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "工业移动机器人控制与调度系统厂商，上海团队招收运动控制与导航算法研究生。",
+      "sources": [
+        {
+          "label": "仙工智能校园招聘",
+          "url": "https://seer-group.jobs.feishu.cn/campus"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "SEER"
+    },
+    "地平线": {
+      "name": "地平线",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 3
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "智能驾驶计算芯片与世界模型仿真平台研发企业，上海团队持续招收物理仿真/世界模型算法实习生。",
+      "sources": [
+        {
+          "label": "地平线招聘门户",
+          "url": "https://wecruit.hotjob.cn/SU6409ef49bef57c635fd390a6/pb/index.html"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Horizon Robotics"
+    },
+    "蔡司": {
+      "name": "蔡司",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "上海外资研发中心",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "shanghaiPark": "浦东新区中国（上海）自贸区大中华区总部及上海企业级创新研发中心",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "全球光学、显微成像与工业三坐标计量标杆企业，在沪设有德国以外首个企业级创新研发中心，可配合官网直投冷启动。",
+      "sources": [
+        {
+          "label": "蔡司中国官网",
+          "url": "https://www.zeiss.com.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "ZEISS China"
+    },
+    "牛津仪器": {
+      "name": "牛津仪器",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "单一来源采购",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "shanghaiPark": "上海中国总部与演示/研发支持实验室（徐汇漕河泾/闵行一带升级扩容）",
+      "rdNature": "真研发/应用工程",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "超导磁体、低温物理、拉曼光谱与原子力显微镜核心供应商（高校高频单一来源采购标的），上海配有大型应用演示实验室。",
+      "sources": [
+        {
+          "label": "牛津仪器中国官网",
+          "url": "https://www.oxinst.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Oxford Instruments"
+    },
+    "COMSOL": {
+      "name": "COMSOL",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "单一来源采购",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "shanghaiPark": "浦东新区东方路一带（康模数尔软件技术上海公司）",
+      "rdNature": "研发与业务并重",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 5
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "多物理场有限元仿真软件标杆企业，上海团队常年招收电磁场、固体力学、声光学多物理场数值仿真应用工程师。",
+      "sources": [
+        {
+          "label": "COMSOL 中国官网",
+          "url": "https://cn.comsol.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "康模数尔软件技术（上海）"
+    },
+    "百度": {
+      "name": "百度",
+      "isHiddenChampion": false,
+      "isBlacklisted": true,
+      "miningSource": "现有库名企",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "研发与业务并重",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 1
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "大众熟知综合互联网大厂，列入反内卷折叠名单，开启“仅看冷门神仙厂”后默认隐藏。",
+      "sources": [
+        {
+          "label": "百度三季度财报",
+          "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "Baidu"
+    },
+    "小红书": {
+      "name": "小红书",
+      "isHiddenChampion": false,
+      "isBlacklisted": true,
+      "miningSource": "现有库名企",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "研发与业务并重",
+      "scores": {
+        "strength": 4,
+        "wlb": null,
+        "obscurity": 1
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "C 端内容社区消费互联网大厂，列入反内卷折叠名单，开启“仅看冷门神仙厂”后默认隐藏。",
+      "sources": [
+        {
+          "label": "胡润 2026 全球独角兽榜",
+          "url": "https://www.hurun.net/enUS/Rank/HsRankDetails?pagetype=unicorn"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "RED"
+    },
+    "字节跳动": {
+      "name": "字节跳动",
+      "isHiddenChampion": false,
+      "isBlacklisted": true,
+      "miningSource": "现有库名企",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "研发与业务并重",
+      "scores": {
+        "strength": 5,
+        "wlb": null,
+        "obscurity": 1
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "大众熟知消费互联网巨头，列入反内卷折叠名单。",
+      "sources": [
+        {
+          "label": "字节跳动校园招聘",
+          "url": "https://jobs.bytedance.com/campus/position"
+        }
+      ],
+      "verifiedAt": "2026-12-07",
+      "alias": "ByteDance"
+    }
+  }
+}

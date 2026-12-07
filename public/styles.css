@@ -830,11 +830,13 @@ p {
 /* ---------- Job cards ---------- */
 .job-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 
 .job {
   position: relative;
+  min-width: 0;
   padding: 16px 16px 14px;
   border-radius: var(--r-card);
   background: var(--bg-elev);
@@ -1026,6 +1028,7 @@ p {
   line-height: 1.32;
   font-weight: 690;
   letter-spacing: -0.012em;
+  overflow-wrap: anywhere;
 }
 
 .job-meta {
@@ -1089,6 +1092,59 @@ p {
 .t-badge {
   color: var(--violet);
   background: var(--violet-soft);
+}
+
+.t-crack {
+  color: var(--orange);
+  background: var(--orange-soft);
+  font-weight: 660;
+}
+
+.t-source {
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 640;
+}
+
+.job.is-crack {
+  box-shadow: inset 0 0 0 1px rgba(255, 179, 64, 0.28), var(--shadow-card);
+}
+
+.job-intel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 9px;
+}
+
+.intel-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 21px;
+  padding: 0 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 620;
+  color: var(--teal);
+  background: var(--teal-soft);
+  white-space: nowrap;
+}
+
+.intel-pill.src {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.intel-pill.trk {
+  color: var(--label-2);
+  background: var(--fill-2);
+}
+
+.intel-pill.muted {
+  color: var(--label-3);
+  background: var(--fill-2);
+  font-weight: 520;
 }
 
 .job-foot {
@@ -2062,6 +2118,120 @@ body.sheet-open .tabbar {
   font-size: 14px;
   line-height: 1.6;
   color: var(--label-2);
+}
+
+.intel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.intel-cell {
+  padding: 9px 11px;
+  border-radius: 12px;
+  background: var(--fill-2);
+}
+
+.intel-cell span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--label-3);
+  margin-bottom: 3px;
+}
+
+.intel-cell b {
+  display: block;
+  font-size: 13px;
+  font-weight: 620;
+  line-height: 1.45;
+  color: var(--label);
+}
+
+.intel-stars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 10px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: var(--teal-soft);
+  font-size: 12.5px;
+  color: var(--label-2);
+}
+
+.intel-stars b {
+  color: var(--teal);
+  letter-spacing: 0.04em;
+}
+
+.outreach-box {
+  margin-top: 10px;
+  padding: 11px 12px;
+  border-radius: 13px;
+  background: var(--fill-2);
+}
+
+.outreach-box:first-of-type {
+  margin-top: 6px;
+}
+
+.outreach-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.outreach-head span {
+  font-size: 12px;
+  font-weight: 640;
+  color: var(--label-2);
+}
+
+.outreach-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 620;
+  color: var(--accent);
+  background: var(--accent-soft);
+  transition: transform 0.45s var(--spring), background 0.15s;
+}
+
+.outreach-copy .ico {
+  width: 13px;
+  height: 13px;
+}
+
+.outreach-copy:active {
+  transform: scale(0.92);
+}
+
+.outreach-txt {
+  font-size: 13.5px;
+  line-height: 1.58;
+  color: var(--label);
+  word-break: break-word;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.outreach-txt.mono-ln {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 12.2px;
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .intel-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .note-field {

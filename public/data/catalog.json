@@ -1,18 +1,19 @@
 {
   "schemaVersion": 2,
   "lastRun": "2026-12-07",
-  "lastRunAt": "2026-12-07T10:48:18+08:00",
+  "lastRunAt": "2026-12-07T22:53:05+08:00",
   "schedule": "每日 09:00 (Asia/Shanghai)",
-  "unverified": [
-    "kla-2641431"
-  ],
+  "unverified": [],
   "stats": {
-    "total": 48,
-    "active": 48,
+    "total": 85,
+    "active": 85,
     "closed": 0,
-    "shanghai": 42,
+    "shanghai": 76,
     "remoteOrHybrid": 6,
-    "companies": 26
+    "companies": 32,
+    "hiddenChampions": 42,
+    "crackable": 12,
+    "addedToday": 40
   },
   "directories": [
     {
@@ -138,7 +139,17 @@
         "具备算法与编程基础，能快速学习，并能用以往的实际项目证明调试能力。",
         "加分项：做过集成电路或物理设计项目；有 Python、Tcl 等语言的实战经验，或做过深度学习、机器学习项目。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「芯片物理设计实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Physical Design Intern, VLSI - 2027 at NVIDIA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "kla-2641431",
@@ -163,7 +174,7 @@
       "summary": "为晶圆检测、量测和数据分析设备开发软件原型，参与现有代码优化和自动化测试。实习表现优秀者有机会通过校招留用。",
       "published": "2026-10-08",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641431",
       "requirements": [
@@ -174,7 +185,18 @@
         "加分项：有人工智能、大语言模型或智能体项目经验。",
         "按公司标准工作时间，每周至少实习 3 个完整工作日。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科磊上海「半导体设备软件实习生」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern at KLA. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"KLA\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "asml-j00340492",
@@ -210,7 +232,17 @@
         "加分项：熟悉深度学习。",
         "深圳现场，全职实习；官方未给出最低周数或月数。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘阿斯麦深圳「芯片制造机器学习实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Machine Learning Algo Intern (internship) at ASML. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"ASML\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "asml-j00342749",
@@ -247,7 +279,17 @@
         "至少实习 8 个月，每周至少到岗 4 天。",
         "加分项：实践过现代 C++ 特性，或有 CMake、gtest/gmock、多线程代码开发及分析经验。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘阿斯麦武汉「算法与性能分析实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Algorithm intern (Internship) at ASML. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"ASML\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "red-21649",
@@ -284,7 +326,17 @@
         "掌握 SQL、Python，理解 A/B 实验；熟悉机器学习或因果推断可加分。",
         "能实习至少 6 个月者优先。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘小红书上海「数据科学与用户增长分析」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 数据科学与分析实习生（算法/用户增长） at RED. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"RED\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "baidu-j103756",
@@ -321,7 +373,16 @@
         "前沿科研方向接受物理、化学、材料、流体力学、航空航天、能源、EDA、量子计算或计算科学等相关方向在读生，博士优先。",
         "前沿科研方向需至少熟悉可控核聚变、量子计算、分子材料或科学仿真中的一个领域，并理解相关研究问题、流程和评价标准。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘百度北京「科研智能体与科学仿真实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for R&D Pioneer 计划科研实习生（J103756） at Baidu. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Baidu\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "worldquant-data-science-cn",
@@ -356,7 +417,17 @@
         "加分项：有深度学习、自然语言处理或大语言模型研究经历。",
         "工作地点为北京或上海的研究办公室；申请表询问是否需要雇主支持办理当地工作授权。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘WorldQuant上海「数据科学实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Data Science Intern at WorldQuant. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"WorldQuant\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "man-quant-research-shanghai",
@@ -391,7 +462,17 @@
         "申请表要求填写毕业时间、工作签证需求，并回答是否曾在课程之外端到端开发和验证机器学习模型，以及是否实操过因子建模、信号研究、回测或组合构建。",
         "申请还需提供简历、求职信，并举例说明一个自己完成的 Python 项目、用到的库和解决的问题。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英仕曼集团上海「量化研究分析实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Quant Research Analyst Intern at Man Group. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Man Group\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "baidu-j80417",
@@ -433,7 +514,16 @@
         "具备良好的逻辑与沟通协调能力。",
         "优先：有半监督学习或多目标学习经验。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘百度上海「用户行为算法实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 算法实习生（J80417） at Baidu. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Baidu\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "baidu-j99790",
@@ -475,7 +565,16 @@
         "能主动沟通，讲清数据问题和处理逻辑，管理时间并如期交付。",
         "优先：具备 Python 或 SQL 基础，或接触过国际数据源、CRM 系统。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘百度上海「海外数据运营实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 数据运营实习生（B2B渠道方向）（J99790） at Baidu. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Baidu\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "agibot-7708767902773659945",
@@ -514,7 +613,16 @@
         "有责任感，能持续学习，并同算法、数据及工程同事协作。",
         "加分：相关预训练、大型数据集建设、音视频对齐、多语或合成数据、多卡训练、性能优化、容错或集群调度经验。可展示论文、开源、数据集、训练结果或竞赛成绩也加分。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘智元机器人上海「全模态基础模型实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 全模态基础模型实习生 at 智元机器人. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"智元机器人\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "agibot-7713786545006070026",
@@ -552,7 +660,16 @@
         "能读英文论文、复现方法和分析问题，并能沟通协作，在导师指导下推进研发。",
         "加分：相关论文、竞赛、复现、开源或优质代码。用过 COLMAP、Open3D、PyTorch3D、Nerfstudio，或有推理加速、压缩量化、端侧部署、ROS 或实机调试经历。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘智元机器人上海「空间智能算法实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 空间智能算法实习生 at 智元机器人. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"智元机器人\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "agibot-7649951888334588203",
@@ -590,7 +707,16 @@
         "每周至少 3 天，可连续实习 3 个月及以上者优先。",
         "加分：做过后端、可视化或大数据平台等项目，或了解 Spark、Flink、Argo Workflows、ROS、rosbag、MCAP 等。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘智元机器人上海「机器人数据工程实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 大数据工程开发实习生 at 智元机器人. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"智元机器人\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "agibot-7714158217568454950",
@@ -627,7 +753,16 @@
         "重点看主动推进模糊问题的能力，以及理解新问题、迁移经验和学习的速度。",
         "加分：有 Agent、LLM、提示词或 RAG 的实践，了解语音、视觉、自然语言等多模态交互，或有机器人、智能座舱、互联网 Agent 实习经历。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘智元机器人上海「机器人交互产品实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 机器人多模态交互产品实习生 at 智元机器人. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"智元机器人\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "nio-a121120",
@@ -665,7 +800,16 @@
         "工作积极、细致负责，能主动学习并总结。",
         "熟练操作 Excel、PowerPoint 和 Word。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘蔚来上海「运营实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 运营实习生（A121120） at 蔚来. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"蔚来\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "agibot-7700835792591898921",
@@ -701,7 +845,16 @@
         "沟通顺畅，做事认真负责，熟悉 Office。",
         "加分：关注 AI、数据采集或具身智能并具备基础认知。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘智元机器人上海「数据采集资源运营实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 数采资源开发实习生 at 智元机器人. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"智元机器人\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "red-23140",
@@ -735,7 +888,16 @@
         "专业不限，人力资源方向优先。",
         "每周 5 天、至少 6 个月，职位原帖未注明毕业届别。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘小红书上海「HR 招聘实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for HR实习生（招聘） at RED. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"RED\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "optiver-sh-qr-summer-2028",
@@ -777,7 +939,16 @@
         "英语口头和书面表达清晰，愿与行业同事协作和持续学习。",
         "申请资料用英文提交，包括简历和适用阶段的学术成绩单。每个岗位每年限申一次。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Optiver上海「2028 暑期量化研究实习」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Expressions of Interest - Quantitative Resea at Optiver. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Optiver\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "disney-cn-3485686",
@@ -821,7 +992,16 @@
         "沟通、影响和跨层级协作能力良好，善于分析并处理复杂或紧急问题。",
         "中英文口语与写作水平熟练。"
       ],
-      "requirementsComplete": true
+      "requirementsComplete": true,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘上海迪士尼度假区上海「计划与分析实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 计划与分析实习生Intern-Planning & Analysis at Disney. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Disney\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "qima-744000115604927",
@@ -877,7 +1057,17 @@
         "具备基本英文读写能力。",
         "沟通及表达良好，主动独立，能和团队合作。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学",
+        "光学/光电子"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘启迈检测上海「实验室质量助理实习生」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for QA Intern at QIMA. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"QIMA\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "baidu-j105730",
@@ -914,7 +1104,16 @@
       "requirements": [
         "计算机、AI、数学等理工科背景，具备编程和技术理解能力。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘百度上海「Agent 产品实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Agent产品实习生（J105730） at Baidu. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Baidu\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "seer-7685601074112268570",
@@ -964,7 +1163,17 @@
         "具备 C++ 或 Python 编程基础，有机器人仿真或 ROS 相关经验更贴合。",
         "每周至少 4 天，连续至少 3 个月。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘仙工智能上海「机械臂算法实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 机械臂算法实习生 at SEER. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"SEER\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "seer-7686450415478524214",
@@ -1013,7 +1222,17 @@
         "具备调研、文档和原型相关的产品基础，有编程或 AI 工具经验优先。",
         "每周至少 4 天，连续至少 3 个月。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘仙工智能上海「产品经理实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 产品经理（实习） at SEER. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"SEER\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "apple-200691503",
@@ -1064,7 +1283,16 @@
         "熟悉电子表格和演示工具，具备数据整理、核对和沟通能力。",
         "每周 5 天，连续 6 个月。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Apple上海「差旅运营实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Apple Travel China Intern - Shanghai at Apple. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Apple\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "shlaser-n2ur6rs4rxfv",
@@ -1115,7 +1343,17 @@
         "有工业激光、应用设计和光机整体设计经验者优先。",
         "具备动手、沟通与协作能力。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘上海市激光技术研究所上海「激光设备光学工程实习」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 激光设备光学工程师 at SILT. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"SILT\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "espressif-sh-pm-intern-20261023",
@@ -1164,7 +1402,16 @@
         "沟通清晰，能推进工作落实，注重细节、执行力和交付。",
         "每周至少 4 天，持续至少 3 个月，长期实习优先。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘乐鑫科技上海「项目管理实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 项目管理实习生 at Espressif. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Espressif\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "shanshu-469381",
@@ -1215,7 +1462,16 @@
         "有典型优化模型和求解器相关经验。",
         "每周至少 3 天，连续至少 3 个月。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘杉数科技上海「运筹优化算法实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 算法实习生-运筹优化方向 at Cardinal Operations. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Cardinal Operations\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "dewu-7713880939785226538",
@@ -1264,7 +1520,16 @@
         "具备数据分析、逻辑梳理、问题抽象及跨团队沟通能力。",
         "上海实习，每周至少 4 天，连续 4–6 个月。有大模型、Agent 或搜索推荐项目经历优先。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘得物上海「算法实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 算法实习生 at 得物. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"得物\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "dewu-7680848259640936745",
@@ -1313,7 +1578,16 @@
         "具备业务理解、数据敏感度及结构化写作能力，可以独立输出分析报告。",
         "熟悉社区内容产品优先，对 AI 辅助数据分析感兴趣。具备主动性、责任心和跨团队协作能力。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘得物上海「商业智能数据分析实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 商业智能数据分析实习生 at 得物. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"得物\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "sereact-66e3b240",
@@ -1361,7 +1635,17 @@
         "在读机器人、计算机、机器学习、控制工程或相关方向硕士或博士，德国评分须达到 1.7 或更好。",
         "该岗位位于德国斯图加特，采用混合办公。招聘原帖未披露工作授权或签证支持。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Sereact斯图加特（德国）「人形机器人与具身智能研发实习」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for R&D Intern – Humanoid Robotics & Physical AI at Sereact. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Sereact\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "tars-7711959236084156681",
@@ -1408,7 +1692,16 @@
         "相关方向硕士及以上在读，毕业届别不限，至少连续实习 4 个月。",
         "岗位面向人工智能、计算机、机器人、自动化、计算机视觉等方向。具身智能相关训练和研究经历与岗位匹配。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘它石智航上海「具身智能模型算法实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 具身智能模型算法实习生 at TARS. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"TARS\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "tars-7681529159218219300",
@@ -1454,7 +1747,18 @@
         "2027 届及以后毕业的在读本科生或研究生，每周至少 4 天、连续至少 4 个月。",
         "具备电子硬件相关工程基础，岗位涉及模拟和数字电路、EDA 设计及硬件调试。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘它石智航上海「机器人电子硬件实习生」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 机器人电子硬件实习生 at TARS. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"TARS\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "horizon-6ab49f1e15a82a89c3060e27",
@@ -1505,7 +1809,16 @@
         "涉及视觉感知、雷达点云或 BEV，申请时应对照官网的算法和项目要求。",
         "现场每周至少 4 天，连续实习至少 6 个月者优先。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘地平线上海「感知算法实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 感知算法实习生 at Horizon Robotics. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Horizon Robotics\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "minimax-7710128331056007478",
@@ -1552,7 +1865,16 @@
         "本科及以上在读，岗位专业要求涉及数学与统计学。",
         "岗位要求涉及 SQL、数仓分层和 ETL，Python 数据处理经验与岗位相关。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘MiniMax上海「数仓实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 数仓实习生 at MiniMax. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"MiniMax\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "minimax-7711270034727913791",
@@ -1599,7 +1921,16 @@
         "计算机、人工智能、数学等方向本科及以上学历，面向应届毕业生和在读实习生。",
         "具备机器学习基础和 Python/PyTorch 实践，大模型或强化学习研究背景与岗位匹配。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘MiniMax上海「大模型算法工程师-后训练-日常实习」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 大模型算法工程师-后训练-日常实习 at MiniMax. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"MiniMax\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "minimax-7623764909504006436",
@@ -1647,7 +1978,16 @@
         "每周至少 4 天，连续实习至少 6 个月。",
         "具备英文沟通、表格处理和活动复盘能力，对科技产品有兴趣。"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘MiniMax上海「多模态-市场部实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 多模态-市场部实习生 at MiniMax. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"MiniMax\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "lumicross-ai-ops",
@@ -1690,7 +2030,16 @@
       "requirementsComplete": true,
       "addedOn": "2026-12-04",
       "checkedOn": "2026-12-07",
-      "status": "active"
+      "status": "active",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘光启无界上海「运营实习生（AI产品方向）」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 运营实习生（AI产品方向） at Lumicross. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Lumicross\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "meshy-00b6328d",
@@ -1735,7 +2084,17 @@
       "requirementsComplete": true,
       "addedOn": "2026-12-04",
       "checkedOn": "2026-12-07",
-      "status": "active"
+      "status": "active",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学",
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Meshy AI上海「生成式 AI 研究实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Generative AI Researcher Intern at Meshy. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Meshy\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "shimo-overseas-social-intern",
@@ -1778,7 +2137,16 @@
       ],
       "addedOn": "2026-12-04",
       "checkedOn": "2026-12-07",
-      "status": "active"
+      "status": "active",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘石墨文档武汉「海外社媒运营实习生（远程）」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 海外社媒运营实习生（远程） at 石墨文档. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"石墨文档\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "picwiz-8vvqqbhievnw",
@@ -1819,7 +2187,16 @@
       ],
       "addedOn": "2026-12-04",
       "checkedOn": "2026-12-07",
-      "status": "active"
+      "status": "active",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘PicWiz AI远程「产品运营实习生」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 产品运营实习生（远程实习） at PicWiz AI. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join remote onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"PicWiz AI\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "apple-200693369",
@@ -1877,7 +2254,16 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Apple上海「环境运营与供应链追溯实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Environment Operations Intern at Apple. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Apple\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "apple-200691894",
@@ -1933,7 +2319,16 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Apple上海「全球采购与供应链管理实习生」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Global Sourcing and Supply Manager, Intern at Apple. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Apple\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "apple-200688129",
@@ -1993,7 +2388,16 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "光学/光电子"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Apple上海「GNSS 卫星导航评估与实测实习生」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Global Navigation Satellite System Evaluatio at Apple. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Apple\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "worldquant-4084570006",
@@ -2034,7 +2438,17 @@
         "<li>Have a strong understanding of the investment research process to build computer-based models that seek to predict the movements of the global financial markets.<br>根据对投资研究流程的深入理解，创建寻求预测全球金融市场走势的基于计算机的模型</li>",
         "<li>Analyze and apply various types of data to the financial markets through rigorous exploration and unconstrained thinking<br>大胆猜想，严谨探索，不断寻求新方式分析多种类型的数据并将其应用于金融市场</li>"
       ],
-      "requirementsComplete": false
+      "requirementsComplete": false,
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘WorldQuant上海「Quantitative Resea」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Quantitative Research Intern at WorldQuant. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"WorldQuant\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "nvidia-jr2026972",
@@ -2087,7 +2501,16 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Software Engineeri」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern - 2027 at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "nvidia-jr2026544",
@@ -2144,7 +2567,16 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「MLOps Physical AI」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for MLOps Physical AI Data Intern - 2027 at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "nvidia-jr2027479",
@@ -2199,7 +2631,16 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Software Engineeri」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern, DGX Cloud Test at NVIDIA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     },
     {
       "id": "nvidia-jr2030779",
@@ -2256,7 +2697,2392 @@
             }
           ]
         }
-      ]
+      ],
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Applied Deep Learn」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Applied Deep Learning Algorithm Intern – Aut at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "tower-6296510",
+      "company": "Tower Research Capital",
+      "title": "Quantitative Developer (C++)",
+      "original": "Quantitative Developer (C++)",
+      "cities": [
+        "上海"
+      ],
+      "field": "量化研究",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "<p>Tower is home to some of the world’s best systematic trading and engineering talent. We empower portfolio managers to build their teams and strategies independently while providing the economies of scale that come from a large, global organization.&nbsp;</p>",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 Python、SQL、机器学习、科学仿真 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "SQL",
+        "机器学习",
+        "科学仿真",
+        "量化/建模"
+      ],
+      "summary": "<p>Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation&nbsp; for discovering unique market opportunities.</p>",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=6296510",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Tower Research",
+      "published": "2025-12-11",
+      "requirements": [
+        "<p>Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation&nbsp; for discovering unique market opportunities.</p>",
+        "<p>Tower is home to some of the world’s best systematic trading and engineering talent. We empower portfolio managers to build their teams and strategies independently while providing the economies of scale that come from a large, global organization.&nbsp;</p>",
+        "<p>Engineers thrive at Tower while developing electronic trading infrastructure at a world class level. Our engineers solve challenging problems in the realms of low-latency programming, FPGA technology, hardware acceleration and machine learning. Our ongoing investment in top engineering talent and technology ensures our platform remains unmatched in terms of functionality, scalability and performance.</p>",
+        "<p>At Tower, every employee plays a role in our success. Our Business Support teams are essential to building and maintaining the platform that powers everything we do — combining market access, data, compute, and research infrastructure with risk management, compliance, and a full suite of business services. Our Business Support teams enable our trading and engineering teams to perform at their best.</p>",
+        "<p>At Tower, employees will find a stimulating, results-oriented environment where highly intelligent and motivated colleagues inspire each other to reach their greatest potential.</p>",
+        "<p>You will be working for a successful MFT trading team, helping to enhance existing capabilities and increase robustness of live trading.</p>"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "统计建模与高频算法研究机构，招募数理及计算机科研人才。",
+          "sources": [
+            {
+              "label": "Tower Research Greenhouse",
+              "url": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到Tower Research Capital上海团队在招「Quantitative Devel」。我研究方向匹配，掌握数值优化、统计建模与Python/C++。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Tower Research is hiring for Quantitative Developer (C++). I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with numerical optimization, statistical modeling, and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Tower Research\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "jump-8027938",
+      "company": "Jump Trading",
+      "title": "Campus AI/ML Researcher (Intern)",
+      "original": "Campus AI/ML Researcher (Intern)",
+      "cities": [
+        "上海"
+      ],
+      "field": "量化研究",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "<p><span id=\"e84a3e78-75b9-4ad7-b42d-c530d03a534e\" style=\"font-family: helvetica, arial, sans-serif;\" data-renderer-mark=\"true\" data-mark-type=\"annotation\" data-mark-annotation-type=\"inlineComment\" data-id=\"e84a3e78-75b9-4ad7-b42d-c530d03a534e\">Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creativity, intellectual honesty, and a relentless competitive streak. We believe in winning together and unlocking unique i",
+      "fit": {
+        "math": "official",
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出数学、物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "深度学习",
+        "半导体/芯片",
+        "数据分析",
+        "量化/建模"
+      ],
+      "summary": "<p><span id=\"e84a3e78-75b9-4ad7-b42d-c530d03a534e\" style=\"font-family: helvetica, arial, sans-serif;\" data-renderer-mark=\"true\" data-mark-type=\"annotation\" data-mark-annotation-type=\"inlineComment\" data-id=\"e84a3e78-75b9-4ad7-b42d-c530d03a534e\">Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creativity, intellectual honesty, and a relentless competitive streak. We believe in",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Jump",
+      "published": "2026-08-28",
+      "requirements": [
+        "<p><span style=\"font-family: helvetica, arial, sans-serif;\">-------------------------------</span><br><em><span style=\"font-family: helvetica, arial, sans-serif;\">*Candidates should be interested in working in Asia for their full-time job after graduation.</span></em></p>",
+        "<p><em><span style=\"font-family: helvetica, arial, sans-serif;\">*INTERNATIONAL STUDENTS are encouraged to apply.&nbsp;</span></em><br><span style=\"font-family: helvetica, arial, sans-serif;\">-------------------------------</span></p>",
+        "<p><strong><span style=\"font-family: helvetica, arial, sans-serif;\">Who Should Apply?</span></strong></p>",
+        "<li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">We are seeking researchers with a demonstrated ability to apply machine learning to achieve state-of-the-art capabilities in complex and challenging domains.&nbsp;</span></li>",
+        "<li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">The ideal person for this role will be capable of implementing an open-ended research project from concept to production and continuously improving model design, tools, and infrastructure.&nbsp;</span></li>",
+        "<li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">Potential projects may target any area of the quantitative research and monetization process. We believe that successful research efforts require a fluid mix of skills including ML expertise, engineering pragmatism, statistics and market intuition.</span></li>"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球自营定量研究与低延迟计算交易机构，设有上海/中国 AI 与量化科研团队。",
+          "sources": [
+            {
+              "label": "Jump Trading Greenhouse",
+              "url": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘Jump Trading上海「Campus AI/ML Resea」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Campus AI/ML Researcher (Intern) at Jump. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Jump\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000163809599",
+      "company": "博世中国",
+      "title": "Manufacturing Process and Digitalization & Manufacturing Technology_HC",
+      "original": "Manufacturing Process and Digitalization & Manufacturing Technology_HC",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "This is highly specialized role that requires mastery in HVAC manufacturing technology, strong network connections, experrise in lean & six sigma methodologies and command at cost analytics.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 半导体/芯片、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "Provide strategic leadership for manufacturing excellence, Bosch Production System (BPS) deployment, continuous improvement (CIP), manufacturing digitization and automation across APAC Home Comfort manufacturing sites. Define the regional manufacturing strategy aligned with global manufacturing & APAC operations, prioritize investments, drive cross-site benchmarking and sustain cost-reduction targets while raising safety, quality, conversion cost and productivity standards.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163809599-manufacturing-process-and-digitalization-manufacturing-technology-hc",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-11-26",
+      "requirements": [
+        "Provide strategic leadership for manufacturing excellence, Bosch Production System (BPS) deployment, continuous improvement (CIP), manufacturing digitization and automation across APAC Home Comfort manufacturing sites. Define the regional manufacturing strategy aligned with global manufacturing & APAC operations, prioritize investments, drive cross-site benchmarking and sustain cost-reduction targets while raising safety, quality, conversion cost and productivity standards.",
+        "• Own APAC manufacturing excellence strategy: BPS maturity, CI targets, and digitization roadmap aligned to",
+        "MFT/global manufacturing excellence.",
+        "• Deliver annual manufacturing cost-savings targets through focused CIP portfolios and multi-site improvement",
+        "• Lead design and rollout of digitization & automation initiatives (Industry 4.0, MES, shop-floor analytics, OEE,",
+        "predictive maintenance, Robots & other automations)."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「Manufacturing Proc」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for Manufacturing Process and Digitalization & M. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000162653009",
+      "company": "博世中国",
+      "title": "Process Expert Thermal Joining Technology_ EM",
+      "original": "Process Expert Thermal Joining Technology_ EM",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Bachelor's degree or above in Mechanical Engineering, Manufacturing Engineering or a related field.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "Job Summary",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162653009-process-expert-thermal-joining-technology-em",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-11-20",
+      "requirements": [
+        "Develop manufacturing and testing processes according to MP-206.01-109-EM (EM BBM Process Compass).",
+        "Conduct process investigations, validation and process releases.",
+        "Participate in SE teams for new product and platform launches.",
+        "Define technical standards, process specifications and MAE requirements.",
+        "Establish application limits for standard process solutions.",
+        "Provide series production support and drive root cause analysis and corrective actions.",
+        "Plan and conduct technical training for relevant experts and production teams.",
+        "Ensure compliance with QMS and relevant technical standards.",
+        "Bachelor's degree or above in Mechanical Engineering, Manufacturing Engineering or a related field.",
+        "At least 6 years of relevant experience; 8+ years preferred."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「Process Expert The」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for Process Expert Thermal Joining Technology_ E. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000162650409",
+      "company": "博世中国",
+      "title": "Process Expert Joining Technology_ EM",
+      "original": "Process Expert Joining Technology_ EM",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Bachelor's degree or above in Mechanical Engineering, Manufacturing Engineering or a related field.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "Responsible for developing and optimizing joining technologies, ensuring robust manufacturing processes and consistent product quality.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162650409-process-expert-joining-technology-em",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-11-20",
+      "requirements": [
+        "Develop and optimize joining processes, including welding, bonding and riveting.",
+        "Conduct process investigations, validation and process releases.",
+        "Participate in SE teams for new product and platform launches.",
+        "Define technical standards, process specifications and equipment requirements.",
+        "Evaluate process capability and define application limits for standard solutions.",
+        "Provide series production support and drive root cause analysis and corrective actions.",
+        "Ensure compliance with QMS and relevant technical standards.",
+        "Bachelor's degree or above in Mechanical Engineering, Manufacturing Engineering or a related field.",
+        "At least 6 years of relevant experience; 8+ years preferred.",
+        "Solid knowledge of joining technologies, manufacturing processes, FMEA and process validation."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「Process Expert Joi」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for Process Expert Joining Technology_ EM. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "qima-744000160788519",
+      "company": "启迈检测",
+      "title": "Continuous Improvement Engineer - Internship",
+      "original": "Continuous Improvement Engineer - Internship",
+      "cities": [
+        "深圳"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "• Student in the field of Engineering, Quality Management, Supply Chain.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "Working within the operations team of our consumer goods audit business, the intern will be responsible for the continuous improvement of our processes aiming at operational excellence. The audit department has been growing at double digits for the past few years, and needs smart minds to bring clarity and rigor to our way of working.",
+      "url": "https://jobs.smartrecruiters.com/QIMA/744000160788519-continuous-improvement-engineer-internship",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "QIMA",
+      "published": "2026-11-10",
+      "requirements": [
+        "Working within the operations team of our consumer goods audit business, the intern will be responsible for the continuous improvement of our processes aiming at operational excellence. The audit department has been growing at double digits for the past few years, and needs smart minds to bring clarity and rigor to our way of working.",
+        "Your support will be mainly divided into 3 parts:",
+        "1. Continuous Improvement projects (business analyst, project management and implementation) – 50%",
+        "• Perform business analysis and internal audits to ensure that our SOPs are well applied by the audit department team members, and that the client’s requirements are well integrated and followed.",
+        "• Maintain a list of priority projects to be handled first, along with Audit team management",
+        "• Autonomously define, implement and manage these selected high value LEAN projects."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "招聘主体为启迈检测（上海）有限公司。QIMA 投资方公开资料披露其服务超过 3 万家企业客户，业务覆盖检验、检测与认证。",
+          "sources": [
+            {
+              "label": "QIMA 投资方企业介绍",
+              "url": "https://www.ta.com/portfolio/investments/qima/"
+            },
+            {
+              "label": "QIMA 公司简介",
+              "url": "https://www.qima.com/about"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘启迈检测深圳「Continuous Improve」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Continuous Improvement Engineer - Internship at QIMA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"QIMA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "qima-744000159061279",
+      "company": "启迈检测",
+      "title": "Key Account Specialist - Softlines - INTERNSHIP",
+      "original": "Key Account Specialist - Softlines - INTERNSHIP",
+      "cities": [
+        "深圳"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学",
+        "光学/光电子"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "(end-of-study internship) in disciplines such as Textile/Apparel/Supply Chain/Manufacturing/Industrial Engineering or a related field",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "Key responsibilities :",
+      "url": "https://jobs.smartrecruiters.com/QIMA/744000159061279-key-account-specialist-softlines-internship",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "QIMA",
+      "published": "2026-11-02",
+      "workMode": "onsite",
+      "requirements": [
+        "Design and implement process improvements and tools to increase team productivity and report accuracy.",
+        "Attend onsite inspections to monitor inspector performance and adherence to client standards; document findings and recommend corrective actions.",
+        "Prepare and deliver training sessions for inspectors on client-specific processes, checklists and reporting requirements.",
+        "Translate client requirements into clear operational instructions and checklists for internal teams.",
+        "Track KPIs to monitor the impact of your actions and drive improvements.",
+        "Support ad-hoc projects aligned with team targets (e.g., quality assurance initiatives, digitalization pilots, workflow standardization).",
+        "Help maintain and update process documentation and training materials",
+        "Champion an AI-first mindset by promoting the use of AI tools and technologies in day-to-day operations, encouraging experimentation and adoption of AI-driven solutions to improve efficiency, strengthen processes, and elevate service quality.",
+        "Final-year student or recent graduate (end-of-study internship) in disciplines such as Textile/Apparel/Supply Chain/Manufacturing/Industrial Engineering or a related field",
+        "Relevant academic or internship experience in Softline (apparel, textiles, footwear)"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "招聘主体为启迈检测（上海）有限公司。QIMA 投资方公开资料披露其服务超过 3 万家企业客户，业务覆盖检验、检测与认证。",
+          "sources": [
+            {
+              "label": "QIMA 投资方企业介绍",
+              "url": "https://www.ta.com/portfolio/investments/qima/"
+            },
+            {
+              "label": "QIMA 公司简介",
+              "url": "https://www.qima.com/about"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘启迈检测深圳「Key Account Specia」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Key Account Specialist - Softlines - INTERNS at QIMA. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"QIMA\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "qima-744000158701028",
+      "company": "启迈检测",
+      "title": "Continuous Improvement Engineer - INTERNSHIP",
+      "original": "Continuous Improvement Engineer - INTERNSHIP",
+      "cities": [
+        "深圳"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学",
+        "光学/光电子"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Role Summary:",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "Role Summary:",
+      "url": "https://jobs.smartrecruiters.com/QIMA/744000158701028-continuous-improvement-engineer-internship",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "QIMA",
+      "published": "2026-10-30",
+      "requirements": [
+        "Automatising the tracker and KPIs tools of the KA team to obtain reliable results on their KPIs.",
+        "Helping to review audit reports (2 reports per week) and sending the alert emails in case of Non-conformities for a French account",
+        "Helping the KA leader to bring structure to his projects, clarifying each step of the processes.",
+        "Supporting the KA Leader to Implement, execute, and measure Key Performance Indicators to drive projects and ensure timing delivery and reliability of results.",
+        "Efficiently communicate with different internal teams to make sure that every detail is being considered for our Key Accounts.",
+        "Educate yourself on industry requirements and foster the transference of knowledge to team members for continually improving Audit protocols.",
+        "Conducting a gap Analysis:",
+        "what information does client/Sales in Charge (SIC)/KA need?",
+        "what is in QIMA system?",
+        "what is in the trackers?"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "招聘主体为启迈检测（上海）有限公司。QIMA 投资方公开资料披露其服务超过 3 万家企业客户，业务覆盖检验、检测与认证。",
+          "sources": [
+            {
+              "label": "QIMA 投资方企业介绍",
+              "url": "https://www.ta.com/portfolio/investments/qima/"
+            },
+            {
+              "label": "QIMA 公司简介",
+              "url": "https://www.qima.com/about"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘启迈检测深圳「Continuous Improve」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Continuous Improvement Engineer - INTERNSHIP at QIMA. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join China onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"QIMA\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "covestro-jr-2026-02497",
+      "company": "科思创",
+      "title": "Intern",
+      "original": "Intern",
+      "cities": [
+        "上海"
+      ],
+      "field": "产品",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "光学/光电子"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Bachelor's degree or above in Chemical Engineering, Supply Chain, Logistics, International Trade, or a related field",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 半导体/芯片、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "我们是科思创。我们求新若渴，我们勇往直前，我们多姿多彩。",
+      "url": "https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/Intern_JR-2026-02497-1",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Covestro",
+      "published": "2026-11-05",
+      "requirements": [
+        "Supply Chain Management Support: Support the delivery team with daily operations, prepare and complete delivery-related documentation, and coordinate with 3PL/4PL providers and internal departments.",
+        "Cost Settlement: Assist with cost verification, and collect and consolidate cost-related data.",
+        "Supplier Performance Management: Support LSP performance reviews, prepare performance reports, and communicate with logistics service providers.",
+        "Process Optimization: support in logistics process optimization to improvement efficiency and effectiveness among supply chain through cross functional collaboration",
+        "Automation Projects: join and support on digital platform and automation projects",
+        "Bachelor's degree or above in Chemical Engineering, Supply Chain, Logistics, International Trade, or a related field",
+        "Fluent written and spoken English",
+        "Proficiency in Microsoft Office, especially Excel for data processing",
+        "Strong data analysis background preferred"
+      ],
+      "requirementsComplete": false,
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科思创上海「Intern」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Intern at Covestro. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Covestro\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "kla-2641426",
+      "company": "科磊",
+      "title": "Software Engineering Intern",
+      "original": "Software Engineering Intern",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields.",
+      "fit": {
+        "math": "official",
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出数学、物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "光学工程",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641426",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "KLA",
+      "published": "2026-09-23",
+      "requirements": [
+        "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+        "In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.",
+        "1. Participate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates.",
+        "2. Software Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization.",
+        "3. Test Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes.",
+        "4. Work at least 3 full days per week, following standard company working hours."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "半导体过程控制和良率管理供应商，产品覆盖晶圆和掩模的缺陷检测与量测。依据为 KLA 2026 财年年报。",
+          "sources": [
+            {
+              "label": "KLA 2026 财年年报",
+              "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科磊上海「Software Engineeri」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern at KLA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"KLA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "kla-2641428",
+      "company": "科磊",
+      "title": "Software Engineering Intern",
+      "original": "Software Engineering Intern",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields.",
+      "fit": {
+        "math": "official",
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出数学、物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "光学工程",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641428",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "KLA",
+      "published": "2026-09-23",
+      "requirements": [
+        "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+        "In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.",
+        "1. Participate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates.",
+        "2. Software Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization.",
+        "3. Test Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes.",
+        "4. Work at least 3 full days per week, following standard company working hours."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "半导体过程控制和良率管理供应商，产品覆盖晶圆和掩模的缺陷检测与量测。依据为 KLA 2026 财年年报。",
+          "sources": [
+            {
+              "label": "KLA 2026 财年年报",
+              "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科磊上海「Software Engineeri」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern at KLA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"KLA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "kla-2641434",
+      "company": "科磊",
+      "title": "Software Engineering Intern",
+      "original": "Software Engineering Intern",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields.",
+      "fit": {
+        "math": "official",
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出数学、物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "光学工程",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641434",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "KLA",
+      "published": "2026-10-08",
+      "requirements": [
+        "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+        "In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.",
+        "1. Participate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates.",
+        "2. Software Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization.",
+        "3. Test Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes.",
+        "4. Work at least 3 full days per week, following standard company working hours."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "半导体过程控制和良率管理供应商，产品覆盖晶圆和掩模的缺陷检测与量测。依据为 KLA 2026 财年年报。",
+          "sources": [
+            {
+              "label": "KLA 2026 财年年报",
+              "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科磊上海「Software Engineeri」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern at KLA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"KLA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "kla-2641433",
+      "company": "科磊",
+      "title": "Software Engineering Intern",
+      "original": "Software Engineering Intern",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields.",
+      "fit": {
+        "math": "official",
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出数学、物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "光学工程",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641433",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "KLA",
+      "published": "2026-10-08",
+      "requirements": [
+        "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+        "In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.",
+        "1. Participate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates.",
+        "2. Software Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization.",
+        "3. Test Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes.",
+        "4. Work at least 3 full days per week, following standard company working hours."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "半导体过程控制和良率管理供应商，产品覆盖晶圆和掩模的缺陷检测与量测。依据为 KLA 2026 财年年报。",
+          "sources": [
+            {
+              "label": "KLA 2026 财年年报",
+              "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科磊上海「Software Engineeri」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern at KLA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"KLA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "kla-2641432",
+      "company": "科磊",
+      "title": "Software Engineering Intern",
+      "original": "Software Engineering Intern",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真",
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields.",
+      "fit": {
+        "math": "official",
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出数学、物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "光学工程",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Shanghai-China/Software-Engineering-Intern_2641432",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "KLA",
+      "published": "2026-10-08",
+      "requirements": [
+        "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.",
+        "In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.",
+        "1. Participate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates.",
+        "2. Software Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization.",
+        "3. Test Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes.",
+        "4. Work at least 3 full days per week, following standard company working hours."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "半导体过程控制和良率管理供应商，产品覆盖晶圆和掩模的缺陷检测与量测。依据为 KLA 2026 财年年报。",
+          "sources": [
+            {
+              "label": "KLA 2026 财年年报",
+              "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘科磊上海「Software Engineeri」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern at KLA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"KLA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2625965",
+      "company": "应用材料",
+      "title": "客户服务工程师实习岗（Customer Engineer Intern）",
+      "original": "客户服务工程师实习岗（Customer Engineer Intern）",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "光学/光电子",
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "自动化/机电一体化/电子工程/电气工程及其自动化/机械制造及自动化/机械电子工程/机械设计/车辆工程/载运工具与工程/精密仪器与机械/光学工程/测试计量技术及仪器/检测技术与自动化/热能工程/动力机械及工程/流体机械及工程/制冷及低温工程/化工过程机械/轮机工程/大数据/人工智能/应用数学等相关专业",
+      "fit": {
+        "math": "official"
+      },
+      "fitReason": "招聘原文明确列出数学及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "光学工程",
+        "半导体/芯片"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/-Customer-Engineer-Intern-_R2625965",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-08-12",
+      "requirements": [
+        "在资深工程师指导下，协助开展设备安装、调试、维护等相关非现场支持工作",
+        "协助整理设备运行数据、服务记录及技术文档",
+        "参与设备故障案例分析，学习设备维护及问题解决方法",
+        "协助支持设备升级、性能改善及测试验证等项目的非现场支持工作",
+        "完成公司安排的技术培训、安全培训及相关学习任务",
+        "遵守公司各项安全、质量及环境管理要求",
+        "完成团队安排的其他合理工作任务",
+        "对半导体行业具有浓厚兴趣",
+        "具备良好的分析能力、学习能力及解决问题能力",
+        "良好的沟通能力和团队合作精神"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘应用材料上海「客户服务工程师实习岗（Custome」实习。研究课题涉及Zemax光路建模与Python成像处理，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for 客户服务工程师实习岗（Customer Engineer Intern） at Applied Materials. My research covers optical modeling (Zemax), metrology experiment, and Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Applied Materials\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2621095",
+      "company": "应用材料",
+      "title": "Module Process Engineer-Wuxi/Shanghai-English+Korean Speaking",
+      "original": "Module Process Engineer-Wuxi/Shanghai-English+Korean Speaking",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 半导体/芯片、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Module-Process-Engineer-Wuxi-Shanghai-Chinese-Korean-Speaking_R2621095",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-10-08",
+      "requirements": [
+        "You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more.",
+        "At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our",
+        "Key Responsibilities",
+        "Requires specialized depth and/or breadth of expertise",
+        "Interprets internal or external business issues and recommends best practices",
+        "Solves complex problems; takes a broad perspective to identify innovative solutions. Works independently, with guidance in only the most complex situations. May lead functional teams or projects"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到应用材料上海团队在招「Module Process Eng」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Applied Materials is hiring for Module Process Engineer-Wuxi/Shanghai-Englis. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Applied Materials\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2624576",
+      "company": "应用材料",
+      "title": "Process Support Engineer - Inline 3D X-ray",
+      "original": "Process Support Engineer - Inline 3D X-ray",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "硕士或博士在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Bachelor’s degree in chemistry/ physics, materials engineering, electrical engineering, optoelectronics or related field",
+      "fit": {
+        "physics": "official"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。招聘原文明确列出物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Process-Support-Engineer---Inline-3D-X-ray_R2624576",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-07-22",
+      "requirements": [
+        "Provide high-visibility customer support through on-site installations, system diagnoses, and the service and repair of complex systems and equipment",
+        "Work closely with the customer to develop leading-edge processes used to manufacture the most advanced semiconductor chips, many of which are inside everyday electronic devices",
+        "Create hypothesis experiments and design of experiments (DOE); analyze data with statistics; and compile reports with high-level conclusions on technically challenging process engineering experiments",
+        "Troubleshoot complex problems; perform multiple root cause analysis; and resolve a variety of difficult process engineering and customer product issues",
+        "Communicate with both internal stakeholders and the customer to achieve goals with a focus on building relationships and establishing trust",
+        "Apply your growing knowledge of the company’s processes and customers to help solve a range of problems and analyze possible solutions",
+        "Bachelor’s degree in chemistry/ physics, materials engineering, electrical engineering, optoelectronics or related field",
+        "2–4 years of experience in the semiconductor fab or equipment industry",
+        "Communication proficiency in English language",
+        "Master’s degree or PhD in a related field"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到应用材料上海团队在招「Process Support En」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Applied Materials is hiring for Process Support Engineer - Inline 3D X-ray. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Applied Materials\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2633058",
+      "company": "应用材料",
+      "title": "Process Support Engineer - E2",
+      "original": "Process Support Engineer - E2",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "硕士或博士在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Bachelor’s degree in chemistry/ physics, materials engineering, electrical engineering, optoelectronics or related field",
+      "fit": {
+        "physics": "official"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。招聘原文明确列出物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Process-Support-Engineer---E2_R2633058",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-11-04",
+      "requirements": [
+        "Provide high-visibility customer support through on-site installations, system diagnoses, and the service and repair of complex systems and equipment",
+        "Work closely with the customer to develop leading-edge processes used to manufacture the most advanced semiconductor chips, many of which are inside everyday electronic devices",
+        "Create hypothesis experiments and design of experiments (DOE); analyze data with statistics; and compile reports with high-level conclusions on technically challenging process engineering experiments",
+        "Troubleshoot complex problems; perform multiple root cause analysis; and resolve a variety of difficult process engineering and customer product issues",
+        "Communicate with both internal stakeholders and the customer to achieve goals with a focus on building relationships and establishing trust",
+        "Apply your growing knowledge of the company’s processes and customers to help solve a range of problems and analyze possible solutions",
+        "Bachelor’s degree in chemistry/ physics, materials engineering, electrical engineering, optoelectronics or related field",
+        "2–4 years of experience in the semiconductor fab or equipment industry",
+        "Communication proficiency in English language",
+        "Master’s degree or PhD in a related field"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到应用材料上海团队在招「Process Support En」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Applied Materials is hiring for Process Support Engineer - E2. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Applied Materials\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023656",
+      "company": "英伟达",
+      "title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "original": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Pursuing MS or higher degree in CS/EE/CE",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "半导体/芯片"
+      ],
+      "summary": "We are now looking for a Deep Learning Software Test Development Engineer",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023656",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-20",
+      "requirements": [
+        "Be responsible for functionality, compatibility, and performance tests in NVIDIA AI SW stack release.",
+        "Develop, maintain, and improve test automation infrastructure with using AI tools. Use AI to improve quality and productivity across QA End-to-End workflow.",
+        "Work with development teams to triage issues, root cause analysis, verify fixes, define new tests, improve test plans.",
+        "Pursuing MS or higher degree in CS/EE/CE or a related field .",
+        "Proven success in leveraging AI tools to significantly improve efficiency, streamline workflows or enhance process automation.",
+        "Good python, C++ programming skillset, Linux knowledge is required.",
+        "Experience in software development with popular AI models is a strong plus.",
+        "Good communication skills, fluent oral and written English.",
+        "Be familiar with deep neural network training, inference, optimization in typical DL Frameworks.",
+        "Background with NVIDIA GPU Computing (CUDA) is a strong plus."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Deep Learning Soft」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Deep Learning Software Engineering Intern, T at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023852",
+      "company": "英伟达",
+      "title": "Test Development Software Engineering Intern, Aerial - 2027",
+      "original": "Test Development Software Engineering Intern, Aerial - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "实验与质量",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Currently pursuing a Master degree in",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "岗位关注 Python、半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "半导体/芯片"
+      ],
+      "summary": "We are looking for someone to be passionate about quality assurance. You’ll collaborate with multi-functional groups. Test Development Engineers (Intern) at NVIDIA aren't only manual testers, you will be using AI development tools to improve quality and productivity across the end-to-end QA workflow. We'd like to see your ability to identify weak spots and constantly craft better and creative test plans to break software and identify potential issues by using AI development tools with good programming skills. You'll have a huge impact on the quality of NVIDIA's enterprise product.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Test-Development-Software-Engineering-Intern--Aerial---2027_JR2023852",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-20",
+      "requirements": [
+        "Utilizing AI to improve quality and productivity across QA End-to-End workflow , including optimizing test coverage, identifying high-risk areas in software systems, automating test case generation, defect detection, and regression testing.",
+        "Work closely with multi-functional teams to understand the test requirements and take ownership of product quality.",
+        "Develop test plans, design test cases, complete testing via automation and/or manually and compose test reports.",
+        "Build and maintain our complicated test environments.",
+        "Manage bug lifecycle and co-work with inter-groups to drive for solutions.",
+        "You will assist in the architecture, crafting and implementing of SWQA test frameworks.",
+        "Report bugs found during execution, assist with reproduction and debugs to understand root cause, verify bug fixes provided by R&D team, raise if not fixed.",
+        "Experience in using AI development tools. Adept at creating detailed test cases, automating them, increasing code coverage, identifying valid bugs early on, and solving these bugs swiftly.",
+        "Currently pursuing a Master degree in Telecommunication/Computer Science/Electronic Engineering/Computer Engineering or equivalent.",
+        "Background with LTE/5G MAC and PHY from both system-level and low-level 3GPP specification perspectives."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Test Development S」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Test Development Software Engineering Intern at NVIDIA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023654",
+      "company": "英伟达",
+      "title": "Software QA Developer Intern - 2027",
+      "original": "Software QA Developer Intern - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "数据科学",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "2nd year or 3rd year in a master program of engineering discipline.",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "岗位关注 深度学习、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "深度学习",
+        "数据分析"
+      ],
+      "summary": "NVIDIA is the world leader in AI and GPU computing. We are passionate about four markets: Gaming, Automotive, Enterprise Graphics, networking, and HPC/Cloud Datacenters; in addition to our traditional OEM business. We are well positioned as the ‘AI Computing Company’, and our GPUs are the brains powering modern Deep Learning software frameworks, accelerated analytics, big data, modern data centers, smart cities, and driving autonomous vehicles. We have some of the most brilliant and talented people in the world working for us. If you're talented, bright driven, and if working with smart technical people across countries sounds inter",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-QA-Developer-Intern---2027_JR2023654",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-20",
+      "requirements": [
+        "Design test automations for our software distributions that include desktop/mobile/embedded OS, SDK, Developer Tools and deep learning packages.",
+        "Develop tools for intelligent test report analysis.",
+        "Develop tools for intelligent test planning with code coverage.",
+        "Research and develop AI tools to understand image or videos for GUI automation.",
+        "Strong knowledge on Linux Operating systems",
+        "Proven ability in scripting languages.",
+        "2nd year or 3rd year in a master program of engineering discipline.",
+        "Available to work full time for 1 year internship.",
+        "Understand native programming (C/C++)",
+        "Skills in cloud computing (docker, Kubernetes)"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Software QA Develo」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software QA Developer Intern - 2027 at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023645",
+      "company": "英伟达",
+      "title": "Software Engineering Intern, CUDA Test Development - 2027",
+      "original": "Software Engineering Intern, CUDA Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "数据科学",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Pursuing MS or PhD degree from a leading university in computer science.",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "数据分析"
+      ],
+      "summary": "NVIDIA is the world leader in GPU Computing. We are passionate about four markets: Gaming, Automotive, Enterprise Graphics and HPC/Cloud Datacenters; in addition to our traditional OEM business. We are well positioned as the ‘AI Computing Company’, and our GPUs are the brains powering modern Deep Learning software frameworks, accelerated analytics, big data, modern data centers, smart cities, and driving autonomous vehicles.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--CUDA-Test-Development---2027_JR2023645",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-20",
+      "requirements": [
+        "Design and Implement tests for CUDA library and driver.",
+        "Automate CUDA tests, design test plan and enable them in automation testing infrastructure.",
+        "Triage test results, isolate test failures and improve test coverage.",
+        "Work 5 days a week for at least 1 year",
+        "Pursuing MS or PhD degree from a leading university in computer science.",
+        "Familiar with programming and debugging skills with C/C++ and Python.",
+        "Interested in test cases development, tests automation and failure analysis.",
+        "Experience in using AI to improve quality and productivity across the end-to-end QA workflow.",
+        "Good QA sense, knowledge and experience in software testing.",
+        "Hands-on experience developing AI skills and AI agents to solve real-world problems."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Software Engineeri」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern, CUDA Test Devel at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023649",
+      "company": "英伟达",
+      "title": "Software Engineering Intern, Test Development - 2027",
+      "original": "Software Engineering Intern, Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "数据科学",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Pursuing",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "数据分析"
+      ],
+      "summary": "NVIDIA is the world leader in GPU Computing. We are passionate about markets including gaming, automotive, professional vision, HPC, datacenters and networking in addition to our traditional OEM business. NVIDIA is also well positioned as the ‘AI Computing Company’, and NVIDIA GPUs are the brains powering modern Deep Learning software frameworks, accelerated analytics, modern data centers, and driving autonomous vehicles. We have some of the most experienced and dedicated people in the world working for us. If you are dedicated, forward-thinking, and if working with hard-working technical people across countries sounds exciting, thi",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Test-Development---2027_JR2023649-1",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-24",
+      "requirements": [
+        "Analyze requirements and design test matrices covering functionality, performance, and edge cases.",
+        "Develop test plans and cases; build and maintain automated test suites (API / UI / CLI / E2E) in Python.",
+        "Leverage AI-powered tools and agentic workflows to accelerate test generation, triage, and root cause analysis.",
+        "Manage the full bug lifecycle — filing, reproduction, and driving multi-functional collaboration to resolution.",
+        "Reproduce and verify customer-reported issues to ensure quality before release.",
+        "Find opportunities to improve QA efficiency through tooling and automation.",
+        "Pursuing Master’s or higher in CS / EE / CE or related field.",
+        "Solid software development skills with hands-on project experience;",
+        "Proficient in Python; familiar with Unix/Linux and shell scripting.",
+        "Experience using AI-powered development tools to boost productivity in real projects."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Software Engineeri」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Software Engineering Intern, Test Developmen at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023666",
+      "company": "英伟达",
+      "title": "CUDA Full Stack & AI Test Dev Intern - 2027",
+      "original": "CUDA Full Stack & AI Test Dev Intern - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "数据科学",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Develop LLM-powered features for automated test analysis, failure diagnosis, and engineering productivity",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "数据分析"
+      ],
+      "summary": "NVIDIA is the world leader in GPU Computing. We are passionate about four markets: Gaming, Automotive, Enterprise Graphics, and HPC/Cloud Datacenters, in addition to our traditional OEM business. We are well positioned as the 'AI Computing Company', and our GPUs are the brains powering modern Deep Learning software frameworks, accelerated analytics, big data, modern data centers, smart cities, and autonomous vehicles. We have some of the most brilliant and talented people in the world working for us. If you are talented, bright, driven, and interested in working with smart technical people across countries, this job is for you.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/CUDA-Full-Stack---AI-Test-Dev-Intern---2027_JR2023666-1",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-21",
+      "requirements": [
+        "Develop and maintain full-stack web applications for CUDA test analysis, including data-intensive dashboards, large-scale data grids, and visualization",
+        "Build front-end and back-end features using modern technologies such as React, Python/Node.js, databases, and APIs",
+        "Develop LLM-powered features for automated test analysis, failure diagnosis, and engineering productivity",
+        "Execute QA testing and test automation for NVIDIA ARM-based products and AI applications",
+        "Pursuing MS or PhD degree from a leading university in computer science",
+        "Work 5 days a week for at least 1 year",
+        "Familiarity with modern full-stack development, including JavaScript frameworks, backend development, databases, and APIs, good Python scripting skills are a must",
+        "Understanding of LLM applications, AI agents, and AI application testing/evaluation",
+        "Good troubleshooting and problem-solving skills",
+        "Experience with automated testing and test frameworks such as Playwright or Vitest"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「CUDA Full Stack &」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for CUDA Full Stack & AI Test Dev Intern - 2027 at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023639",
+      "company": "英伟达",
+      "title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "original": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "We are now looking for a Deep Learning Software Test Development Engineering Intern.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "半导体/芯片"
+      ],
+      "summary": "We are now looking for a Deep Learning Software Test Development Engineering Intern.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023639",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-21",
+      "requirements": [
+        "GPU Software testing and test automation improvement for NVIDIA Deep Learning Software products, such as Edge-LLM, TensorRT, NVIDIA optimized Frameworks (E.g. TensorFlow, PyTorch, MxNET, etc.)",
+        "Be responsible for functionality, compatibility, and performance tests in DL SW stack release.",
+        "Work with development teams to triage issues, root cause analysis, verify fixes, define new tests, improve test plans.",
+        "Utilize AI-powered tools to improve efficiency and quality, including test case/plan/script generation, defect detection, CBTP, bug fixing and day to day assistance.",
+        "Pursuing MS or higher degree in CS/EE/CE.",
+        "Scripting language (Python, Perl, bash), Linux knowledge is required.",
+        "Experiences in C/C++ programming is a plus.",
+        "Familiarity any Deep Learning Framework is a strong plus.",
+        "Good communication skills, fluent oral and written English.",
+        "Experience with AI tools."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Deep Learning Soft」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Deep Learning Software Engineering Intern, T at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023641",
+      "company": "英伟达",
+      "title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "original": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "实验与质量",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "We are now looking for a Deep Learning Software Test Development Engineering Intern.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "半导体/芯片"
+      ],
+      "summary": "Deep Learning SWQA Mobile team has permission to open 1 intern Req. Looking for full time interns to help on cuDNN, TensorRT, DL FW, TensorRT Model Connect or DL Mobile SWQA projects in the next 12+ months.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023641",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-21",
+      "requirements": [
+        "GPU Software testing and test automation improvement for NVIDIA Deep Learning Software products, such as cuDNN, TensorRT, NVIDIA optimized Frameworks (E.g. TensorFlow, PyTorch, MxNET, etc.)",
+        "Be responsible for functionality, compatibility, and performance tests in DL SW stack release.",
+        "Work with development teams to triage issues, root cause analysis, verify fixes, define new tests, improve test plans.",
+        "Utilize AI-powered tools to improve efficiency and quality, including test case/plan/script generation, defect detection, CBTP, bug fixing and day to day assistance.",
+        "Pursuing MS or higher degree in CS/EE/CE.",
+        "Scripting language (Python, Perl, bash), Linux knowledge is required.",
+        "Experiences in C/C++ programming is a plus.",
+        "Familiarity any Deep Learning Framework is a strong plus.",
+        "Good communication skills, fluent oral and written English.",
+        "Experience with AI tools."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Deep Learning Soft」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Deep Learning Software Engineering Intern, T at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2023658",
+      "company": "英伟达",
+      "title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "original": "Deep Learning Software Engineering Intern, Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Pursuing MS or higher degree in CS/EE/CE or a related field.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、深度学习、半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "半导体/芯片"
+      ],
+      "summary": "We are now looking for a Deep Learning Software Test Development Engineer Intern!",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023658",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-08-25",
+      "requirements": [
+        "Be responsible for functionality, compatibility, and performance tests in NVIDIA AI SW stack release.",
+        "Develop, maintain, and improve test automation infrastructure with using AI tools. Use AI to improve quality and productivity across QA End-to-End workflow.",
+        "Work with development teams to triage issues, root cause analysis, verify fixes, define new tests, improve test plans.",
+        "Pursuing MS or higher degree in CS/EE/CE or a related field.",
+        "Proven success in leveraging AI tools to significantly improve efficiency, streamline workflows or enhance process automation.",
+        "Good python, C++ programming skillset, Linux knowledge is required.",
+        "Experience in software development with popular AI models is a strong plus.",
+        "Good communication skills, fluent oral and written English.",
+        "Be familiar with deep neural network training, inference, optimization in typical DL Frameworks.",
+        "Background with NVIDIA GPU Computing (CUDA) is a strong plus."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Deep Learning Soft」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Deep Learning Software Engineering Intern, T at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "cadence-r56890",
+      "company": "楷登电子",
+      "title": "Intern - Design Engineering",
+      "original": "Intern - Design Engineering",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "(1)芯片物理设计, 后端布局布线，STA，物理验证等。",
+      "fit": {
+        "physics": "official"
+      },
+      "fitReason": "招聘原文明确列出物理及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.",
+      "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SHANGHAI/Intern---Design-Engineering_R56890",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Cadence",
+      "published": "2026-12-01",
+      "requirements": [
+        "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.",
+        "Our team deliver many high-performance products based on the industry’s advanced technology with high frequencies up to 6400MHz. Our product processes include TSMC 3nm/5nm/7nm/12nm and Samsung 4nm/5nm/7nm/8nm/10nm, etc. In the team you will face great challenges such as FP, CTS, STA, etc. At the same time, you will get rich experience and advanced methodology.",
+        "Focus on high speed digital DDR and HBM/UCIe/PCIe/eUSB IPs physical implementation, develop necessary scripts or tools to enhance current PD design flow. Work in product projects, including but not limited to: complete the project tasks; solve design issue and provide flow to check and avoid similar issue; analyze and summarize PPA optimization methodologies and results, implement optimal design parameters and flows for different projects.",
+        "实习 - 数字后端工程师 (工作地点：上海)",
+        "(1)芯片物理设计, 后端布局布线，STA，物理验证等。",
+        "(2)团队合作，负责电路后端设计及交付，设计质量和进度控制"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "EDA 与多物理场仿真软件核心供应商，在前滩设有上海研发中心。",
+          "sources": [
+            {
+              "label": "Cadence 官网",
+              "url": "https://www.cadence.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘楷登电子上海「Intern - Design En」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Intern - Design Engineering at Cadence. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"Cadence\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000161017059",
+      "company": "博世中国",
+      "title": "液压应用工程师_DCCS",
+      "original": "液压应用工程师_DCCS",
+      "cities": [
+        "上海"
+      ],
+      "field": "产品",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真",
+        "应用数学",
+        "光学/光电子"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "4、参与客户拜访、展会、技术交流等互动活动，展示你的专业力和亲和力；",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 量化/建模 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "量化/建模"
+      ],
+      "summary": "1、参与电液系统的整体设计，包括选型、试制、调试，让纸面方案变成可运行系统；",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161017059--dccs",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-11-11",
+      "requirements": [
+        "1、参与电液系统的整体设计，包括选型、试制、调试，让纸面方案变成可运行系统；",
+        "2、跟进项目开发，支持新技术、新产品的应用推广；",
+        "3、收集客户和市场的信息，分析行业趋势，为公司提供决策参考；",
+        "4、参与客户拜访、展会、技术交流等互动活动，展示你的专业力和亲和力；",
+        "5、协助处理客户在使用产品过程中的技术问题，是客户信任的“技术小助手”。",
+        "1. 本科及以上学历，机械工程、机械设计制造、机电、自动化、电子工程、 计算机科学与技术及其他相关专业"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「液压应用工程师_DCCS」。我研究方向匹配，掌握Zemax光路建模与Python成像处理。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for 液压应用工程师_DCCS. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with optical modeling (Zemax), metrology experiment, and Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000160785089",
+      "company": "博世中国",
+      "title": "泊车感知算法工程师_XC",
+      "original": "泊车感知算法工程师_XC",
+      "cities": [
+        "上海"
+      ],
+      "field": "量化研究",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "硕士及以上，计算机、自动化、电子信息、模式识别等相关专业；",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 Python、深度学习、科学仿真 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "科学仿真"
+      ],
+      "summary": "工作职责：",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160785089--xc",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-11-10",
+      "requirements": [
+        "负责自动泊车（APA / RPA / AVP）感知算法研发与量产落地，聚焦 Freespace、Occupancy（OCC）占用感知，构建车库场景空间占据表示；",
+        "基于图像、点云、多相机 BEV 架构开发占用网络、可行驶区域、空车位空间检测，输出稠密空间占据、占用流、障碍物体素表示；",
+        "负责多传感器（摄像头、超声、毫米波雷达）与 OCC / Freespace 的融合，解决地下车库弱光、反光、遮挡、异形车位、低矮障碍物等难点；",
+        "参与端到端泊车感知 / 规划联合方案调研、预研与验证；",
+        "搭建泊车场景 OCC / Freespace 数据集，设计标注、数据筛选、仿真增广、自动评测体系；完成模型训练、损失设计、后处理、量化压缩与车载部署；",
+        "实车调试，基于日志、点云、图像、标定数据定位召回、误报、时序漂移问题，持续提升稠密感知的精度、时延与鲁棒性；",
+        "和规划、控制、测试、标定团队对齐感知输出接口、指标体系（占用准确率、空区域召回、边缘精度等），推动算法迭代交付；",
+        "跟踪 BEV、Occupancy、Sparse / Dense 占用、端到端自动驾驶感知前沿，评估新技术在泊车场景的落地价值。",
+        "硕士及以上，计算机、自动化、电子信息、模式识别等相关专业；",
+        "扎实的计算机视觉、深度学习基础，熟悉相机成像、多视几何、BEV、Transformer、体素 / 栅格表示；"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「泊车感知算法工程师_XC」。我研究方向匹配，掌握数值优化、统计建模与Python/C++。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for 泊车感知算法工程师_XC. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with numerical optimization, statistical modeling, and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2626757",
+      "company": "应用材料",
+      "title": "Revenue Operations-New Graduate-Shanghai",
+      "original": "Revenue Operations-New Graduate-Shanghai",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "半导体/芯片"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Revenue-Operations-New-Graduate-Shanghai_R2626757",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-11-23",
+      "requirements": [
+        "Booking: Can create Opportunity/Quote and book contract for 3-4 product types with standard entitlements per applicable policies. Can support quote to booking for simpler non-standard entitlement scenarios",
+        "Billing: Supports billing for their booked contracts",
+        "Audit: Understands CBC requirements and can execute compliant to audit SOW to Quote to Booked Contract requirements for their contracts",
+        "Contract Maintenance: Can execute standard amendments for their contracts",
+        "Idling: Supports Idling enablement and corresponding billing adjustments for their contracts",
+        "Forecasting: Supports forecasting/tool count process for their contracts",
+        "Reporting: Can pull and understand reports needed to support Opportunity/Quote/Book Bill Activity for their contracts",
+        "Projects: Support UAT, assist in review of iQMS/training documents for accuracy",
+        "Demonstrates expanded conceptual knowledge in own discipline and broadens capabilities",
+        "Understands key business drivers; uses this understanding to accomplish own work"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到应用材料上海团队在招「Revenue Operations」。我研究方向匹配，掌握多物理场有限元仿真(COMSOL)与C++/Python。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Applied Materials is hiring for Revenue Operations-New Graduate-Shanghai. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Applied Materials\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2626164",
+      "company": "应用材料",
+      "title": "Manufacturing Engineer-Shanghai-optical sub assembly",
+      "original": "Manufacturing Engineer-Shanghai-optical sub assembly",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 光学工程、半导体/芯片 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "光学工程",
+        "半导体/芯片"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Manufacturing-Engineer-Shanghai-optical-sub-assembly_R2626164",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-08-21",
+      "requirements": [
+        "Develop and maintain all methods, operating sequences, and processes in the fabrication of parts, components, subassemblies, and final assemblies",
+        "Work with other engineering functions to coordinate the release of product improvements and new products, and manage manufacturing engineering projects as needed",
+        "Lead team in using design for excellence (DFx) principles to estimate and reduce manufacturing and/or product costs, and to improve product quality",
+        "Determine time standards and make recommendations for tooling and process requirements",
+        "Develop and use test procedures, evaluate test results, and evaluate work methods, procedures, and policies",
+        "Determine root causes and corrective actions for issues that arise during assembly or system testing; perform Process Failure Mode & Effects Analysis; and provide reports as needed",
+        "Mentor and train junior level engineers",
+        "Display and lamination background",
+        "Bachelor’s degree",
+        "4-7 years of experience"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到应用材料上海团队在招「Manufacturing Engi」。我研究方向匹配，掌握Zemax光路建模与Python成像处理。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Applied Materials is hiring for Manufacturing Engineer-Shanghai-optical sub. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with optical modeling (Zemax), metrology experiment, and Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Applied Materials\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "amat-r2626162",
+      "company": "应用材料",
+      "title": "Product Quality & Reliability Engineer-Optical Sub-Assembly",
+      "original": "Product Quality & Reliability Engineer-Optical Sub-Assembly",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "光学/光电子",
+        "物理仿真"
+      ],
+      "degree": "本科/硕士（原帖初级全职）",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。岗位关注 光学工程、半导体/芯片、量化/建模 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "光学工程",
+        "半导体/芯片",
+        "量化/建模"
+      ],
+      "summary": "Who We Are",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Product-Quality---Reliability-Engineer-Optical-Sub-Assembly_R2626162",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "Applied Materials",
+      "published": "2026-09-17",
+      "requirements": [
+        "Demonstrates expanded conceptual knowledge in own discipline and broadens capabilities",
+        "Understands key business drivers; uses this understanding to accomplish own work",
+        "No supervisory responsibilities but provides informal guidance to new team members",
+        "Solves problems in straightforward situations; analyzes possible solutions using technical experience and judgment and precedents",
+        "Impacts quality of own work and the work of others on the team; works within guidelines and policies",
+        "Explains complex information to others in straightforward situations"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "全球半导体与显示装备龙头，在张江科学城设有中国总部及工艺研发工程团队。",
+          "sources": [
+            {
+              "label": "Applied Materials 官网",
+              "url": "https://www.appliedmaterials.com/"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到应用材料上海团队在招「Product Quality &」。我研究方向匹配，掌握Zemax光路建模与Python成像处理。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Applied Materials is hiring for Product Quality & Reliability Engineer-Optic. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with optical modeling (Zemax), metrology experiment, and Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Applied Materials\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2024486",
+      "company": "英伟达",
+      "title": "TPC Arch Intern, GPU SM - 2027",
+      "original": "TPC Arch Intern, GPU SM - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士或博士在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Good mastery of C++ language.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 科学仿真、量化/建模 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "科学仿真",
+        "量化/建模"
+      ],
+      "summary": "We are looking for a GPU C++ Modeling Engineer intern –",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/TPC-Arch-Intern--GPU-SM---2027_JR2024486",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-09-03",
+      "requirements": [
+        "Investigate and propose architecture ideas based on quantitative study of existing and projected SM architecture.",
+        "Develop performance and functional simulation models.",
+        "Develop performance and functional testplan and tests to validate new SM architectural and features.",
+        "Test and debug on simulators, RTL and real silicon.",
+        "Good mastery of C++ language.",
+        "Experience of performance/functional modelling, profiling and analysis is a plus.",
+        "Practice with trace-driven and execution-driven simulation model development is a plus.",
+        "Pursuing BSEE or BSCSE. MS or PhD is a plus.",
+        "Candidates with GPU shader unit design, microprocessor design, and CPU/GPU performance analysis experience are preferred."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「TPC Arch Intern, G」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for TPC Arch Intern, GPU SM - 2027 at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2024860",
+      "company": "英伟达",
+      "title": "ASIC Design and Verification Intern, SOC - 2027",
+      "original": "ASIC Design and Verification Intern, SOC - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Pursuing a BS/MS degree in Electrical Engineering, Computer Engineering, Computer Science, or a related field.",
+      "fit": {
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、科学仿真 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "科学仿真"
+      ],
+      "summary": "The NVIDIA SOC group is looking for ASIC Design and Verification Interns to join the SysASIC and Clock teams. In this position, you will participate in the design and verification of complex reset/fuse/ism/sysctrl/boot and clock-related logic for latest NVIDIA products. You will work closely with global teams across Architecture, ASIC Design, Verification, DFT, Physical Design, Firmware, and Software.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-09-04",
+      "requirements": [
+        "Participate in RTL design and verification of SysASIC and clock-related IPs",
+        "Develop and debug Verilog/SystemVerilog RTL, testbenches, assertions, and simulation regressions.",
+        "Analyze and resolve issues from simulation, formal verification, lint, CDC/RDC, synthesis, STA, and gate-level verification.",
+        "Collaborate with cross-functional teams to improve design quality, verification coverage, and development efficiency.",
+        "Develop scripts, automation tools and AI agent to improve design and verification flows.",
+        "Pursuing a BS/MS degree in Electrical Engineering, Computer Engineering, Computer Science, or a related field.",
+        "Understanding of digital logic design and front-end ASIC development flow, including RTL design, simulation, synthesis, STA, lint, and CDC/RDC.",
+        "Familiarity with clocking concepts, such as clock gating, clock-domain crossing, reset synchronization, PLLs, and timing fundamentals.",
+        "Proficiency in Verilog and/or SystemVerilog; knowledge of UVM, SVA, or functional coverage is a plus.",
+        "Familiarity with formal verification concepts and tools, including property specification, assertion-based verification (SVA), equivalence checking, or formal property verification"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「ASIC Design and Ve」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for ASIC Design and Verification Intern, SOC - 2 at NVIDIA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2024949",
+      "company": "英伟达",
+      "title": "Circuit Validation Engineer Intern - 2027",
+      "original": "Circuit Validation Engineer Intern - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "物理仿真"
+      ],
+      "degree": "硕士或博士在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "AI-Driven Engineering: Build secure, traceable, and validated AI-assisted workflows for analysis, debug, and methodology automation, with human oversight for critical engineering judgments.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、科学仿真、半导体/芯片、数据分析 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "科学仿真",
+        "半导体/芯片",
+        "数据分析"
+      ],
+      "summary": "Silicon Co-Design Group (SCG) is a wide-ranging, multi-functional, integral team at NVIDIA. We sit at the crossroads of design, architecture, marketing, operations, and productization. Our contributions span from the arch stage and extend to defining final products. We architect innovative solutions for Datacenter, Server, Gaming, Robotics, Automotive, and Embedded markets. We are fast-paced, dynamic, share a sense of humor, and collaborate extensively to push the boundaries of what is possible. We do all of this with an eye on making groundbreaking, impactful market disruptions! We are seeking circuit validation engineer interns wh",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Circuit-Validation-Engineer-Intern---2027_JR2024949",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-09-07",
+      "requirements": [
+        "New Chip bring-up and characterize next generation of GPU ASICs in post-silicon.",
+        "Work closely with Chip designer and Board designer to ensure hardware meets design objectives and is ready of mass production.",
+        "Help design tools to automate product definitions, data collection, test case execution, and results analysis.",
+        "Analyze pre-production silicon in state-of-the-art process technologies for performance, power, yield, and quality to define the world’s fastest power-shipping products.",
+        "Develop post-silicon methodologies to characterize silicon features, correlate silicon behavior with simulations and provide design feedback.",
+        "AI-Driven Engineering: Build secure, traceable, and validated AI-assisted workflows for analysis, debug, and methodology automation, with human oversight for critical engineering judgments.",
+        "Pursuing Master or PHD degree in Microelectronics/Electronic Engineering/Computer and Related Professionals.",
+        "Excellent problem solving, data analysis, collaborative, and interpersonal skills.",
+        "Hands-on experience with silicon bring up, frequency and power characterization, Tester to System/Simulation correlation, lab tools (oscilloscopes, multimeters, DAQ).",
+        "Experience with Perl, C/C++, Python and matlab development, Windows and Linux OS is a plus"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Circuit Validation」实习。研究课题涉及多物理场有限元仿真(COMSOL)与C++/Python，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Circuit Validation Engineer Intern - 2027 at NVIDIA. My research covers multiphysics FEM/PDE numerical simulation (COMSOL) and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Simulation\" OR \"Physics\" OR \"CAE\" OR \"Process\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "nvidia-jr2024823",
+      "company": "英伟达",
+      "title": "Accelerated Compute Systems Performance Architect Intern - 2027",
+      "original": "Accelerated Compute Systems Performance Architect Intern - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "光学与硬件",
+      "type": "企业实习",
+      "opportunityType": "intern",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Actively collaborating with the hardware design, software engineering, product, and research teams to guide the direction of accelerated computing.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、机器学习 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "机器学习"
+      ],
+      "summary": "We are now looking for an Accelerated Computing Architect intern. NVIDIA is developing software and hardware system architectures for accelerated high performance computing, scientific computing, machine learning, artificial intelligence, datacenter, and automotive computing. This position offers you the opportunity to make a meaningful impact in a fast-moving, technology focused company.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Accelerated-Compute-Systems-Performance-Architect-Intern---2027_JR2024823",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-09-05",
+      "requirements": [
+        "Performing in-depth analysis and optimization to ensure the best possible performance on current and/or next-generation NVIDIA GPUs.",
+        "Understanding and analyzing the interplay of hardware and software architectures on core algorithms, programming models, and applications.",
+        "Actively collaborating with the hardware design, software engineering, product, and research teams to guide the direction of accelerated computing.",
+        "Diving into accelerated computing applications to facilitate software-hardware co-design.",
+        "Writing up and presenting your work by writing white papers, conference publications, official blog posts, patent applications, etc. as appropriate.",
+        "Pursuing B.Sc., M.Sc., or Ph.D. in relevant discipline (CS, EE, CE).",
+        "A passion for performance analysis and optimization.",
+        "Hands-on experience with the massively parallel GPU programming model, e.g. CUDA or OpenCL. Familiarity with APIs for multi-node communication, like MPI or OpenSHMEM/NVSHMEM, is a plus.",
+        "Solid background in GPU and computer systems architecture.",
+        "Strong knowledge of C and C++ with a solid understanding of software design, programming techniques, and algorithms. Familiarity with Python is a plus."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，应聘英伟达上海「Accelerated Comput」实习。研究课题涉及数值优化、统计建模与Python/C++，已有可复现科研代码，可长期线下到岗，特自荐附简历请查收。",
+        "en": "Hi, I'm a graduate student in Physics & Mathematics at USST in Shanghai applying for Accelerated Compute Systems Performance Arch at NVIDIA. My research covers numerical optimization, statistical modeling, and C++/Python, and I can join Shanghai onsite for 4-6 months. Would appreciate a quick chat or referral to the team lead.",
+        "linkedinQuery": "\"NVIDIA\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
     }
   ]
 }
