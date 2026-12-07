@@ -5,7 +5,7 @@
      数理实习观测站 · App 3.0
      ====================================================================== */
 
-  const APP_VERSION = '2.0.0';
+  const APP_VERSION = '2.1.0';
   const DEFAULT_TITLE = '数理实习观测站';
   const STORAGE_KEY = 'physics-intern-atlas.v1';
   const PUBLIC_SITE_URL = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/';
@@ -369,12 +369,12 @@
     return tags.join('');
   }
 
-  function jobCard(j) {
+  function jobCard(j, idx = 0) {
     const saved = state.saved.includes(j.id);
     const stage = state.stages[j.id];
     const note = state.notes[j.id];
     const meta = [j.cities.join(' / '), j.degree].filter(Boolean).join(' · ');
-    return `<article class="job${j.status === 'closed' ? ' is-closed' : ''}" data-open="${esc(j.id)}" tabindex="0" role="button" aria-label="${esc(j.company)} ${esc(j.title)}">
+    return `<article class="job${j.status === 'closed' ? ' is-closed' : ''}" data-open="${esc(j.id)}" style="--i:${Math.min(idx, 12)}" tabindex="0" role="button" aria-label="${esc(j.company)} ${esc(j.title)}">
       <div class="job-head">
         ${mono(j.company)}
         <div class="job-co"><span class="co-name">${esc(j.company)}</span>${j.companyAlias ? `<span class="co-alias">${esc(j.companyAlias)}</span>` : ''}</div>
@@ -496,7 +496,16 @@
     const clearBtn = $('.search-clear');
     if (clearBtn) clearBtn.hidden = !state.filters.query;
     $('#chips-row').innerHTML = chipsHtml();
-    $('#sort-seg').innerHTML = sortHtml();
+    const seg = $('#sort-seg');
+    if (seg) {
+      const btns = $$('button[data-sort]', seg);
+      if (btns.length) {
+        btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sort === state.filters.sort)));
+      } else {
+        seg.innerHTML = sortHtml();
+      }
+      requestAnimationFrame(() => positionSegThumb(seg));
+    }
     if (!loaded && !loadError) {
       $('#result-count').textContent = '';
       list.innerHTML = skeletons();
@@ -509,14 +518,14 @@
     }
     const out = filtered();
     $('#result-count').textContent = String(out.length);
-    list.innerHTML = out.length ? out.map(jobCard).join('') : emptyState('discover');
+    list.innerHTML = out.length ? out.map((j, i) => jobCard(j, i)).join('') : emptyState('discover');
   }
 
   function viewSaved() {
     const list = sortJobs(jobs.filter((j) => state.saved.includes(j.id)));
     return `<section class="page">
       ${largeTitle('收藏', '', list.length ? `${list.length} 个心仪岗位` : '')}
-      <div class="job-list">${!loaded ? skeletons(2) : list.length ? list.map(jobCard).join('') : emptyState('saved')}</div>
+      <div class="job-list">${!loaded ? skeletons(2) : list.length ? list.map((j, i) => jobCard(j, i)).join('') : emptyState('saved')}</div>
     </section>`;
   }
 
@@ -532,7 +541,7 @@
             `<button type="button" class="pipe p-${i}" data-stagefilter="${key}" aria-pressed="${trackStage === key}"><i></i><b>${n}</b><span>${label}</span></button>`
         )
         .join('')}</div>
-      <div class="job-list">${!loaded ? skeletons(2) : list.length ? list.map(jobCard).join('') : emptyState(base.length && trackStage ? 'stage' : 'track')}</div>
+      <div class="job-list">${!loaded ? skeletons(2) : list.length ? list.map((j, i) => jobCard(j, i)).join('') : emptyState(base.length && trackStage ? 'stage' : 'track')}</div>
     </section>`;
   }
 
@@ -638,16 +647,121 @@
     </section>`;
   }
 
-  /* ---------------- shell ---------------- */
+  /* ---------------- shell & spring motion ---------------- */
+  let lastActiveTab = null;
+  let countedUp = false;
+
+  function placeThumb(el, target, instant = false) {
+    if (!el || !target) return;
+    if (instant || !el.style.width) {
+      el.style.transition = 'none';
+      el.style.width = `${target.offsetWidth}px`;
+      el.style.transform = `translateX(${target.offsetLeft}px)`;
+      void el.offsetWidth;
+      el.style.transition = '';
+    } else {
+      el.style.width = `${target.offsetWidth}px`;
+      el.style.transform = `translateX(${target.offsetLeft}px)`;
+    }
+  }
+
+  function positionTabIndicator(instant = false) {
+    const bar = $('#tabbar');
+    const active = bar?.querySelector('.tab[aria-current="page"]');
+    const ind = bar?.querySelector('.tab-indicator');
+    if (ind && active) placeThumb(ind, active, instant);
+  }
+
+  function positionSegThumb(container, instant = false) {
+    if (!container) return;
+    const active = container.querySelector('button[aria-pressed="true"]');
+    if (!active) return;
+    let thumb = container.querySelector('.seg-thumb');
+    const firstMount = !thumb;
+    if (!thumb) {
+      thumb = document.createElement('span');
+      thumb.className = 'seg-thumb';
+      thumb.setAttribute('aria-hidden', 'true');
+      container.prepend(thumb);
+      container.classList.add('has-thumb');
+    }
+    placeThumb(thumb, active, instant || firstMount);
+  }
+
+  function countUp(el, to, ms = 700) {
+    if (!el) return;
+    const target = Number(to) || 0;
+    if (!target || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      el.textContent = String(target);
+      return;
+    }
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / ms);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (t < 1) requestAnimationFrame(tick);
+      else el.textContent = String(target);
+    };
+    el.textContent = '0';
+    requestAnimationFrame(tick);
+  }
+
+  function animateTodayNumbers() {
+    if (!loaded || countedUp) return;
+    const titleNum = $('.today-title b');
+    const statNums = $$('.today-stats b');
+    if (!titleNum) return;
+    countedUp = true;
+    const s = computeStats();
+    countUp(titleNum, s.active, 720);
+    [s.shanghai, s.remoteOrHybrid, s.recent].forEach((val, idx) => countUp(statNums[idx], val, 680));
+  }
+
   function renderShell() {
     const savedCount = state.saved.length;
     const trackCount = Object.keys(state.stages).length;
     const badge = (key) => (key === 'saved' && savedCount ? savedCount : key === 'track' && trackCount ? trackCount : 0);
 
-    $('#tabbar').innerHTML = TABS.map(([key, label, ic]) => {
-      const b = badge(key);
-      return `<a class="tab" href="#${key}"${key === view ? ' aria-current="page"' : ''}>${icon(ic)}<span>${label}</span>${b && key === 'track' ? `<span class="tab-badge">${b}</span>` : ''}</a>`;
-    }).join('');
+    const tabbar = $('#tabbar');
+    const existingTabs = $$('.tab', tabbar);
+    if (!existingTabs.length) {
+      tabbar.innerHTML =
+        TABS.map(([key, label, ic]) => {
+          const b = badge(key);
+          return `<a class="tab" data-tab="${key}" href="#${key}"${key === view ? ' aria-current="page"' : ''}>${icon(ic)}<span>${label}</span>${b && key === 'track' ? `<span class="tab-badge">${b}</span>` : ''}</a>`;
+        }).join('') + '<span class="tab-indicator" aria-hidden="true"></span>';
+    } else {
+      existingTabs.forEach((el) => {
+        const key = el.dataset.tab;
+        const isCurrent = key === view;
+        if (isCurrent) {
+          el.setAttribute('aria-current', 'page');
+          if (lastActiveTab && lastActiveTab !== key) {
+            el.classList.remove('pop');
+            void el.offsetWidth;
+            el.classList.add('pop');
+            setTimeout(() => el.classList.remove('pop'), 520);
+          }
+        } else {
+          el.removeAttribute('aria-current');
+        }
+        const b = key === 'track' ? badge(key) : 0;
+        let badgeEl = el.querySelector('.tab-badge');
+        if (b) {
+          if (!badgeEl) {
+            badgeEl = document.createElement('span');
+            badgeEl.className = 'tab-badge';
+            el.appendChild(badgeEl);
+          }
+          badgeEl.textContent = String(b);
+        } else if (badgeEl) {
+          badgeEl.remove();
+        }
+      });
+    }
+    lastActiveTab = view;
+    requestAnimationFrame(() => positionTabIndicator(false));
 
     $('#sidebar').innerHTML = `
       <div class="side-brand">${brandMark()}<div><b>数理实习观测站</b><small>2029 届 · 上海优先</small></div></div>
@@ -662,6 +776,12 @@
     $('#nav-actions').innerHTML = `<button type="button" class="icon-btn" data-action="open-share" aria-label="分享">${icon('share')}</button>`;
   }
 
+  window.addEventListener('resize', () => {
+    positionTabIndicator(true);
+    positionSegThumb($('#sort-seg'), true);
+    positionSegThumb($('#stage-seg'), true);
+  }, { passive: true });
+
   function renderView() {
     const html = view === 'saved' ? viewSaved() : view === 'track' ? viewTrack() : view === 'more' ? viewMore() : viewDiscover();
     const host = $('#view');
@@ -669,7 +789,10 @@
     host.style.animation = 'none';
     void host.offsetWidth;
     host.style.animation = '';
-    if (view === 'discover') renderResults();
+    if (view === 'discover') {
+      renderResults();
+      animateTodayNumbers();
+    }
     renderShell();
     observeTitle();
   }
@@ -701,6 +824,7 @@
   function refreshCurrent() {
     if (view === 'discover' && $('#job-list')) {
       $('#today-slot').innerHTML = todayCardHtml();
+      animateTodayNumbers();
       renderResults();
       renderShell();
       return;
@@ -991,6 +1115,7 @@
       mountSheet(html);
     }
     if (next.kind === 'share') paintPoster();
+    requestAnimationFrame(() => positionSegThumb($('#sheet-root .segmented'), !prevKind));
   }
 
   function closeSheet({ silent = false } = {}) {
@@ -1156,6 +1281,7 @@
     persist();
     haptic('confirm');
     $$('#stage-seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.stage === value)));
+    requestAnimationFrame(() => positionSegThumb($('#stage-seg')));
     pendingRefresh = true;
     renderShell();
     toast(value === '未投递' ? '已清除投递进度' : `已标记为「${value}」`);
@@ -1343,6 +1469,11 @@
       haptic('tap');
       if (sheet?.kind === 'filters') updateSheetPartial();
       renderResults();
+      const popBtn = $(`#chips-row [data-quick="${CSS.escape(d.quick)}"]`);
+      if (popBtn) {
+        popBtn.classList.add('pop');
+        setTimeout(() => popBtn.classList.remove('pop'), 500);
+      }
       return;
     }
     if (d.sort) {
