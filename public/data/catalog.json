@@ -1,19 +1,16 @@
 {
   "schemaVersion": 2,
-  "lastRun": "2026-12-06",
-  "lastRunAt": "2026-12-06T22:32:18+08:00",
+  "lastRun": "2026-12-07",
+  "lastRunAt": "2026-12-07T10:48:18+08:00",
   "schedule": "每日 09:00 (Asia/Shanghai)",
   "unverified": [
-    "kla-2641431",
-    "nvidia-jr2025022",
-    "red-21649",
-    "red-23140"
+    "kla-2641431"
   ],
   "stats": {
-    "total": 45,
-    "active": 45,
+    "total": 48,
+    "active": 48,
     "closed": 0,
-    "shanghai": 39,
+    "shanghai": 42,
     "remoteOrHybrid": 6,
     "companies": 26
   },
@@ -132,7 +129,7 @@
       "summary": "参与芯片布局布线、时序和功耗分析流程的改进，开发内部设计工具，并探索用机器学习提高设计效率。",
       "published": "2026-12-01",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Physical-Design-Intern--VLSI---2027_JR2025022-1",
       "requirements": [
@@ -203,7 +200,7 @@
       "summary": "以芯片制造的效率和质量为目标开发机器学习算法，使用 Python 工具处理数据。具备深度学习经验者优先。",
       "published": "2026-05-10",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://www.asml.com/en/careers/find-your-job/machine-learning-algo-intern-internship-j00340492",
       "requirements": [
@@ -239,7 +236,7 @@
       "summary": "参与软件开发和单元测试，编写性能分析脚本、改进团队的分析流程。适合有 C++ 和 Linux 开发基础的同学。",
       "published": "2026-05-24",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://www.asml.com/en/careers/find-your-job/algorithm-intern-internship-j00342749",
       "requirements": [
@@ -276,7 +273,7 @@
       ],
       "summary": "参与用户增长或通用业务分析，协助算法和业务团队从数据中定位问题、设计验证方法。",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://job.xiaohongshu.com/campus/position/21649",
       "requirements": [
@@ -315,7 +312,7 @@
       "policyLabel": "百度实习项目说明",
       "published": "2026-08-13",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "通用要求：能自驱探索并独立攻克问题；具有基础的数据处理和实验分析能力，能读英文论文、整合信息并独立开展研究。",
@@ -349,7 +346,7 @@
       ],
       "summary": "用机器学习分析金融数据，检查非结构化数据质量并研究市场信号。英文岗位要求提及来自优秀大学，官网未列院校名单。",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069460006",
       "requirements": [
@@ -383,7 +380,7 @@
       ],
       "summary": "协助投资组合经理验证交易信号、分析投资组合表现并开发评估工具。物理列在申请表的专业资格问题中，申请还需举例说明自己的 Python 项目。",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101",
       "requirements": [
@@ -426,7 +423,7 @@
       "policyUrl": "https://talent.baidu.com/jobs/",
       "policyLabel": "百度实习项目说明",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "相关专业研究生在读，计算机、数学、数据挖掘、统计等方向均可，能连续实习至少 6 个月。",
@@ -468,7 +465,7 @@
       "policyUrl": "https://talent.baidu.com/jobs/",
       "policyLabel": "百度实习项目说明",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，专业不限。信息管理、数据科学、市场营销相关专业优先。每周实习至少 3–4 天。",
@@ -507,7 +504,7 @@
       "summary": "参与多模态基础模型研究、数据处理及模型实验。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7708767902773659945/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "计算机、AI、电子信息、数学等方向硕博在读，编程和算法基础扎实，熟练使用 Python、熟悉 Linux。",
@@ -545,7 +542,7 @@
       "summary": "参与空间智能、三维重建和相关模型算法研发。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7713786545006070026/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "计算机、AI、自动化、数学或相关专业在读，优先考虑硕博。",
@@ -584,7 +581,7 @@
       "summary": "支持点云、图像等多模态数据的清洗、样本筛选和质量评估，也可能参与数据平台工具开发。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7649951888334588203/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "硕士及以上在读。计算机、AI、数据科学、自动化、机器人、统计或信息管理相关背景优先。",
@@ -622,7 +619,7 @@
       "summary": "跟踪机器人多模态交互的使用场景和用户反馈，撰写产品需求文档，并参与仿真和评测平台的功能设计。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7714158217568454950/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，专业不限。每周可出勤 5 天，至少实习 3 个月。",
@@ -658,7 +655,7 @@
       "summary": "协助整理和分析运营数据，并跟踪项目执行及进度。",
       "url": "https://nio.jobs.feishu.cn/intern/position/7713851044774168886/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科生或研究生在读，专业不限。大三或研二优先。",
@@ -696,7 +693,7 @@
       "summary": "协助具身数据采集资源的开发对接，整理供应商信息并跟进交付。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7700835792591898921/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，专业不限。大三、大四、研一、研二以及商科或计算机相关背景优先。",
@@ -732,7 +729,7 @@
       "summary": "协助招聘流程、候选人沟通和招聘数据统计。",
       "url": "https://job.xiaohongshu.com/campus/position/23140",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "专业不限，人力资源方向优先。",
@@ -770,7 +767,7 @@
       "salary": "有薪酬和奖金，金额未披露",
       "salaryUrl": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "定量类专业本科或硕士在读，预计于 2029 年毕业。",
@@ -814,7 +811,7 @@
       "salary": "官网列为时薪，金额未披露",
       "salaryUrl": "https://chinajobs.disneycareers.cn/zh-hans/工作/上海/计划与分析实习生intern-planning-and-analysis/49384/102147425952",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "商业管理、信息技术、统计、计算机相关专业本科及以上学历优先。",
@@ -873,7 +870,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "大专及以上，专业不限，化学相关背景优先。",
@@ -912,7 +909,7 @@
       "policyLabel": "百度实习项目说明",
       "published": "2026-09-24",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "计算机、AI、数学等理工科背景，具备编程和技术理解能力。"
@@ -959,7 +956,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "计算机、机器人、自动化、控制、机械工程或相关领域在读硕士或博士。",
@@ -1009,7 +1006,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，理工科、市场营销、新媒体、设计等专业优先。",
@@ -1060,7 +1057,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科或硕士在读。",
@@ -1109,7 +1106,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "光学工程相关方向，原帖列硕士及以上，需确认硕士在读是否符合。",
@@ -1159,7 +1156,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，不限专业，管理或理工相关专业优先。",
@@ -1211,7 +1208,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上，运筹学、工业工程、系统工程、管理科学相关专业优先。",
@@ -1258,7 +1255,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "计算机、自动化、数学、统计等相关专业，本科及以上在读。",
@@ -1307,7 +1304,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，统计、数学、计算机、经济等专业优先。",
@@ -1358,7 +1355,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "在读机器人、计算机、机器学习、控制工程或相关方向硕士或博士，德国评分须达到 1.7 或更好。",
@@ -1405,7 +1402,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "相关方向硕士及以上在读，毕业届别不限，至少连续实习 4 个月。",
@@ -1451,7 +1448,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "2027 届及以后毕业的在读本科生或研究生，每周至少 4 天、连续至少 4 个月。",
@@ -1501,7 +1498,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "相关方向硕士及以上在读。",
@@ -1549,7 +1546,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，岗位专业要求涉及数学与统计学。",
@@ -1596,7 +1593,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "计算机、人工智能、数学等方向本科及以上学历，面向应届毕业生和在读实习生。",
@@ -1643,7 +1640,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "requirements": [
         "本科及以上在读，2028 年及以后毕业，市场营销或传播背景优先。",
@@ -1692,7 +1689,7 @@
       "workLocationTerms": "招聘页列上海或远程两种选择。未公布远程办公的地域、时区限制或协作时间，也未写需定期到岗。",
       "requirementsComplete": true,
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active"
     },
     {
@@ -1737,7 +1734,7 @@
       "workLocationTerms": "招聘方在 ATS 标示 Hybrid，可选上海、北京、深圳。每周必须到岗天数未披露。",
       "requirementsComplete": true,
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active"
     },
     {
@@ -1780,7 +1777,7 @@
         "加分：内容创作、社媒或社群运营、活动策划、校园组织经历，或熟悉并愿尝试 AI 工具。"
       ],
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active"
     },
     {
@@ -1821,7 +1818,7 @@
         "优先考虑做过账号或社群运营、校园推广、用户调研、用过 AI 工具或有互联网实习经验的同学。"
       ],
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active"
     },
     {
@@ -1866,7 +1863,7 @@
       "requirementsComplete": true,
       "published": "2026-11-12",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://jobs.apple.com/en-us/details/200693369/environment-operations-intern",
       "companyTypes": [
@@ -1922,7 +1919,7 @@
       "requirementsComplete": true,
       "published": "2026-11-10",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://jobs.apple.com/en-us/details/200691894-3715/global-sourcing-and-supply-manager-intern",
       "companyTypes": [
@@ -1982,7 +1979,7 @@
       "requirementsComplete": true,
       "published": "2026-11-09",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "url": "https://jobs.apple.com/en-us/details/200688129-3715/global-navigation-satellite-system-evaluation-field-test-intern-shanghai",
       "companyTypes": [
@@ -2025,7 +2022,7 @@
       "summary": "<div class=\"content-intro\"><p>WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.</p>",
       "url": "https://job-boards.greenhouse.io/worldquant/jobs/4084570006",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "companyAlias": "世坤",
       "published": "2026-08-06",
@@ -2063,7 +2060,7 @@
       "summary": "We are now looking for a software engineer intern. The NVIDIA Developer Tools team is seeking a software engineer intern to join our effort to advance the state of graphics and compute performance analysis and tuning. You will help developers of groundbreaking products in Automotive, VR, Gaming, Deep Learning and High Performance Computing to analyze and improve the performance of their products. You will have the opportunity to learn the pipeline and driver stack of the world's most sophisticated GPUs, work with a group of talented engineers from all over the world, and apply your software development skills to improve our products",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern---2027_JR2026972",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-07",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-10-21",
@@ -2077,6 +2074,175 @@
         "OpenGL, GLES, Direct3D, Vulkan, CUDA, OpenCL, console graphics APIs.",
         "Experience of driver development.",
         "Background with software development for embedded systems."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nvidia-jr2026544",
+      "company": "英伟达",
+      "title": "MLOps Physical AI Data Intern - 2027",
+      "original": "MLOps Physical AI Data Intern - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "运营与项目",
+      "type": "企业实习",
+      "degree": "本科或研究生在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Currently pursuing a BS, MS, or PhD in Computer Science, Software Engineering, Data Engineering, or a related field.",
+      "fit": {
+        "math": "skills",
+        "physics": "skills"
+      },
+      "fitReason": "岗位关注 Python、机器学习、量化/建模 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "量化/建模"
+      ],
+      "summary": "NVIDIA is building the next generation of AI and advanced data technologies for Physical AI. Our MLOps GT team designs large-scale data infrastructure, LLM models and agents powering Ground Truth (GT) generation, and end-to-end AI workflows for global automotive and robotic partners. We're looking for a motivated MLOps Physical AI Data Intern to help build, scale, and optimize this global data ecosystem while driving strong collaboration across engineering, operations, and research teams.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/MLOps-Physical-AI-Data-Intern---2027_JR2026544",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-10-12",
+      "requirements": [
+        "Contribute to the development of distributed data pipelines supporting large-scale GT generation and global data distribution.",
+        "Support the integration of international datasets (vision, LiDAR, map, and sensor) for multi-region model development and validation.",
+        "Develop GT auto labeling, LLM models, and a variety of AI Agents for the global GT generation.",
+        "Help design tools for monitoring data quality, job status, and progress tracking within the global GT release pipeline.",
+        "Participate in continuous improvement initiatives for platform scalability, performance tuning, and workflow automation.",
+        "Currently pursuing a BS, MS, or PhD in Computer Science, Software Engineering, Data Engineering, or a related field.",
+        "Solid programming experience with Python and C++.",
+        "Good understanding of computer vision, AI agent development, LLM and machine.",
+        "Analytical and problem-solving abilities, with an interest in large-scale AI data ecosystems.",
+        "Good communication and teamwork skills, especially for collaboration across global and multi-disciplinary teams."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nvidia-jr2027479",
+      "company": "英伟达",
+      "title": "Software Engineering Intern, DGX Cloud Test Development - 2027",
+      "original": "Software Engineering Intern, DGX Cloud Test Development - 2027",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "degree": "硕士及以上在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Currently pursuing a master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
+      "fit": {
+        "math": "skills"
+      },
+      "fitReason": "岗位关注 Python、机器学习 等定量与工程能力，具备相关科研或项目经历的数理研究生可投递。",
+      "skills": [
+        "Python",
+        "机器学习"
+      ],
+      "summary": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team ",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--DGX-Cloud-Test-Development---2027_JR2027479",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-10-12",
+      "requirements": [
+        "Test NVIDIA AI agents and end-to-end agentic workflows across NV GPU Platform.",
+        "Design and execute functional, integration, end-to-end, reliability, performance, and security tests.",
+        "Develop automated tests and evaluation frameworks for capabilities such as reasoning, tool use, multi-turn interactions, memory, and retrieval.",
+        "Use AI development tools to improve productivity across test planning, test case development, execution, analysis, and automation.",
+        "Validate cloud-native AI service workflows across API endpoints, deployment, invocation, model serving, routing, streaming, autoscaling, cancellation, authorization, observability, and failure recovery.",
+        "Collaborate with development teams to triage issues, perform root-cause analysis, verify fixes, and improve test coverage and quality.",
+        "Currently pursuing a master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
+        "Strong software development potential, with proficiency in Python and shell scripting.",
+        "Familiarity with AI, machine learning, large language models, or AI agent technologies.",
+        "Experience using AI development tools to improve quality and productivity across the end-to-end QA workflow."
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "fortune500",
+          "detail": "NVIDIA 位列 2026 年《财富》世界 500 强第 28 位。",
+          "sources": [
+            {
+              "label": "2026 年《财富》分行业榜",
+              "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nvidia-jr2030779",
+      "company": "英伟达",
+      "title": "Applied Deep Learning Algorithm Intern – Autonomous Driving, 2027",
+      "original": "Applied Deep Learning Algorithm Intern – Autonomous Driving, 2027",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "field": "芯片与半导体",
+      "type": "企业实习",
+      "degree": "硕士或博士在读",
+      "cohort": "官网未限定毕业届别，请结合在读时间核对。",
+      "attendance": "见官网岗位要求",
+      "quote": "Currently pursuing a Master’s or PhD in Computer Science, AI, Robotics, Mathematics, or a related field.",
+      "fit": {
+        "math": "official"
+      },
+      "fitReason": "招聘原文明确列出数学及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "科学仿真"
+      ],
+      "summary": "NVIDIA is at the forefront of AI, Deep Learning, Robotics, and Autonomous Vehicles. We are looking for a highly motivated Applied Deep Learning Algorithm Intern to join our team.",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Applied-Deep-Learning-Algorithm-Intern---Autonomous-Driving--2027_JR2030779-1",
+      "addedOn": "2026-12-07",
+      "checkedOn": "2026-12-07",
+      "status": "active",
+      "companyAlias": "NVIDIA",
+      "published": "2026-12-04",
+      "requirements": [
+        "Support NDAS Alpamayo model and program/carline adaptation, identifying and closing data, model, and driving-performance gaps across customer programs.",
+        "Analyze vehicle issues and model failures, perform root-cause analysis, and develop learning-based solutions to improve driving performance.",
+        "Fine-tune and optimize driving models using supervised fine-tuning, imitation learning, reinforcement learning, and other learning-based approaches.",
+        "Mine challenging and long-tail scenarios and improve training data through generation, filtering, balancing, and curation.",
+        "Evaluate and validate model improvements through offline metrics, simulation, closed-loop testing, and real-world vehicle testing.",
+        "Develop reusable model adaptation, data, evaluation, and engineering solutions that scale across carlines, regions, and ODDs.",
+        "Currently pursuing a Master’s or PhD in Computer Science, AI, Robotics, Mathematics, or a related field.",
+        "Strong Python skills and hands-on experience with PyTorch or another deep learning framework.",
+        "Good understanding of deep learning, Transformers, model training, fine-tuning, optimization, and dataset analysis.",
+        "Hands-on experience in deep learning, generative AI, autonomous driving, robotics, or computer vision."
       ],
       "requirementsComplete": false,
       "companyTypes": [

@@ -2,6 +2,35 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-07",
+      "runAt": "2026-12-07T10:48:18+08:00",
+      "trigger": "manual",
+      "totalActive": 48,
+      "addedCount": 3,
+      "closedCount": 0,
+      "verifiedCount": 44,
+      "unverifiedCount": 1,
+      "added": [
+        {
+          "id": "nvidia-jr2026544",
+          "company": "英伟达",
+          "title": "MLOps Physical AI Data Intern - 2027"
+        },
+        {
+          "id": "nvidia-jr2027479",
+          "company": "英伟达",
+          "title": "Software Engineering Intern, DGX Cloud Test Development - 2027"
+        },
+        {
+          "id": "nvidia-jr2030779",
+          "company": "英伟达",
+          "title": "Applied Deep Learning Algorithm Intern – Autonomous Driving, 2027"
+        }
+      ],
+      "closed": [],
+      "notes": "自动巡检官方招聘接口：核验 44 岗，新增 3 岗，下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-06",
       "runAt": "2026-12-06T22:32:18+08:00",
       "trigger": "manual",
