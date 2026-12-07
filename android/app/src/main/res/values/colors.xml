@@ -5,4 +5,5 @@
     <color name="accent_teal">#0B8F7F</color>
     <color name="bg_light">#F2F2F7</color>
     <color name="bg_dark">#000000</color>
+    <color name="splash_bg">#05091A</color>
 </resources>

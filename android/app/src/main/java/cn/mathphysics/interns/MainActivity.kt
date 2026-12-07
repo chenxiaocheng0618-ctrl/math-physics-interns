@@ -6,7 +6,9 @@ import android.content.ClipboardManager
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
+import android.content.res.Configuration
 import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -25,6 +27,7 @@ import androidx.activity.OnBackPressedCallback
 import androidx.annotation.Keep
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.FileProvider
+import androidx.core.view.WindowInsetsControllerCompat
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
 import androidx.webkit.WebViewAssetLoader
 import java.io.File
@@ -62,7 +65,7 @@ class MainActivity : AppCompatActivity() {
             webView.evaluateJavascript("window.__appRefreshData && window.__appRefreshData();", null)
         }
 
-        webView.setBackgroundColor(Color.TRANSPARENT)
+        webView.setBackgroundColor(Color.parseColor("#05091A"))
         webView.settings.apply {
             javaScriptEnabled = true
             domStorageEnabled = true
@@ -203,6 +206,22 @@ class MainActivity : AppCompatActivity() {
         fun onRefreshDone() {
             runOnUiThread {
                 swipeRefresh.isRefreshing = false
+            }
+        }
+
+        @JavascriptInterface
+        fun splashDone() {
+            runOnUiThread {
+                val nightFlags = resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK
+                val isNight = nightFlags == Configuration.UI_MODE_NIGHT_YES
+                val barColor = Color.parseColor(if (isNight) "#000000" else "#F2F2F7")
+                window.statusBarColor = barColor
+                window.navigationBarColor = barColor
+                window.setBackgroundDrawable(ColorDrawable(barColor))
+                val insetsController = WindowInsetsControllerCompat(window, window.decorView)
+                insetsController.isAppearanceLightStatusBars = !isNight
+                insetsController.isAppearanceLightNavigationBars = !isNight
+                webView.setBackgroundColor(Color.TRANSPARENT)
             }
         }
 

@@ -5,7 +5,7 @@
      数理实习观测站 · App 3.0
      ====================================================================== */
 
-  const APP_VERSION = '2.1.0';
+  const APP_VERSION = '2.2.0';
   const DEFAULT_TITLE = '数理实习观测站';
   const STORAGE_KEY = 'physics-intern-atlas.v1';
   const PUBLIC_SITE_URL = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/';
@@ -1657,6 +1657,73 @@
     loadData(true);
   };
 
+  function runSplash() {
+    const el = $('#splash');
+    const root = document.documentElement;
+    if (!el || root.classList.contains('no-splash')) {
+      document.body.classList.remove('splashing');
+      el?.remove();
+      window.AndroidBridge?.splashDone?.();
+      return;
+    }
+
+    try {
+      sessionStorage.setItem('mpi.splash', '1');
+    } catch {}
+    document.body.classList.add('splashing');
+
+    const lite = root.classList.contains('splash-lite');
+    const deepJob = location.hash.startsWith('#job/');
+    const stayMs = lite ? 180 : deepJob ? 1200 : 1900;
+    const exitMs = lite ? 300 : 520;
+
+    let exited = false;
+    let removed = false;
+    let mainTimer = 0;
+    let cleanTimer = 0;
+    let failsafeTimer = 0;
+
+    const revealApp = () => {
+      if (!document.body.classList.contains('splashing')) return;
+      document.body.classList.remove('splashing');
+      const host = $('#view');
+      if (host && !lite) {
+        host.style.animation = 'none';
+        void host.offsetWidth;
+        host.style.animation = '';
+      }
+      countedUp = false;
+      animateTodayNumbers();
+    };
+
+    const cleanup = () => {
+      if (removed) return;
+      removed = true;
+      clearTimeout(mainTimer);
+      clearTimeout(cleanTimer);
+      clearTimeout(failsafeTimer);
+      el.remove();
+      revealApp();
+      window.AndroidBridge?.splashDone?.();
+    };
+
+    const exit = (early) => {
+      if (exited) return;
+      exited = true;
+      clearTimeout(mainTimer);
+      el.classList.add('leaving');
+      revealApp();
+      if (!lite) haptic(early ? 'tap' : 'confirm');
+      window.AndroidBridge?.splashDone?.();
+      cleanTimer = setTimeout(cleanup, exitMs);
+    };
+
+    el.addEventListener('click', () => exit(true), { once: true });
+    mainTimer = setTimeout(() => exit(false), stayMs);
+    failsafeTimer = setTimeout(cleanup, 4000);
+  }
+
+  runSplash();
   renderShell();
   route();
   loadData();

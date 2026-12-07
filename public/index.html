@@ -18,6 +18,18 @@
   <meta property="og:image" content="./og-cover.svg">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./icon.svg">
+  <style>
+    html.no-splash #splash{display:none!important}
+    body.splashing .view,body.splashing .tabbar,body.splashing .sidebar{opacity:0!important;animation:none!important}
+    #splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#05091a;color:#f5f7fb;overflow:hidden;-webkit-user-select:none;user-select:none;touch-action:manipulation;cursor:pointer}
+  </style>
+  <script>
+    (function(){
+      var d=document.documentElement;
+      try{if(sessionStorage.getItem('mpi.splash')==='1'){d.classList.add('no-splash');return;}}catch(e){}
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('splash-lite');
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="fit.js" defer></script>
   <script src="company-types.js" defer></script>
@@ -25,6 +37,51 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <script>if(!document.documentElement.classList.contains('no-splash'))document.body.classList.add('splashing');</script>
+  <div id="splash" aria-hidden="true">
+    <div class="sp-aurora"></div>
+    <div class="sp-stage">
+      <svg class="sp-svg" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="sp-bg" x1="48" y1="44" x2="152" y2="156" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#0d1f45"/>
+            <stop offset="60%" stop-color="#14408a"/>
+            <stop offset="100%" stop-color="#0f8c86"/>
+          </linearGradient>
+          <radialGradient id="sp-glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#7fe3d3" stop-opacity=".85"/>
+            <stop offset="38%" stop-color="#22d3ee" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#0a66ff" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="sp-sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#ffffff" stop-opacity=".38"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="sp-plate-clip">
+            <rect x="36" y="36" width="128" height="128" rx="30"/>
+          </clipPath>
+        </defs>
+        <circle class="sp-photon" cx="100" cy="100" r="78" fill="url(#sp-glow)"/>
+        <circle class="sp-shock" cx="100" cy="100" r="14"/>
+        <rect class="sp-plate" x="36" y="36" width="128" height="128" rx="30" fill="url(#sp-bg)"/>
+        <g clip-path="url(#sp-plate-clip)">
+          <g class="sp-sheen">
+            <rect x="-56" y="-30" width="74" height="260" transform="rotate(24 100 100)" fill="url(#sp-sheen-grad)"/>
+          </g>
+        </g>
+        <rect class="sp-plate-rim" x="36.5" y="36.5" width="127" height="127" rx="29.5" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+        <ellipse class="sp-orbit o1" cx="100" cy="100" rx="44" ry="17" pathLength="1" transform="rotate(-30 100 100)" stroke="#d6ecf5" stroke-width="5" stroke-opacity=".92" stroke-linecap="round"/>
+        <ellipse class="sp-orbit o2" cx="100" cy="100" rx="44" ry="17" pathLength="1" transform="rotate(30 100 100)" stroke="#7fe3d3" stroke-width="5" stroke-opacity=".92" stroke-linecap="round"/>
+        <circle class="sp-nucleus" cx="100" cy="100" r="10" fill="#7be0cf"/>
+        <g class="sp-orbit-rot">
+          <circle class="sp-electron" cx="133" cy="81" r="5" fill="#e5f6fb"/>
+        </g>
+      </svg>
+    </div>
+    <h1 class="sp-title"><span style="--i:0">数</span><span style="--i:1">理</span><span style="--i:2">实</span><span style="--i:3">习</span><span style="--i:4">观</span><span style="--i:5">测</span><span style="--i:6">站</span></h1>
+    <p class="sp-sub">2029 · 上海优先 · 每日 09:00 更新</p>
+  </div>
   <div class="app" id="app">
     <aside class="sidebar" id="sidebar" aria-label="主导航"></aside>
     <main class="main" id="main">
