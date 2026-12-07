@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       version_name:
-        description: '版本号 (如 2.4.0)'
+        description: '版本号 (如 2.5.0)'
         required: false
-        default: '2.4.0'
+        default: '2.5.0'
         type: string
 
 permissions:
@@ -81,8 +81,8 @@ jobs:
 
       - name: Build release APK
         env:
-          APP_VERSION_CODE: '6'
-          APP_VERSION_NAME: ${{ github.event.inputs.version_name || '2.4.0' }}
+          APP_VERSION_CODE: '7'
+          APP_VERSION_NAME: ${{ github.event.inputs.version_name || '2.5.0' }}
         run: gradle -p android assembleRelease --no-daemon --stacktrace
 
       - name: Verify APK signature
@@ -105,7 +105,7 @@ jobs:
       - name: Publish to GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          APP_VERSION_NAME: ${{ github.event.inputs.version_name || '2.4.0' }}
+          APP_VERSION_NAME: ${{ github.event.inputs.version_name || '2.5.0' }}
         run: |
           TAG="v${APP_VERSION_NAME}"
           if gh release view "$TAG" >/dev/null 2>&1; then
@@ -114,5 +114,5 @@ jobs:
             gh release create "$TAG" dist/math-physics-interns.apk \
               --latest \
               --title "数理实习观测站 Android App ${TAG}" \
-              --notes "数理实习观测站 随时检查更新版（v${APP_VERSION_NAME}）：启动静默检查新版本与新岗位，资源页一键同步最新岗位库与企业验资卡、检查应用新版、支持先导出备份并直链下载新版 APK。"
+              --notes "数理实习观测站 极致体验升级版（v${APP_VERSION_NAME}）：启动动画与主界面物理 FLIP 无缝渐融衔接、全局液态玻璃透明度实时滑块调节（极透/清透/均衡/磨砂一键切换）、全库 85 个岗位详情全面汉化。"
           fi

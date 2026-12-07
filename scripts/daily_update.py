@@ -363,6 +363,7 @@ def maybe_translate_with_llm(candidates: list[dict[str, Any]]) -> list[dict[str,
                 "id": c["id"],
                 "title": c["title"],
                 "summary": c["summary"],
+                "quote": c.get("quote", ""),
                 "fitReason": c["fitReason"],
                 "requirements": c.get("requirements", []),
             }
@@ -379,10 +380,11 @@ def maybe_translate_with_llm(candidates: list[dict[str, Any]]) -> list[dict[str,
                     {
                         "role": "system",
                         "content": (
-                            "Translate job title, summary, fitReason, and requirements into concise, natural "
+                            "Translate job title, summary, quote, fitReason, and requirements into concise, natural "
                             "Simplified Chinese for graduate math/physics students. Keep technical acronyms "
-                            "(Python, C++, SQL, GNSS, VLSI, CAE, COMSOL, PyTorch). Preserve any '[可撕口子机会]' prefix in fitReason. "
-                            "Return JSON: {\"items\":[{\"id\":\"...\",\"title\":\"...\",\"summary\":\"...\",\"fitReason\":\"...\",\"requirements\":[...]}]}."
+                            "(Python, C++, SQL, GNSS, VLSI, CAE, COMSOL, PyTorch). Keep words '数学' or '物理' in quote "
+                            "if originally mentioned, and preserve any '[可撕口子机会]' prefix in fitReason. "
+                            "Return JSON: {\"items\":[{\"id\":\"...\",\"title\":\"...\",\"summary\":\"...\",\"quote\":\"...\",\"fitReason\":\"...\",\"requirements\":[...]}]}."
                         ),
                     },
                     {"role": "user", "content": json.dumps(prompt_items, ensure_ascii=False)},
@@ -401,6 +403,16 @@ def maybe_translate_with_llm(candidates: list[dict[str, Any]]) -> list[dict[str,
                 c["title"] = tr["title"].strip()[:180]
             if isinstance(tr.get("summary"), str) and tr["summary"].strip():
                 c["summary"] = tr["summary"].strip()[:650]
+            if isinstance(tr.get("quote"), str) and tr["quote"].strip():
+                q_zh = tr["quote"].strip()[:680]
+                fit = c.get("fit") or {}
+                if fit.get("math") == "official" and not MATH_RE.search(q_zh):
+                    q_zh = f"{q_zh}（数学方向）"[:680]
+                if fit.get("physics") == "official" and not PHYSICS_RE.search(q_zh):
+                    q_zh = f"{q_zh}（物理方向）"[:680]
+                if fit.get("general") == "open" and not OPEN_RE.search(q_zh):
+                    q_zh = f"{q_zh}（不限专业）"[:680]
+                c["quote"] = q_zh
             if isinstance(tr.get("fitReason"), str) and tr["fitReason"].strip():
                 c["fitReason"] = tr["fitReason"].strip()[:420]
             if isinstance(tr.get("requirements"), list) and tr["requirements"]:

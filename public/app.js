@@ -5,7 +5,7 @@
      数理实习观测站 · App 3.0
      ====================================================================== */
 
-  const APP_VERSION = '2.4.0';
+  const APP_VERSION = '2.5.0';
   const DEFAULT_TITLE = '数理实习观测站';
   const STORAGE_KEY = 'physics-intern-atlas.v1';
   const PUBLIC_SITE_URL = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/';
@@ -70,6 +70,7 @@
     message: '<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17H6.5A2.5 2.5 0 0 1 4 14.5z"/>',
     globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6v.1"/>',
+    droplet: '<path d="M12 2.8s6.5 7.2 6.5 11.7a6.5 6.5 0 1 1-13 0C5.5 10 12 2.8 12 2.8z"/>',
     refresh: '<path d="M20 11a8 8 0 0 0-14.6-4.5"/><path d="M4 3.5v4h4"/><path d="M4 13a8 8 0 0 0 14.6 4.5"/><path d="M20 20.5v-4h-4"/>',
     star: '<path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
     wave: '<path d="M3 12c2.2 0 2.2-5 4.5-5s2.2 10 4.5 10 2.2-10 4.5-10S18.8 12 21 12"/>',
@@ -169,6 +170,18 @@
     };
   }
 
+  function clampGlassAlpha(v) {
+    const num = parseFloat(v);
+    if (Number.isNaN(num)) return 0.62;
+    return Math.max(0.15, Math.min(0.95, Math.round(num * 100) / 100));
+  }
+
+  function applyGlassAlpha(alpha) {
+    const v = clampGlassAlpha(alpha);
+    document.documentElement.style.setProperty('--glass-alpha', String(v));
+    return v;
+  }
+
   function readState() {
     try {
       const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
@@ -183,16 +196,17 @@
       const saved = Array.isArray(raw.saved) ? raw.saved.filter((x) => typeof x === 'string') : [];
       const stages = Object.fromEntries(Object.entries(raw.stages || {}).filter(([, v]) => STAGES.includes(v)));
       const notes = Object.fromEntries(Object.entries(raw.notes || {}).filter(([, v]) => typeof v === 'string' && v.trim()));
-      return { filters, saved, stages, notes };
+      const glassAlpha = clampGlassAlpha(raw.glassAlpha);
+      return { filters, saved, stages, notes, glassAlpha };
     } catch {
-      return { filters: defaultFilters(), saved: [], stages: {}, notes: {} };
+      return { filters: defaultFilters(), saved: [], stages: {}, notes: {}, glassAlpha: 0.62 };
     }
   }
 
   function persist() {
     try {
-      const { filters, saved, stages, notes } = state;
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ filters: { ...filters, query: '' }, saved, stages, notes }));
+      const { filters, saved, stages, notes, glassAlpha } = state;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ filters: { ...filters, query: '' }, saved, stages, notes, glassAlpha }));
       return true;
     } catch {
       return false;
@@ -200,6 +214,7 @@
   }
 
   let state = readState();
+  applyGlassAlpha(state.glassAlpha);
   let jobs = [];
   let directories = [];
   let supplierWatch = [];
@@ -757,6 +772,15 @@
           : ''
       }
 
+      <h2 class="group-label">外观与体验</h2>
+      <div class="group">
+        <button type="button" class="row" data-action="open-glass">
+          <span class="row-icon" style="--c:#32ade6">${icon('droplet')}</span>
+          <span class="row-main"><span class="row-title">液态玻璃透明度</span><span class="row-sub">实时调节卡片、导航栏与浮层的磨砂透光度</span></span>
+          <span class="row-val" id="glass-row-val">${Math.round(clampGlassAlpha(state.glassAlpha) * 100)}%</span>${icon('chevR', 'row-chev')}
+        </button>
+      </div>
+
       <h2 class="group-label">数据与更新</h2>
       <div class="group">
         <button type="button" class="row" data-action="sync-now">
@@ -949,7 +973,7 @@
 
     $('.nav-brand').innerHTML = `${brandMark()}<span>实习观测站</span>`;
     $('#nav-title').textContent = TABS.find((t) => t[0] === view)?.[1] || '';
-    $('#nav-actions').innerHTML = `<button type="button" class="icon-btn" data-action="open-share" aria-label="分享">${icon('share')}</button>`;
+    $('#nav-actions').innerHTML = `<button type="button" class="icon-btn" data-action="open-glass" aria-label="调节液态玻璃透明度">${icon('droplet')}</button><button type="button" class="icon-btn" data-action="open-share" aria-label="分享">${icon('share')}</button>`;
   }
 
   window.addEventListener('resize', () => {
@@ -1047,7 +1071,7 @@
         ${mono(j.company, 'xl')}
         <p class="detail-co">${esc(j.company)}${j.companyAlias ? ` · ${esc(j.companyAlias)}` : ''}</p>
         <h2 class="detail-title" id="sheet-title">${esc(j.title)}</h2>
-        ${j.original && j.original !== j.title ? `<p class="detail-orig">${esc(j.original)}</p>` : '<div style="height:14px"></div>'}
+        <div style="height:14px"></div>
         <div class="job-tags center">${jobTags(j)}</div>
       </div>
 
@@ -1315,6 +1339,35 @@
     });
   }
 
+  const GLASS_PRESETS = [
+    ['0.28', '极透 28%'],
+    ['0.48', '清透 48%'],
+    ['0.62', '均衡 62%'],
+    ['0.86', '磨砂 86%'],
+  ];
+
+  function glassSheetHtml() {
+    const cur = clampGlassAlpha(state.glassAlpha);
+    const pct = Math.round(cur * 100);
+    return sheetFrame({
+      kind: 'glass',
+      head: `<span></span><span class="sheet-head-title" id="sheet-title">液态玻璃质感</span><button type="button" class="text-btn strong" data-action="close-sheet">完成</button>`,
+      body: `<div class="glass-panel">
+          <div class="glass-head">
+            <strong>全局透明与不透明度</strong>
+            <span class="glass-val" id="glass-val">${pct}%</span>
+          </div>
+          <input class="glass-slider" id="glass-range" type="range" min="0.15" max="0.95" step="0.01" value="${cur}" aria-label="液态玻璃透明度">
+          <div class="glass-presets">${GLASS_PRESETS.map(
+            ([val, label]) =>
+              `<button type="button" class="glass-preset" data-glass-preset="${val}" aria-pressed="${Math.abs(cur - parseFloat(val)) < 0.02}">${label}</button>`
+          ).join('')}</div>
+        </div>
+        <p class="hint" style="margin:10px 4px 0">向左拖动越清透，背景极光流动更明显；向右拖动更磨砂凝实。修改会自动保存。</p>`,
+      compact: true,
+    });
+  }
+
   function mountSheet(html) {
     const root = $('#sheet-root');
     root.innerHTML = html;
@@ -1348,6 +1401,7 @@
     else if (next.kind === 'log') html = logSheetHtml();
     else if (next.kind === 'backup') html = backupSheetHtml();
     else if (next.kind === 'update') html = updateSheetHtml();
+    else if (next.kind === 'glass') html = glassSheetHtml();
 
     const layer = $('#sheet-root .sheet-layer');
     if (layer && prevKind) {
@@ -1788,6 +1842,22 @@
       renderResults();
       return;
     }
+    if (d.glassPreset) {
+      const next = applyGlassAlpha(d.glassPreset);
+      state.glassAlpha = next;
+      persist();
+      haptic('tap');
+      const range = $('#glass-range');
+      if (range) range.value = String(next);
+      const valEl = $('#glass-val');
+      if (valEl) valEl.textContent = `${Math.round(next * 100)}%`;
+      const rowVal = $('#glass-row-val');
+      if (rowVal) rowVal.textContent = `${Math.round(next * 100)}%`;
+      $$('.glass-preset').forEach((b) =>
+        b.setAttribute('aria-pressed', String(Math.abs(next - parseFloat(b.dataset.glassPreset)) < 0.02))
+      );
+      return;
+    }
     if (d.quick) {
       toggleQuick(d.quick);
       haptic('tap');
@@ -1842,6 +1912,9 @@
         break;
       case 'open-update':
         openSheet({ kind: 'update' });
+        break;
+      case 'open-glass':
+        openSheet({ kind: 'glass' });
         break;
       case 'dismiss-update':
         updateBannerDismissed = true;
@@ -1938,6 +2011,18 @@
     } else if (el.id === 'dir-query') {
       dirQuery = el.value;
       $('#dir-list').innerHTML = dirRowsHtml();
+    } else if (el.id === 'glass-range') {
+      const next = applyGlassAlpha(el.value);
+      state.glassAlpha = next;
+      const pct = `${Math.round(next * 100)}%`;
+      const valEl = $('#glass-val');
+      if (valEl) valEl.textContent = pct;
+      const rowVal = $('#glass-row-val');
+      if (rowVal) rowVal.textContent = pct;
+      $$('.glass-preset').forEach((b) =>
+        b.setAttribute('aria-pressed', String(Math.abs(next - parseFloat(b.dataset.glassPreset)) < 0.02))
+      );
+      persist();
     } else if (el.id === 'job-note' && el.dataset.noteId) {
       const id = el.dataset.noteId;
       if (el.value.trim()) state.notes[id] = el.value;
@@ -2016,7 +2101,7 @@
     const lite = root.classList.contains('splash-lite');
     const deepJob = location.hash.startsWith('#job/');
     const stayMs = lite ? 180 : deepJob ? 1200 : 1900;
-    const exitMs = lite ? 300 : 520;
+    const exitMs = lite ? 300 : 760;
 
     let exited = false;
     let removed = false;
@@ -2027,14 +2112,14 @@
     const revealApp = () => {
       if (!document.body.classList.contains('splashing')) return;
       document.body.classList.remove('splashing');
-      const host = $('#view');
-      if (host && !lite) {
-        host.style.animation = 'none';
-        void host.offsetWidth;
-        host.style.animation = '';
+      if (!lite) {
+        document.body.classList.add('splash-revealing');
+        setTimeout(() => document.body.classList.remove('splash-revealing'), 780);
       }
-      countedUp = false;
-      animateTodayNumbers();
+      setTimeout(() => {
+        countedUp = false;
+        animateTodayNumbers();
+      }, lite ? 0 : 140);
     };
 
     const cleanup = () => {
@@ -2052,6 +2137,25 @@
       if (exited) return;
       exited = true;
       clearTimeout(mainTimer);
+      if (!lite) {
+        const stage = $('.sp-stage', el);
+        const sideMark = $('.side-brand .brand-mark');
+        const navMark = $('.nav-brand .brand-mark');
+        const sideVisible = sideMark && getComputedStyle($('.sidebar')).display !== 'none' && sideMark.getBoundingClientRect().width > 0;
+        const target = sideVisible ? sideMark : navMark;
+        if (stage && target) {
+          const sr = stage.getBoundingClientRect();
+          const tr = target.getBoundingClientRect();
+          if (sr.width > 0 && tr.width > 0) {
+            const dx = tr.left + tr.width / 2 - (sr.left + sr.width / 2);
+            const dy = tr.top + tr.height / 2 - (sr.top + sr.height / 2);
+            const sc = Math.max(0.18, Math.min(0.45, tr.width / (sr.width * 0.64)));
+            el.style.setProperty('--sp-tx', `${Math.round(dx)}px`);
+            el.style.setProperty('--sp-ty', `${Math.round(dy)}px`);
+            el.style.setProperty('--sp-sc', sc.toFixed(3));
+          }
+        }
+      }
       el.classList.add('leaving');
       revealApp();
       if (!lite) haptic(early ? 'tap' : 'confirm');

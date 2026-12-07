@@ -1,5 +1,7 @@
 package cn.mathphysics.interns
 
+import android.animation.ArgbEvaluator
+import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -16,6 +18,7 @@ import android.os.Environment
 import android.provider.MediaStore
 import android.util.Base64
 import android.view.HapticFeedbackConstants
+import android.view.animation.DecelerateInterpolator
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -214,14 +217,32 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 val nightFlags = resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK
                 val isNight = nightFlags == Configuration.UI_MODE_NIGHT_YES
+                val startColor = Color.parseColor("#05091A")
                 val barColor = Color.parseColor(if (isNight) "#000000" else "#F2F2F7")
-                window.statusBarColor = barColor
-                window.navigationBarColor = barColor
-                window.setBackgroundDrawable(ColorDrawable(barColor))
-                val insetsController = WindowInsetsControllerCompat(window, window.decorView)
-                insetsController.isAppearanceLightStatusBars = !isNight
-                insetsController.isAppearanceLightNavigationBars = !isNight
+                val bgDrawable = ColorDrawable(startColor)
+                window.setBackgroundDrawable(bgDrawable)
                 webView.setBackgroundColor(Color.TRANSPARENT)
+
+                val insetsController = WindowInsetsControllerCompat(window, window.decorView)
+                var iconsUpdated = false
+                val evaluator = ArgbEvaluator()
+                ValueAnimator.ofFloat(0f, 1f).apply {
+                    duration = 480L
+                    interpolator = DecelerateInterpolator()
+                    addUpdateListener { anim ->
+                        val frac = anim.animatedFraction
+                        val c = evaluator.evaluate(frac, startColor, barColor) as Int
+                        window.statusBarColor = c
+                        window.navigationBarColor = c
+                        bgDrawable.color = c
+                        if (!iconsUpdated && frac >= 0.4f) {
+                            iconsUpdated = true
+                            insetsController.isAppearanceLightStatusBars = !isNight
+                            insetsController.isAppearanceLightNavigationBars = !isNight
+                        }
+                    }
+                    start()
+                }
             }
         }
 
