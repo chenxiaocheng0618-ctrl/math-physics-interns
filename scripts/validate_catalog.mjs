@@ -9,6 +9,7 @@ const typesCode = await readFile(path.join(root, 'public', 'company-types.js'), 
 const catalogRaw = await readFile(path.join(root, 'public', 'data', 'catalog.json'), 'utf8');
 const logRaw = await readFile(path.join(root, 'public', 'data', 'update-log.json'), 'utf8');
 const companiesRaw = await readFile(path.join(root, 'public', 'data', 'companies.json'), 'utf8');
+const versionRaw = await readFile(path.join(root, 'public', 'data', 'version.json'), 'utf8');
 
 const sandbox = {};
 new Function(
@@ -20,6 +21,7 @@ const { workModeLabels, mathMajor, physicsMajor, openMajor, COMPANY_TYPE_LABELS 
 const catalog = JSON.parse(catalogRaw);
 const updateLog = JSON.parse(logRaw);
 const companiesData = JSON.parse(companiesRaw);
+const versionData = JSON.parse(versionRaw);
 
 const limits = {
   id: 120,
@@ -160,6 +162,12 @@ for (const [cname, card] of Object.entries(companiesData.companies)) {
     assert.ok(isStr(src.label, 100) && isHttps(src.url), `company ${cname}: invalid source link`);
   }
 }
+
+assert.match(versionData.version || '', /^\d+\.\d+\.\d+$/, 'version.json invalid semver');
+assert.ok(Number.isInteger(versionData.versionCode) && versionData.versionCode >= 1, 'version.json invalid versionCode');
+assert.ok(isDate(versionData.releasedAt), 'version.json invalid releasedAt');
+assert.ok(isHttps(versionData.apkUrl) && isHttps(versionData.latestUrl), 'version.json invalid apkUrl/latestUrl');
+assert.ok(isStr(versionData.notes, 400), 'version.json invalid notes');
 
 const active = catalog.jobs.filter((j) => j.status !== 'closed');
 console.log(

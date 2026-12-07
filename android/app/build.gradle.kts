@@ -11,8 +11,8 @@ android {
         applicationId = "cn.mathphysics.interns"
         minSdk = 24
         targetSdk = 34
-        versionCode = System.getenv("APP_VERSION_CODE")?.toIntOrNull() ?: 5
-        versionName = System.getenv("APP_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "2.3.0"
+        versionCode = System.getenv("APP_VERSION_CODE")?.toIntOrNull() ?: 6
+        versionName = System.getenv("APP_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "2.4.0"
     }
 
     val ksFile = System.getenv("KEYSTORE_FILE")?.takeIf { it.isNotBlank() }?.let { file(it) }

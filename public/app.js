@@ -5,11 +5,12 @@
      数理实习观测站 · App 3.0
      ====================================================================== */
 
-  const APP_VERSION = '2.3.0';
+  const APP_VERSION = '2.4.0';
   const DEFAULT_TITLE = '数理实习观测站';
   const STORAGE_KEY = 'physics-intern-atlas.v1';
   const PUBLIC_SITE_URL = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/';
   const REMOTE_DATA_BASE = 'https://chenxiaocheng0618-ctrl.github.io/math-physics-interns/data/';
+  const REMOTE_WORKFLOW_URL = 'https://github.com/chenxiaocheng0618-ctrl/math-physics-interns/actions/workflows/daily-update.yml';
   const APK_DOWNLOAD_URL = 'https://github.com/chenxiaocheng0618-ctrl/math-physics-interns/releases/latest/download/math-physics-interns.apk';
   const REMOTE_CACHE_KEY = 'physics-intern-atlas.remote-cache.v1';
   const IS_ANDROID_APP = Boolean(window.AndroidBridge) || location.hostname === 'appassets.androidplatform.net';
@@ -69,6 +70,7 @@
     message: '<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17H6.5A2.5 2.5 0 0 1 4 14.5z"/>',
     globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6v.1"/>',
+    refresh: '<path d="M20 11a8 8 0 0 0-14.6-4.5"/><path d="M4 3.5v4h4"/><path d="M4 13a8 8 0 0 0 14.6 4.5"/><path d="M20 20.5v-4h-4"/>',
     star: '<path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
     wave: '<path d="M3 12c2.2 0 2.2-5 4.5-5s2.2 10 4.5 10 2.2-10 4.5-10S18.8 12 21 12"/>',
   };
@@ -209,6 +211,9 @@
   let updateLog = [];
   let loaded = false;
   let loadError = false;
+  let remoteVersion = null;
+  let updateBannerDismissed = false;
+  let syncing = false;
   let view = 'discover';
   let trackStage = '';
   let dirQuery = '';
@@ -605,6 +610,34 @@
     return SORTS.map(([v, label]) => `<button type="button" data-sort="${v}" aria-pressed="${state.filters.sort === v}">${label}</button>`).join('');
   }
 
+  function compareSemver(a, b) {
+    const pa = String(a || '0').split('.').map((n) => parseInt(n, 10) || 0);
+    const pb = String(b || '0').split('.').map((n) => parseInt(n, 10) || 0);
+    for (let i = 0; i < 3; i++) {
+      if ((pb[i] || 0) !== (pa[i] || 0)) return (pb[i] || 0) - (pa[i] || 0);
+    }
+    return 0;
+  }
+
+  function hasAppUpdate() {
+    return Boolean(remoteVersion?.version && compareSemver(APP_VERSION, remoteVersion.version) > 0);
+  }
+
+  function updateBannerHtml() {
+    if (!hasAppUpdate() || updateBannerDismissed) return '';
+    return `<div class="update-banner" role="region" aria-label="发现新版本">
+      <div class="update-banner-ic">${icon('sparkles')}</div>
+      <div class="update-banner-main">
+        <strong>发现新版本 v${esc(remoteVersion.version)}</strong>
+        <span>${esc(remoteVersion.notes || '包含最新功能与岗位数据优化')}</span>
+      </div>
+      <div class="update-banner-actions">
+        <button type="button" class="btn btn-primary sm" data-action="open-update">查看更新</button>
+        <button type="button" class="icon-btn plain sm-close" data-action="dismiss-update" aria-label="关闭提醒">${icon('x')}</button>
+      </div>
+    </div>`;
+  }
+
   function viewDiscover() {
     return `<section class="page">
       ${largeTitle('发现', todayEyebrow())}
@@ -613,6 +646,7 @@
         <input id="query" type="search" enterkeyhint="search" autocomplete="off" placeholder="岗位、公司、技能或城市" value="${esc(state.filters.query)}" aria-label="搜索岗位">
         <button type="button" class="search-clear" data-action="clear-query" aria-label="清空搜索"${state.filters.query ? '' : ' hidden'}>${icon('xcircle')}</button>
       </label>
+      <div id="update-banner-slot">${updateBannerHtml()}</div>
       <div id="today-slot">${todayCardHtml()}</div>
       <div class="chips-row" id="chips-row" role="toolbar" aria-label="快捷筛选">${chipsHtml()}</div>
       <div class="list-head">
@@ -723,20 +757,29 @@
           : ''
       }
 
-      <h2 class="group-label">数据</h2>
+      <h2 class="group-label">数据与更新</h2>
       <div class="group">
+        <button type="button" class="row" data-action="sync-now">
+          <span class="row-icon" style="--c:#0a84ff">${icon('refresh')}</span>
+          <span class="row-main"><span class="row-title">立即同步最新岗位</span><span class="row-sub">实时拉取最新岗位库与企业验资卡</span></span>
+          <span class="row-val">${esc(lastRunAt ? lastRunAt.slice(11, 16) : fmtDate(lastRun))}</span>${icon('chevR', 'row-chev')}
+        </button>
+        <button type="button" class="row" data-action="check-update">
+          <span class="row-icon" style="--c:#ff9f0a">${icon('download')}</span>
+          <span class="row-main"><span class="row-title">检查应用更新</span><span class="row-sub">有新版时提示下载与变更说明</span></span>
+          <span class="row-val${hasAppUpdate() ? ' has-update' : ''}">${hasAppUpdate() ? `有新版 v${esc(remoteVersion.version)}` : `v${APP_VERSION}`}</span>${icon('chevR', 'row-chev')}
+        </button>
         <button type="button" class="row" data-action="open-log">
           <span class="row-icon" style="--c:#0a66ff">${icon('history')}</span>
           <span class="row-main"><span class="row-title">更新日志</span></span>
           <span class="row-val">${esc(fmtDate(lastRun))}</span>${icon('chevR', 'row-chev')}
         </button>
-        <div class="row">
+        <a class="row" href="${REMOTE_WORKFLOW_URL}" target="_blank" rel="noopener noreferrer">
           <span class="row-icon" style="--c:#14a38f">${icon('shield')}</span>
-          <span class="row-main"><span class="row-title">自动巡检</span></span>
-          <span class="row-val">每日 09:00</span>
-        </div>
+          <span class="row-main"><span class="row-title">云端巡检 / 立刻抓新岗</span><span class="row-sub">每日 09:00 自动跑，也可去 GitHub 手动触发</span></span>${icon('arrowUR', 'row-chev')}
+        </a>
       </div>
-      <p class="group-foot">每天北京时间 09:00，云端自动核验 NVIDIA、KLA、WorldQuant、Man Group、Apple 等官方招聘接口，下线失效岗位并写入新岗。</p>
+      <p class="group-foot">每天北京时间 09:00 云端自动核验官方招聘接口，你也可以随时点「立即同步最新岗位」获取最新入库职位。</p>
 
       <h2 class="group-label">我的数据</h2>
       <div class="group">
@@ -1244,6 +1287,34 @@
     });
   }
 
+  function updateSheetHtml() {
+    const latest = remoteVersion?.version || APP_VERSION;
+    const dlUrl = remoteVersion?.apkUrl || APK_DOWNLOAD_URL;
+    return sheetFrame({
+      kind: 'update',
+      head: `<span></span><span class="sheet-head-title" id="sheet-title">发现新版本</span><button type="button" class="icon-btn plain" data-action="close-sheet" aria-label="关闭">${icon('x')}</button>`,
+      body: `<div class="update-sheet-ver">
+          <span class="tag">当前 v${APP_VERSION}</span>
+          <span class="update-arrow">→</span>
+          <span class="tag t-fit">最新 v${esc(latest)}</span>
+        </div>
+        ${remoteVersion?.releasedAt ? `<p class="hint" style="text-align:center;margin:8px 0 12px">发布日期：${esc(fmtDate(remoteVersion.releasedAt))}</p>` : ''}
+        <section class="card-sec" style="margin-top:6px">
+          <h4>${icon('sparkles')}本次更新内容</h4>
+          <p class="sec-text">${esc(remoteVersion?.notes || '包含新岗位源与界面功能升级。')}</p>
+        </section>
+        <div class="group" style="margin-top:12px">
+          <button type="button" class="row" data-action="export-backup">
+            <span class="row-icon" style="--c:#5e5ce6">${icon('upload')}</span>
+            <span class="row-main"><span class="row-title">先备份收藏与投递记录</span><span class="row-sub">覆盖或重装 APK 前建议点此复制备份</span></span>${icon('chevR', 'row-chev')}
+          </button>
+        </div>
+        <p class="hint" style="margin-top:10px">安装提示：若由旧版 APK 直接升级遇到签名冲突提示，请先备份后卸载旧版再安装新版。</p>`,
+      foot: `<button type="button" class="btn btn-gray" data-action="close-sheet">稍后</button><a class="btn btn-primary grow" href="${safeLink(dlUrl)}" target="_blank" rel="noopener noreferrer">${IS_ANDROID_APP ? '下载新版 APK' : '前往下载新版 APK'}${icon('arrowUR')}</a>`,
+      compact: true,
+    });
+  }
+
   function mountSheet(html) {
     const root = $('#sheet-root');
     root.innerHTML = html;
@@ -1276,6 +1347,7 @@
     else if (next.kind === 'share') html = shareSheetHtml();
     else if (next.kind === 'log') html = logSheetHtml();
     else if (next.kind === 'backup') html = backupSheetHtml();
+    else if (next.kind === 'update') html = updateSheetHtml();
 
     const layer = $('#sheet-root .sheet-layer');
     if (layer && prevKind) {
@@ -1520,6 +1592,61 @@
     }
   }
 
+  async function checkAppVersion({ manual = false } = {}) {
+    if (window.OFFLINE_CATALOG && !manual) return;
+    const base = IS_ANDROID_APP || window.OFFLINE_CATALOG ? REMOTE_DATA_BASE : './data/';
+    const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 10000) : null;
+    try {
+      const res = await fetch(`${base}version.json?t=${Date.now()}`, {
+        cache: 'no-store',
+        ...(ctrl ? { signal: ctrl.signal } : {}),
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const ver = await res.json();
+      if (ver && typeof ver.version === 'string') {
+        remoteVersion = ver;
+        const slot = $('#update-banner-slot');
+        if (slot) slot.innerHTML = updateBannerHtml();
+        if (view === 'more') refreshCurrent();
+        if (hasAppUpdate()) {
+          if (manual) openSheet({ kind: 'update' });
+        } else if (manual) {
+          haptic('confirm');
+          toast(`当前 v${APP_VERSION} 已是最新版本`);
+        }
+      }
+    } catch {
+      if (manual) toast('检查更新失败，请检查网络连接');
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+
+  async function syncDataNow() {
+    if (syncing) return;
+    syncing = true;
+    const prevLen = jobs.length;
+    const prevRunAt = lastRunAt;
+    const base = IS_ANDROID_APP || window.OFFLINE_CATALOG ? REMOTE_DATA_BASE : './data/';
+    try {
+      const remote = await fetchPair(base, true, 12000);
+      if (IS_ANDROID_APP) writeRemoteCache(remote.catalog, remote.logData, remote.compData);
+      applyCatalog(remote.catalog, remote.logData, remote.compData);
+      const diff = jobs.length - prevLen;
+      haptic('confirm');
+      if (diff > 0) toast(`已同步最新数据 · 新增 ${diff} 个岗位（共 ${computeStats().active} 个在招）`);
+      else if (lastRunAt !== prevRunAt) toast(`已同步至最新巡检 · 共 ${computeStats().active} 个在招`);
+      else toast(`已是最新岗位数据 · 共 ${computeStats().active} 个在招`);
+      checkAppVersion({ manual: false });
+    } catch {
+      toast('同步失败，请检查网络连接');
+    } finally {
+      syncing = false;
+      window.AndroidBridge?.onRefreshDone?.();
+    }
+  }
+
   async function loadData(forceRemote = false) {
     if (window.OFFLINE_CATALOG) {
       refreshCurrent();
@@ -1527,8 +1654,9 @@
     }
     try {
       if (!IS_ANDROID_APP) {
-        const { catalog, logData, compData } = await fetchPair('./data/', false, 15000);
+        const { catalog, logData, compData } = await fetchPair('./data/', forceRemote, 15000);
         applyCatalog(catalog, logData, compData);
+        checkAppVersion({ manual: false });
         return;
       }
       if (!forceRemote) {
@@ -1555,6 +1683,7 @@
           refreshCurrent();
         } else if (forceRemote) toast('网络不可用，正在显示本地数据');
       }
+      checkAppVersion({ manual: false });
     } catch {
       if (!loaded) {
         loadError = true;
@@ -1710,6 +1839,23 @@
         break;
       case 'open-backup':
         openSheet({ kind: 'backup' });
+        break;
+      case 'open-update':
+        openSheet({ kind: 'update' });
+        break;
+      case 'dismiss-update':
+        updateBannerDismissed = true;
+        haptic('tap');
+        {
+          const slot = $('#update-banner-slot');
+          if (slot) slot.innerHTML = '';
+        }
+        break;
+      case 'sync-now':
+        syncDataNow();
+        break;
+      case 'check-update':
+        checkAppVersion({ manual: true });
         break;
       case 'reset':
         resetFilters();

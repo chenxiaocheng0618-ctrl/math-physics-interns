@@ -1,0 +1,8 @@
+{
+  "version": "2.4.0",
+  "versionCode": 6,
+  "releasedAt": "2026-12-07",
+  "apkUrl": "https://github.com/chenxiaocheng0618-ctrl/math-physics-interns/releases/download/v2.4.0/math-physics-interns.apk",
+  "latestUrl": "https://github.com/chenxiaocheng0618-ctrl/math-physics-interns/releases/latest/download/math-physics-interns.apk",
+  "notes": "新增「随时检查更新」机制：启动自动静默检测新版本与新岗位，资源页支持一键热同步岗位数据、检查应用新版并直链下载 APK。"
+}

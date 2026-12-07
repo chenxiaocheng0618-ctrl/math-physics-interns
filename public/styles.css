@@ -2234,6 +2234,105 @@ body.sheet-open .tabbar {
   }
 }
 
+/* ---------- Anytime Update Banner & Sheet ---------- */
+.update-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px 11px 14px;
+  margin-bottom: 14px;
+  border-radius: 18px;
+  background: var(--bg-elev);
+  background: color-mix(in srgb, var(--bg-elev) 84%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 0 0 1px rgba(10, 102, 255, 0.2), var(--shadow-card);
+  animation: cardIn 0.5s var(--spring-soft) both;
+}
+
+@media (prefers-color-scheme: dark) {
+  .update-banner {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 0 0 1px rgba(61, 139, 255, 0.3), var(--shadow-card);
+  }
+}
+
+.update-banner-ic {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), var(--teal));
+}
+
+.update-banner-ic .ico {
+  width: 17px;
+  height: 17px;
+}
+
+.update-banner-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.update-banner-main strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 680;
+  color: var(--label);
+}
+
+.update-banner-main span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--label-2);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.update-banner-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.update-banner-actions .btn.sm {
+  height: 30px;
+  padding: 0 11px;
+  font-size: 12px;
+  border-radius: 99px;
+}
+
+.update-banner-actions .sm-close {
+  width: 28px;
+  height: 28px;
+  color: var(--label-3);
+}
+
+.row-val.has-update {
+  color: var(--accent);
+  font-weight: 660;
+}
+
+.update-sheet-ver {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.update-arrow {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--label-3);
+}
+
 .note-field {
   display: block;
   width: 100%;
