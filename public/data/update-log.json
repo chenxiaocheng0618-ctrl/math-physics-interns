@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-09",
+      "runAt": "2026-12-09T20:04:23+08:00",
+      "trigger": "scheduled",
+      "totalActive": 88,
+      "addedCount": 3,
+      "closedCount": 0,
+      "verifiedCount": 51,
+      "unverifiedCount": 34,
+      "crackableCount": 15,
+      "added": [
+        {
+          "id": "bosch-744000165919979",
+          "company": "博世中国",
+          "title": "Data Algorithm Engineer_XC"
+        },
+        {
+          "id": "bosch-744000165918400",
+          "company": "博世中国",
+          "title": "End-to-End Decision&Planning Algorithm Engineer_XC"
+        },
+        {
+          "id": "bosch-744000165917800",
+          "company": "博世中国",
+          "title": "End-to-End Algorithm Engineer_XC"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 51 岗，新增 3 岗（在招隐形冠军 45 岗、可撕口子 15 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-07",
       "runAt": "2026-12-07T22:53:05+08:00",
       "trigger": "manual",
