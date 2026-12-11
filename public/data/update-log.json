@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-12",
+      "runAt": "2026-12-12T00:33:26+08:00",
+      "trigger": "scheduled",
+      "totalActive": 87,
+      "addedCount": 0,
+      "closedCount": 0,
+      "verifiedCount": 55,
+      "unverifiedCount": 32,
+      "crackableCount": 15,
+      "added": [],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 55 岗，新增 0 岗（在招隐形冠军 44 岗、可撕口子 15 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-11",
       "runAt": "2026-12-11T00:00:30+08:00",
       "trigger": "scheduled",
