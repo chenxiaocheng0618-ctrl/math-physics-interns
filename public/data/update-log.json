@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-16",
+      "runAt": "2026-12-16T03:53:50+08:00",
+      "trigger": "scheduled",
+      "totalActive": 90,
+      "addedCount": 2,
+      "closedCount": 0,
+      "verifiedCount": 55,
+      "unverifiedCount": 33,
+      "crackableCount": 17,
+      "added": [
+        {
+          "id": "bosch-744000167091439",
+          "company": "博世中国",
+          "title": "Research Scientist for Power Electronics_CR"
+        },
+        {
+          "id": "bosch-744000167090809",
+          "company": "博世中国",
+          "title": "Research Scientist on Mechatronic System Dynamics_CR"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 55 岗，新增 2 岗（在招隐形冠军 46 岗、可撕口子 17 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-15",
       "runAt": "2026-12-15T00:25:16+08:00",
       "trigger": "scheduled",
