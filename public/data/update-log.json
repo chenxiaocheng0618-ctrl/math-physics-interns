@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-17",
+      "runAt": "2026-12-17T14:42:09+08:00",
+      "trigger": "scheduled",
+      "totalActive": 93,
+      "addedCount": 3,
+      "closedCount": 0,
+      "verifiedCount": 53,
+      "unverifiedCount": 37,
+      "crackableCount": 20,
+      "added": [
+        {
+          "id": "bosch-744000167355499",
+          "company": "博世中国",
+          "title": " Agentic Robotics Scientist (LLM-Driven Robot Agents)_CR"
+        },
+        {
+          "id": "bosch-744000167354214",
+          "company": "博世中国",
+          "title": "Research Scientist (Tactile Sensor & Multi-sensor fusion)_CR"
+        },
+        {
+          "id": "bosch-744000167353539",
+          "company": "博世中国",
+          "title": "AI4Science Research Scientist_CR"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 53 岗，新增 3 岗（在招隐形冠军 49 岗、可撕口子 20 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-16",
       "runAt": "2026-12-16T03:53:50+08:00",
       "trigger": "scheduled",
