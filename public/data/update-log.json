@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-18",
+      "runAt": "2026-12-18T13:58:10+08:00",
+      "trigger": "scheduled",
+      "totalActive": 92,
+      "addedCount": 0,
+      "closedCount": 1,
+      "verifiedCount": 65,
+      "unverifiedCount": 27,
+      "crackableCount": 20,
+      "added": [],
+      "closed": [
+        {
+          "id": "disney-cn-3485686",
+          "company": "上海迪士尼度假区",
+          "title": "计划与分析实习生"
+        }
+      ],
+      "notes": "引擎 B 自动巡检：核验 65 岗，新增 0 岗（在招隐形冠军 49 岗、可撕口子 20 岗），下线归档 1 岗。"
+    },
+    {
       "date": "2026-12-17",
       "runAt": "2026-12-17T14:42:09+08:00",
       "trigger": "scheduled",
