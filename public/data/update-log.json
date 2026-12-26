@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-26",
+      "runAt": "2026-12-26T14:48:01+08:00",
+      "trigger": "scheduled",
+      "totalActive": 95,
+      "addedCount": 3,
+      "closedCount": 0,
+      "verifiedCount": 58,
+      "unverifiedCount": 34,
+      "crackableCount": 23,
+      "added": [
+        {
+          "id": "bosch-744000156487625",
+          "company": "博世中国",
+          "title": "Application Engineer for Airbag ICs "
+        },
+        {
+          "id": "bosch-744000156460669",
+          "company": "博世中国",
+          "title": "Application Engineer for 48V area"
+        },
+        {
+          "id": "bosch-744000156173229",
+          "company": "博世中国",
+          "title": "制冷系统研发科学家Research Scientist on HVAC Refrigeration System_CR"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 58 岗，新增 3 岗（在招隐形冠军 52 岗、可撕口子 23 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-25",
       "runAt": "2026-12-25T15:05:26+08:00",
       "trigger": "scheduled",
