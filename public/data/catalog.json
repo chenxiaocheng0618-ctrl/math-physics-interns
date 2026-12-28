@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "lastRun": "2026-12-27",
-  "lastRunAt": "2026-12-27T14:40:36+08:00",
+  "lastRun": "2026-12-28",
+  "lastRunAt": "2026-12-28T15:30:28+08:00",
   "schedule": "每日 09:00 (Asia/Shanghai)",
   "unverified": [
-    "amat-r2624576",
+    "amat-r2621095",
     "amat-r2625965",
     "amat-r2626162",
     "amat-r2626164",
     "amat-r2626757",
-    "amat-r2633058",
+    "cadence-r56890",
     "covestro-jr-2026-02497",
     "kla-2641426",
     "kla-2641428",
@@ -17,27 +17,23 @@
     "kla-2641432",
     "kla-2641433",
     "kla-2641434",
-    "nvidia-jr2023645",
-    "nvidia-jr2023654",
-    "nvidia-jr2023656",
-    "nvidia-jr2023658",
-    "nvidia-jr2024486",
     "nvidia-jr2024823",
     "nvidia-jr2024860",
-    "nvidia-jr2024949",
     "nvidia-jr2025022",
-    "nvidia-jr2031037"
+    "nvidia-jr2026544",
+    "nvidia-jr2027479",
+    "nvidia-jr2030779"
   ],
   "stats": {
-    "total": 98,
-    "active": 96,
+    "total": 101,
+    "active": 99,
     "closed": 2,
-    "shanghai": 87,
+    "shanghai": 90,
     "remoteOrHybrid": 5,
     "companies": 30,
-    "hiddenChampions": 53,
-    "crackable": 24,
-    "addedToday": 1
+    "hiddenChampions": 56,
+    "crackable": 27,
+    "addedToday": 3
   },
   "directories": [
     {
@@ -246,7 +242,7 @@
       "summary": "以芯片制造的效率和质量为目标开发机器学习算法，使用 Python 工具处理数据。具备深度学习经验者优先。",
       "published": "2026-05-10",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://www.asml.com/en/careers/find-your-job/machine-learning-algo-intern-internship-j00340492",
       "requirements": [
@@ -292,7 +288,7 @@
       "summary": "参与软件开发和单元测试，编写性能分析脚本、改进团队的分析流程。适合有 C++ 和 Linux 开发基础的同学。",
       "published": "2026-05-24",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://www.asml.com/en/careers/find-your-job/algorithm-intern-internship-j00342749",
       "requirements": [
@@ -339,7 +335,7 @@
       ],
       "summary": "参与用户增长或通用业务分析，协助算法和业务团队从数据中定位问题、设计验证方法。",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://job.xiaohongshu.com/campus/position/21649",
       "requirements": [
@@ -388,7 +384,7 @@
       "policyLabel": "百度实习项目说明",
       "published": "2026-08-13",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "通用要求：能自驱探索并独立攻克问题；具有基础的数据处理和实验分析能力，能读英文论文、整合信息并独立开展研究。",
@@ -431,7 +427,7 @@
       ],
       "summary": "用机器学习分析金融数据，检查非结构化数据质量并研究市场信号。英文岗位要求提及来自优秀大学，官网未列院校名单。",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069460006",
       "requirements": [
@@ -475,7 +471,7 @@
       ],
       "summary": "协助投资组合经理验证交易信号、分析投资组合表现并开发评估工具。物理列在申请表的专业资格问题中，申请还需举例说明自己的 Python 项目。",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101",
       "requirements": [
@@ -528,7 +524,7 @@
       "policyUrl": "https://talent.baidu.com/jobs/",
       "policyLabel": "百度实习项目说明",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "相关专业研究生在读，计算机、数学、数据挖掘、统计等方向均可，能连续实习至少 6 个月。",
@@ -579,7 +575,7 @@
       "policyUrl": "https://talent.baidu.com/jobs/",
       "policyLabel": "百度实习项目说明",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，专业不限。信息管理、数据科学、市场营销相关专业优先。每周实习至少 3–4 天。",
@@ -627,7 +623,7 @@
       "summary": "参与多模态基础模型研究、数据处理及模型实验。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7708767902773659945/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "计算机、AI、电子信息、数学等方向硕博在读，编程和算法基础扎实，熟练使用 Python、熟悉 Linux。",
@@ -674,7 +670,7 @@
       "summary": "参与空间智能、三维重建和相关模型算法研发。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7713786545006070026/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "计算机、AI、自动化、数学或相关专业在读，优先考虑硕博。",
@@ -722,7 +718,7 @@
       "summary": "支持点云、图像等多模态数据的清洗、样本筛选和质量评估，也可能参与数据平台工具开发。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7649951888334588203/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "硕士及以上在读。计算机、AI、数据科学、自动化、机器人、统计或信息管理相关背景优先。",
@@ -769,7 +765,7 @@
       "summary": "跟踪机器人多模态交互的使用场景和用户反馈，撰写产品需求文档，并参与仿真和评测平台的功能设计。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7714158217568454950/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，专业不限。每周可出勤 5 天，至少实习 3 个月。",
@@ -814,7 +810,7 @@
       "summary": "协助整理和分析运营数据，并跟踪项目执行及进度。",
       "url": "https://nio.jobs.feishu.cn/intern/position/7713851044774168886/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科生或研究生在读，专业不限。大三或研二优先。",
@@ -861,7 +857,7 @@
       "summary": "协助具身数据采集资源的开发对接，整理供应商信息并跟进交付。",
       "url": "https://agirobot.jobs.feishu.cn/internrecruitment/position/7700835792591898921/detail",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，专业不限。大三、大四、研一、研二以及商科或计算机相关背景优先。",
@@ -906,7 +902,7 @@
       "summary": "协助招聘流程、候选人沟通和招聘数据统计。",
       "url": "https://job.xiaohongshu.com/campus/position/23140",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "专业不限，人力资源方向优先。",
@@ -953,7 +949,7 @@
       "salary": "有薪酬和奖金，金额未披露",
       "salaryUrl": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "定量类专业本科或硕士在读，预计于 2029 年毕业。",
@@ -1076,7 +1072,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "大专及以上，专业不限，化学相关背景优先。",
@@ -1125,7 +1121,7 @@
       "policyLabel": "百度实习项目说明",
       "published": "2026-09-24",
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "计算机、AI、数学等理工科背景，具备编程和技术理解能力。"
@@ -1181,7 +1177,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "计算机、机器人、自动化、控制、机械工程或相关领域在读硕士或博士。",
@@ -1241,7 +1237,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，理工科、市场营销、新媒体、设计等专业优先。",
@@ -1302,7 +1298,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科或硕士在读。",
@@ -1360,7 +1356,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "光学工程相关方向，原帖列硕士及以上，需确认硕士在读是否符合。",
@@ -1420,7 +1416,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，不限专业，管理或理工相关专业优先。",
@@ -1481,7 +1477,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上，运筹学、工业工程、系统工程、管理科学相关专业优先。",
@@ -1537,7 +1533,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "计算机、自动化、数学、统计等相关专业，本科及以上在读。",
@@ -1595,7 +1591,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，统计、数学、计算机、经济等专业优先。",
@@ -1655,7 +1651,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "在读机器人、计算机、机器学习、控制工程或相关方向硕士或博士，德国评分须达到 1.7 或更好。",
@@ -1712,7 +1708,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "相关方向硕士及以上在读，毕业届别不限，至少连续实习 4 个月。",
@@ -1767,7 +1763,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "2027 届及以后毕业的在读本科生或研究生，每周至少 4 天、连续至少 4 个月。",
@@ -1828,7 +1824,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "相关方向硕士及以上在读。",
@@ -1885,7 +1881,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，岗位专业要求涉及数学与统计学。",
@@ -1941,7 +1937,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "计算机、人工智能、数学等方向本科及以上学历，面向应届毕业生和在读实习生。",
@@ -1997,7 +1993,7 @@
         }
       ],
       "addedOn": "2026-12-03",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "requirements": [
         "本科及以上在读，2028 年及以后毕业，市场营销或传播背景优先。",
@@ -2055,7 +2051,7 @@
       "workLocationTerms": "招聘页列上海或远程两种选择。未公布远程办公的地域、时区限制或协作时间，也未写需定期到岗。",
       "requirementsComplete": true,
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "opportunityType": "intern",
       "tracks": [
@@ -2164,7 +2160,7 @@
         "加分：内容创作、社媒或社群运营、活动策划、校园组织经历，或熟悉并愿尝试 AI 工具。"
       ],
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "opportunityType": "intern",
       "tracks": [
@@ -2214,7 +2210,7 @@
         "优先考虑做过账号或社群运营、校园推广、用户调研、用过 AI 工具或有互联网实习经验的同学。"
       ],
       "addedOn": "2026-12-04",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "opportunityType": "intern",
       "tracks": [
@@ -2268,7 +2264,7 @@
       "requirementsComplete": true,
       "published": "2026-11-12",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://jobs.apple.com/en-us/details/200693369/environment-operations-intern",
       "companyTypes": [
@@ -2333,7 +2329,7 @@
       "requirementsComplete": true,
       "published": "2026-11-10",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://jobs.apple.com/en-us/details/200691894-3715/global-sourcing-and-supply-manager-intern",
       "companyTypes": [
@@ -2402,7 +2398,7 @@
       "requirementsComplete": true,
       "published": "2026-11-09",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "url": "https://jobs.apple.com/en-us/details/200688129-3715/global-navigation-satellite-system-evaluation-field-test-intern-shanghai",
       "companyTypes": [
@@ -2454,7 +2450,7 @@
       "summary": "依托自研量化研究平台开发与部署覆盖全球多资产类别的系统化金融策略，通过发掘高质量预测信号（Alpha）应对市场定价偏差。",
       "url": "https://job-boards.greenhouse.io/worldquant/jobs/4084570006",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "世坤",
       "published": "2026-08-06",
@@ -2501,7 +2497,7 @@
       "summary": "加入 NVIDIA 开发者工具团队，研发汽车、VR、深度学习与高性能计算领域的图形及计算性能剖析与调优工具，深入 GPU 底层管线与驱动栈。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern---2027_JR2026972",
       "addedOn": "2026-12-06",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-10-21",
@@ -2770,7 +2766,7 @@
       "summary": "加入高频中频系统化交易开发团队，围绕超低延迟系统编程、FPGA 硬件加速与机器学习基础设施打造世界级电子交易平台。",
       "url": "https://www.tower-research.com/open-positions/?gh_jid=6296510",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Tower Research",
       "published": "2025-12-11",
@@ -2835,7 +2831,7 @@
       "summary": "面向数学、物理与计算机科学顶尖学生开放，围绕机器学习、数值统计建模与金融市场海量数据开展从构想到生产的开放式前沿科研。",
       "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Jump",
       "published": "2026-08-28",
@@ -2895,7 +2891,7 @@
       "summary": "围绕亚太工厂制造卓越与数字化转型，推进车间数据分析、预测性维护、MES 集成与智能自动化工艺优化。",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163809599-manufacturing-process-and-digitalization-manufacturing-technology-hc",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-11-26",
@@ -2954,7 +2950,7 @@
       "summary": "负责电驱热连接及激光/焊接工艺研发、热力学实验验证、工艺窗口定义及产线质量问题根因分析。",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162653009-process-expert-thermal-joining-technology-em",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-11-20",
@@ -3016,7 +3012,7 @@
       "summary": "负责焊接、粘接与铆接等精密连接工艺研发、工艺能力统计评估与产品可靠性建模优化。",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162650409-process-expert-joining-technology-em",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-11-20",
@@ -3074,7 +3070,7 @@
       "summary": "在消费品审核与检测运营团队推进标准化流程改进、精益数据分析及业务流程数字化优化。",
       "url": "https://jobs.smartrecruiters.com/QIMA/744000160788519-continuous-improvement-engineer-internship",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "QIMA",
       "published": "2026-11-10",
@@ -3135,7 +3131,7 @@
       "summary": "参与消费品质量检验流程优化、现场质检数据跟踪、KPI 看板搭建以及 AI 效率工具在检测运维中的推广应用。",
       "url": "https://jobs.smartrecruiters.com/QIMA/744000159061279-key-account-specialist-softlines-internship",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "QIMA",
       "published": "2026-11-02",
@@ -3198,7 +3194,7 @@
       "summary": "负责重点客户质量追踪看板自动化、KPI 数据分析工具研发及检测审核流程的合规与异常预警优化。",
       "url": "https://jobs.smartrecruiters.com/QIMA/744000158701028-continuous-improvement-engineer-internship",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "QIMA",
       "published": "2026-10-30",
@@ -3755,7 +3751,7 @@
       "summary": "依托应用材料在线 3D X-Ray 无损光学成像量测装备，开展晶圆厂装机诊断、实验设计（DOE）与先进工艺统计建模。",
       "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Process-Support-Engineer---Inline-3D-X-ray_R2624576",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Applied Materials",
       "published": "2026-07-22",
@@ -3821,7 +3817,7 @@
       "summary": "面向先进芯片制程装备提供系统级诊断支持，运用 DOE 与统计学方法分析工艺数据并协助客户解决晶圆厂前道工程难题。",
       "url": "https://amat.wd1.myworkdayjobs.com/External/job/ShanghaiCHN/Process-Support-Engineer---E2_R2633058",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Applied Materials",
       "published": "2026-11-04",
@@ -3886,7 +3882,7 @@
       "summary": "负责 NVIDIA AI 软件栈发布过程中的功能、兼容性与性能测试，运用 AI 工具打造自动化测试基础设施并协同研发团队定位根因。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023656",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-20",
@@ -3950,7 +3946,7 @@
       "summary": "加入 NVIDIA Aerial 通信研发测试组，运用 AI 开发工具搭建高复杂度 LTE/5G 通信软件自动化测试架构并保障企业级产品质量。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Test-Development-Software-Engineering-Intern--Aerial---2027_JR2023852",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-20",
@@ -4010,7 +4006,7 @@
       "summary": "参与桌面/嵌入式 OS、GPU SDK 与深度学习套件自动化测试开发，研发智能测试报告分析及基于图像视频理解的 GUI 自动化工具。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-QA-Developer-Intern---2027_JR2023654",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-20",
@@ -4070,7 +4066,7 @@
       "summary": "围绕 GPU CUDA 核心加速库及驱动开发自动化测试基准与缺陷隔离定位工具，深度参与高性能并行计算基石研发。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--CUDA-Test-Development---2027_JR2023645",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-20",
@@ -4130,7 +4126,7 @@
       "summary": "聚焦 GPU 与深度学习软件栈，运用 Python 与 AI 智能体构建 API/CLI/E2E 全维度自动化测试矩阵与故障定位工具。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Test-Development---2027_JR2023649-1",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-24",
@@ -4190,7 +4186,7 @@
       "summary": "融合前后端全栈开发与大语言模型技术，研发海量 CUDA 测试数据可视化看板及基于 LLM 的智能故障诊断分析平台。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/CUDA-Full-Stack---AI-Test-Dev-Intern---2027_JR2023666-1",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-21",
@@ -4251,7 +4247,7 @@
       "summary": "负责 Edge-LLM、TensorRT 及 PyTorch/TensorFlow 等深度学习优化框架下的 GPU 软件测试与 AI 自动化测试开发。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023639",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-21",
@@ -4314,7 +4310,7 @@
       "summary": "加入深度学习移动端测试组，围绕 cuDNN、TensorRT 及移动端大模型推理引擎参与 12 个月长期技术实践。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023641",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-21",
@@ -4374,7 +4370,7 @@
       "summary": "负责 NVIDIA AI 软件栈发布过程中的功能、兼容性与性能测试，运用 AI 工具打造自动化测试基础设施并协同研发团队定位根因。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023658",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-08-25",
@@ -4496,7 +4492,7 @@
       "summary": "1、参与电液系统的整体设计，包括选型、试制、调试，让纸面方案变成可运行系统；",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161017059--dccs",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-11-11",
@@ -4558,7 +4554,7 @@
       "summary": "工作职责：",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160785089--xc",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-11-10",
@@ -4800,7 +4796,7 @@
       "summary": "加入 GPU SM 核心架构研发团队，基于定量实验与 C++ 构建性能与功能仿真模型，并在仿真器与真实硅片上验证微架构新特性。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/TPC-Arch-Intern--GPU-SM---2027_JR2024486",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-09-03",
@@ -4922,7 +4918,7 @@
       "summary": "加入 Silicon Co-Design 团队，负责新一代 GPU ASIC 硅后点亮（Bring-up）、频率功耗极限标定，以及硅片实测与仿真相关性闭环。",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Circuit-Validation-Engineer-Intern---2027_JR2024949",
       "addedOn": "2026-12-07",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-09-07",
@@ -5045,7 +5041,7 @@
       "summary": "Develop the next generation of data and simulation engines for autonomous driving, exploring the practical applications of 3D Gaussian Splatting, neural rendering, and generative AI in real road scene reconstruction, simulation video generation, and closed-loop evaluation.",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165919979-data-algorithm-engineer-xc",
       "addedOn": "2026-12-09",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-08",
@@ -5109,7 +5105,7 @@
       "summary": "1. Responsible for the development of end-to-end autonomous driving decision-making and planning algorithms, achieving end-to-end modeling from environmental perception and scene understanding to driving decision-making and trajectory generation;",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165918400-end-to-end-decision-planning-algorithm-engineer-xc",
       "addedOn": "2026-12-09",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-08",
@@ -5173,7 +5169,7 @@
       "summary": "1. Participate in end-to-end model architecture design and optimization, including but not limited to BEV/Occupancy perception, trajectory prediction, and integrated decision planning;",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165917800-end-to-end-algorithm-engineer-xc",
       "addedOn": "2026-12-09",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-08",
@@ -5234,7 +5230,7 @@
       "summary": "NVIDIA is building the world’s most groundbreaking and state of the art computing platforms for the world to use. NVIDIA NVDLA HW team delivers high quality deep learning accelerator IP to NVIDIA produce lines. Our team’s work includes Deep Learning algorithm, HW architecture/design/verification and SW prototyping. We are seeking a talented Deep Learning Architecture Engineer to design architecture for innovative deep learning projects and groundbreaking applications such as Gaming, Robotics, and Autonomous Vehicles. You will work with a very brilliant, creative, and helpful team, for a very complex problem that will help to make th",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/DLA-Arch-Intern---2027_JR2031037",
       "addedOn": "2026-12-15",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "NVIDIA",
       "published": "2026-12-09",
@@ -5300,7 +5296,7 @@
       "summary": "Corporate Research –",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167091439-research-scientist-for-power-electronics-cr",
       "addedOn": "2026-12-16",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-15",
@@ -5366,7 +5362,7 @@
       "summary": ".Main responsibility includes:",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090809-research-scientist-on-mechatronic-system-dynamics-cr",
       "addedOn": "2026-12-16",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-15",
@@ -5430,7 +5426,7 @@
       "summary": "Mission: design and build agentic robot systems that let LLM / VLM models plan, orchestrate and self-correct multi-step tasks on real robot fleets (manipulation + mobile).",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167355499--agentic-robotics-scientist-llm-driven-robot-agents-cr",
       "addedOn": "2026-12-17",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-16",
@@ -5493,7 +5489,7 @@
       "summary": "1. Tactile Sensor Module Development",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167354214-research-scientist-tactile-sensor-multi-sensor-fusion-cr",
       "addedOn": "2026-12-17",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-16",
@@ -5558,7 +5554,7 @@
       "summary": "职位独特卖点 (USP)：",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167353539-ai4science-research-scientist-cr",
       "addedOn": "2026-12-17",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-12-16",
@@ -5618,7 +5614,7 @@
       "summary": "In your role, you will support our external automotive customers in Asia with the application of our airbag ICs.",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156487625-application-engineer-for-airbag-ics-",
       "addedOn": "2026-12-26",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-10-20",
@@ -5681,7 +5677,7 @@
       "summary": "Analyze 12V/48V vehicle electrical architectures and derive semiconductor application requirements from OEM use cases.",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156460669-application-engineer-for-48v-area",
       "addedOn": "2026-12-26",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-10-20",
@@ -5746,7 +5742,7 @@
       "summary": "Conduct research and development of advanced refrigerant cycle structure and control strategy for household and mobility application",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156173229--research-scientist-on-hvac-refrigeration-system-cr",
       "addedOn": "2026-12-26",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-10-18",
@@ -5813,7 +5809,7 @@
       "summary": "Corporate Research –",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156169547--research-scientist-on-electrical-machine-cr",
       "addedOn": "2026-12-27",
-      "checkedOn": "2026-12-27",
+      "checkedOn": "2026-12-28",
       "status": "active",
       "companyAlias": "Bosch",
       "published": "2026-10-18",
@@ -5846,6 +5842,205 @@
         "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「电机开发研发科学家Research」。我研究方向匹配，掌握Zemax光路建模与Python成像处理。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
         "en": "Hi, I noticed your Shanghai team at Bosch is hiring for 电机开发研发科学家Research Scientist on Electrical Ma. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with optical modeling (Zemax), metrology experiment, and Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
         "linkedinQuery": "\"Bosch\" (\"Optical\" OR \"Laser\" OR \"Metrology\" OR \"Application\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000169070139",
+      "company": "博世中国",
+      "title": "标定算法工程师_XC",
+      "original": "标定算法工程师_XC",
+      "cities": [
+        "上海"
+      ],
+      "field": "光学与硬件",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "学历与专业： 硕士及以上学历，计算机科学、自动化、电子工程、数学、机器人学等相关专业。",
+      "fit": {
+        "math": "official"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。招聘原文明确列出数学及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "量化/建模"
+      ],
+      "summary": "负责泊车辅助功能和车载环视系统（AVM）中鱼眼摄像头的标定算法设计、开发与实现，包括但不限于相机内参、外参（位置和姿态）的离线与在线标定",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169070139--xc",
+      "addedOn": "2026-12-28",
+      "checkedOn": "2026-12-28",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-12-28",
+      "requirements": [
+        "负责泊车辅助功能和车载环视系统（AVM）中鱼眼摄像头的标定算法设计、开发与实现，包括但不限于相机内参、外参（位置和姿态）的离线与在线标定",
+        "针对车载嵌入式平台（如Qualcomm、地平线等），对标定算法进行性能分析和优化，确保其满足实时性和资源占用的要求",
+        "分析和解决在量产过程中遇到的标定相关问题，持续迭代和优化算法，提升泊车及环视功能的整体表现",
+        "撰写详细的技术设计文档、测试报告和相关专利；跟踪业界前沿的摄像头标定技术，探索并引入创新方案",
+        "学历与专业： 硕士及以上学历，计算机科学、自动化、电子工程、数学、机器人学等相关专业。",
+        "工作经验： 2年以上摄像头标定或相关计算机视觉算法的开发经验。",
+        "理论基础： 扎实的计算机视觉、射影几何、最优化理论基础，深入理解相机模型（特别是鱼眼相机模型）以及内外参标定原理。",
+        "编程能力： 精通 C++ 编程，具备良好的代码风格和工程实践能力；同时熟悉 Python，能够用于快速原型验证和工具开发。",
+        "综合素质： 具备出色的逻辑思维能力、问题分析与解决能力，以及良好的沟通能力和团队协作精神",
+        "有车载环视系统（AVM）或自动泊车（APA）项目量产落地经验者优先。"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「标定算法工程师_XC」。我研究方向匹配，掌握数值优化、统计建模与Python/C++。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for 标定算法工程师_XC. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with numerical optimization, statistical modeling, and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000169069969",
+      "company": "博世中国",
+      "title": "泊车建图定位算法工程师_XC",
+      "original": "泊车建图定位算法工程师_XC",
+      "cities": [
+        "上海"
+      ],
+      "field": "芯片与半导体",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "学历与专业：硕士及以上学历，计算机科学、车辆工程、数学、机器人学等相关专业。",
+      "fit": {
+        "math": "official"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。招聘原文明确列出数学及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "深度学习",
+        "光学工程",
+        "半导体/芯片",
+        "量化/建模"
+      ],
+      "summary": "在智能泊车项目中负责空间定位与局部建图算法的开发与量产落地，并主导解决量产过程中遇到的各类棘手长尾场景。",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169069969--xc",
+      "addedOn": "2026-12-28",
+      "checkedOn": "2026-12-28",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-12-28",
+      "requirements": [
+        "在智能泊车项目中负责空间定位与局部建图算法的开发与量产落地，并主导解决量产过程中遇到的各类棘手长尾场景。",
+        "设计并实现高效的多传感器数据融合估计框架（包含不限于惯导 IMU、轮速计、视觉相机、激光雷达等数据），确保车辆在无 GPS 信号的地下车库、多层停车场等复杂环境里依然能精准感知自身位置。",
+        "针对资源受限的车载算力芯片进行深入的底层代码优化，在保证定位精度的同时，最小化内存和计算开销，提升算法的运行效率。",
+        "敏锐捕捉 SLAM、三维重建及多模态融合领域的前沿学术与行业动向，评估并推动先进技术在实际量产产品中的应用落地。",
+        "学历与专业：硕士及以上学历，计算机科学、车辆工程、数学、机器人学等相关专业。",
+        "工作经验：2年以上建图定位的开发经验。",
+        "理论基础：深刻理解 SLAM 技术链路（如图优化、状态估计等理论），熟悉常用的非线性优化库（如 Ceres、g2o、GTSAM）",
+        "编程能力：精通 C++ 编程，具备良好的代码风格和工程实践能力；同时熟悉 Python，能够用于快速原型验证和工具开发。",
+        "综合素质： 具备出色的逻辑思维能力、问题分析与解决能力，以及良好的沟通能力和团队协作精神",
+        "拥有 AI 模型相关的学习背景或项目经验（例如：熟悉如何利用深度学习网络进行特征点提取/匹配、语义分割或端到端定位，熟悉 PyTorch 框架及 TensorRT 部署流程者尤佳）。"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「泊车建图定位算法工程师_XC」。我研究方向匹配，掌握数值优化、统计建模与Python/C++。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for 泊车建图定位算法工程师_XC. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with numerical optimization, statistical modeling, and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
+      }
+    },
+    {
+      "id": "bosch-744000169069599",
+      "company": "博世中国",
+      "title": "End-to-End Algorithm Engineer_XC",
+      "original": "End-to-End Algorithm Engineer_XC",
+      "cities": [
+        "上海"
+      ],
+      "field": "光学与硬件",
+      "type": "可撕口子（初级全职）",
+      "opportunityType": "crackable",
+      "tracks": [
+        "应用数学"
+      ],
+      "degree": "硕士及以上在读",
+      "cohort": "官网原帖为初级全职，未单开实习入口，建议用破冰私信直接联系上海部门负责人争取 3-6 个月实习席位。",
+      "attendance": "可协商 3-6 个月项目制实习",
+      "quote": "Master's degree or above, majoring in computer science, automation, vehicle engineering, robotics, mathematics, or related fields;",
+      "fit": {
+        "math": "official"
+      },
+      "fitReason": "[可撕口子机会] 该冷门团队正在招初级全职但未单开实习岗，适合直接私信负责人争取科研/工程实习席位。招聘原文明确列出数学及相关方向，可直接对应数理研究生培养背景。",
+      "skills": [
+        "Python",
+        "机器学习",
+        "深度学习",
+        "科学仿真",
+        "数据分析",
+        "量化/建模"
+      ],
+      "summary": "Participate in end-to-end model architecture design and optimization, including but not limited to BEV/Occupancy perception, trajectory prediction, and integrated decision planning;",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169069599-end-to-end-algorithm-engineer-xc",
+      "addedOn": "2026-12-28",
+      "checkedOn": "2026-12-28",
+      "status": "active",
+      "companyAlias": "Bosch",
+      "published": "2026-12-28",
+      "requirements": [
+        "Participate in end-to-end model architecture design and optimization, including but not limited to BEV/Occupancy perception, trajectory prediction, and integrated decision planning;",
+        "Build and maintain a large-scale data loop: data mining and difficult case screening, automatic annotation, scene reconstruction, and simulation generation;",
+        "Responsible for model training and iteration: designing loss and evaluation metrics to promote continuous improvement of model performance in real driving scenarios;",
+        "Participate in the implementation of the model on the vehicle side: quantify, prune, distill, and accelerate inference, collaborate with the deployment team to achieve a balance between performance and accuracy;",
+        "Continuously follow up with the forefront of the industry and transform effective technologies from top conference papers, open source communities, and competitive solutions into engineering implementation;",
+        "Collaborate with regulatory, hardware, and testing teams to identify and solve practical problems during the mass production process.",
+        "Master's degree or above, majoring in computer science, automation, vehicle engineering, robotics, mathematics, or related fields;",
+        "Solid foundation in machine learning and deep learning, familiar with common network structures (Transformer, CNN, diffusion models, etc.), familiar with mainstream frameworks such as PyTorch;",
+        "Good engineering skills, familiar with Python and C++, good code style, and the ability to independently debug and troubleshoot problems;",
+        "Having a solid foundation in mathematics (linear algebra, probability theory, and mathematical statistics), able to understand and derive common optimization objectives and loss functions;"
+      ],
+      "requirementsComplete": false,
+      "companyTypes": [
+        {
+          "type": "industryLeader",
+          "detail": "在上海临空园区设有博世中国研发总部，涉及 MEMS、光学感知与科学仿真研发。",
+          "sources": [
+            {
+              "label": "博世官方招聘板",
+              "url": "https://jobs.smartrecruiters.com/BoschGroup"
+            }
+          ]
+        }
+      ],
+      "outreach": {
+        "zh": "您好！我是上理工物理与数学研一学生，看到博世中国上海团队在招「End-to-End Algorit」。我研究方向匹配，掌握数值优化、统计建模与Python/C++。想咨询团队能否接纳3-6个月科研实习生协助实验或仿真项目，可近期到岗，愿发简历沟通。",
+        "en": "Hi, I noticed your Shanghai team at Bosch is hiring for End-to-End Algorithm Engineer_XC. I'm a Master's student in Physics & Mathematics at USST (Shanghai) working with numerical optimization, statistical modeling, and C++/Python. While full-time roles require graduates, could your team use a hands-on research/engineering intern for 3-6 months on modeling, data analysis, or lab work? Happy to share my CV.",
+        "linkedinQuery": "\"Bosch\" (\"Algorithm\" OR \"Quant\" OR \"Research\" OR \"Modeling\") (\"Manager\" OR \"Director\" OR \"Lead\") Shanghai"
       }
     }
   ]
