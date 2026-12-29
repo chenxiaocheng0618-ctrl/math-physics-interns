@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-29",
+      "runAt": "2026-12-29T15:45:09+08:00",
+      "trigger": "scheduled",
+      "totalActive": 102,
+      "addedCount": 3,
+      "closedCount": 0,
+      "verifiedCount": 64,
+      "unverifiedCount": 35,
+      "crackableCount": 30,
+      "added": [
+        {
+          "id": "bosch-744000169186319",
+          "company": "博世中国",
+          "title": "Research Scientist on Mechatronic System Dynamics机电系统动力学研发科学家_CR"
+        },
+        {
+          "id": "bosch-744000169185429",
+          "company": "博世中国",
+          "title": "Research Scientist on Electrical Machine电机开发研发科学家_CR"
+        },
+        {
+          "id": "bosch-744000169183998",
+          "company": "博世中国",
+          "title": "辅助驾驶变道决策算法工程师_XC"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 64 岗，新增 3 岗（在招隐形冠军 59 岗、可撕口子 30 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-28",
       "runAt": "2026-12-28T15:30:28+08:00",
       "trigger": "scheduled",
