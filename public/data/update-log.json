@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-30",
+      "runAt": "2026-12-30T15:24:08+08:00",
+      "trigger": "scheduled",
+      "totalActive": 105,
+      "addedCount": 3,
+      "closedCount": 0,
+      "verifiedCount": 69,
+      "unverifiedCount": 33,
+      "crackableCount": 33,
+      "added": [
+        {
+          "id": "bosch-744000169353168",
+          "company": "博世中国",
+          "title": "预测算法专家_XC"
+        },
+        {
+          "id": "bosch-744000169337034",
+          "company": "博世中国",
+          "title": "自动驾驶纵向决策规划算法工程师_XC"
+        },
+        {
+          "id": "bosch-744000169093149",
+          "company": "博世中国",
+          "title": "Research Scientist for Power Electronics电力电子硬件研发科学家_CR"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 69 岗，新增 3 岗（在招隐形冠军 62 岗、可撕口子 33 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-29",
       "runAt": "2026-12-29T15:45:09+08:00",
       "trigger": "scheduled",
