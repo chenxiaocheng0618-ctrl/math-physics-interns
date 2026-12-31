@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-31",
+      "runAt": "2026-12-31T15:28:44+08:00",
+      "trigger": "scheduled",
+      "totalActive": 106,
+      "addedCount": 1,
+      "closedCount": 0,
+      "verifiedCount": 71,
+      "unverifiedCount": 34,
+      "crackableCount": 34,
+      "added": [
+        {
+          "id": "bosch-744000169084329",
+          "company": "博世中国",
+          "title": "红绿灯视觉感知算法工程师_XC"
+        }
+      ],
+      "closed": [],
+      "notes": "引擎 B 自动巡检：核验 71 岗，新增 1 岗（在招隐形冠军 63 岗、可撕口子 34 岗），下线归档 0 岗。"
+    },
+    {
       "date": "2026-12-30",
       "runAt": "2026-12-30T15:24:08+08:00",
       "trigger": "scheduled",
