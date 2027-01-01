@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2027-01-01",
   "missingPlaceholder": "公开信息缺失，待面试核实",
   "blacklist": [
     "字节跳动",
@@ -832,6 +832,32 @@
       ],
       "verifiedAt": "2026-12-07",
       "alias": "ByteDance"
+    },
+    "英伟达": {
+      "name": "英伟达",
+      "isHiddenChampion": true,
+      "isBlacklisted": false,
+      "miningSource": "标杆同梯队关联厂",
+      "tracks": [
+        "应用数学"
+      ],
+      "shanghaiPark": "公开信息缺失，待面试核实",
+      "rdNature": "公开信息缺失，待面试核实",
+      "scores": {
+        "strength": 3,
+        "wlb": null,
+        "obscurity": 4
+      },
+      "wlbNote": "公开信息缺失，待面试核实",
+      "summary": "英伟达暂无公开研发团队详述，公开信息缺失，待面试核实。",
+      "sources": [
+        {
+          "label": "2026 年《财富》分行业榜",
+          "url": "https://www.fortunechina.com/fortune500/c/2026-07/28/content_475439.htm"
+        }
+      ],
+      "verifiedAt": "2027-01-01",
+      "alias": "NVIDIA"
     }
   }
 }
